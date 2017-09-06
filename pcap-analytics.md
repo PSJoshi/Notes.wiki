@@ -12,4 +12,7 @@
 * Network security monitoring using Trisul - https://www.trisul.org/blog/pcap-dump-import/post.html
 * SANS pcap analysis with splunk - https://www.sans.org/reading-room/whitepapers/detection/security-analytics-fun-splunk-packet-capture-file-pcap-34580
 * Vistrend - CarbonBlack - Pcap analytics - http://visitrend.tumblr.com/
+* pcap analysis with packettotal - https://www.bleepingcomputer.com/news/security/packettotal-a-useful-site-for-analyzing-pcap-files/
+* pcap capture appliance - http://www.2sb.fr/content/documentation/VSSMonitoring/VSS_Solution_briefs/PCAP-Capture-and-Indexing-Solution-Brief.pdf
+* Interesting notes on network security - https://skizzlesec.com/category/security-analytics-siem/
 * MITRE Cyber analytics repository - https://car.mitre.org/wiki/Special:SearchByProperty/Has-20Network-20Subtype/PCAP
