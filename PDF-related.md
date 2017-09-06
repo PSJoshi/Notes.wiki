@@ -1,0 +1,1 @@
+* When is PDF just a PDF (it is not malicious) - https://isc.sans.edu/forums/diary/It+is+a+resume+Part+1/22780/
