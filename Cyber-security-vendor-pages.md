@@ -1,4 +1,4 @@
-# Cyber security industry vendors and their popular products
+# Cyber security industry vendors
 
 * Cyber security excellence awards - https://cybersecurity-excellence-awards.com/
 
