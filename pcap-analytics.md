@@ -1,0 +1,12 @@
+* pcap analysis with analytics - https://www.linkedin.com/pulse/rapid-pcap-analysis-analytics-eric-johansen-cissp
+* Web pcap storage and analytics - https://github.com/thepacketgeek/cloud-pcap
+* Big data security analytics plumbing - http://www.csoonline.com/article/2455965/cisco-subnet/big-data-security-analytics-plumbing.html
+* CISCO OpenSOC - https://www.slideshare.net/Hadoop_Summit/analyzing-12-million-network-packets-per-second-in-realtime
+* Packets Matter: Scaling Packet Capture - www.novetta.com/2015/01/packets-matter-scaling-packet-capture-2/
+* ExtraHop links
+  * https://www.extrahop.com/
+  * https://www.extrahop.com/platform/addy-machine-learning/
+  * https://www.extrahop.com/company/blog/2016/stream-processing-vs-continuous-pcap-the-big-shift-in-network-monitoring-architectures/
+* Symantec security analytics - https://origin-symwisedownload.symantec.com/resources/webguides/security_analytics/7.3/webguide/desktop/ENG/Capture/pcap_files.htm
+* Bluecoat storage calculator - https://www.bluecoat.com/storage-calculator
+* Network security monitoring using Trisul - https://www.trisul.org/blog/pcap-dump-import/post.html
