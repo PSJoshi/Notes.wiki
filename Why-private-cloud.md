@@ -1,4 +1,3 @@
-* Why private cloud
 Private cloud allows you to build your own on-premises infrastructure. This enables the highest levels of control over security, such as data protection and compliance, while also allowing you to define your own service-level agreements. 
 
 ## Characteristics of typical private cloud:
