@@ -10,3 +10,4 @@
 * Symantec security analytics - https://origin-symwisedownload.symantec.com/resources/webguides/security_analytics/7.3/webguide/desktop/ENG/Capture/pcap_files.htm
 * Bluecoat storage calculator - https://www.bluecoat.com/storage-calculator
 * Network security monitoring using Trisul - https://www.trisul.org/blog/pcap-dump-import/post.html
+* MITRE Cyber analytics repository - https://car.mitre.org/wiki/Special:SearchByProperty/Has-20Network-20Subtype/PCAP
