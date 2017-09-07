@@ -1,0 +1,1 @@
+* Data Exfilteration techniques - https://repo.zenk-security.com/Techniques d.attaques . Failles/Exfiltration Techniques - An examination And Emulation.pdf
