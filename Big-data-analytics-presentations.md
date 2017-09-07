@@ -1,0 +1,2 @@
+* Cray Network security analytics presentation - https://resources.sei.cmu.edu/asset_files/Presentation/2016_017_001_450044.pdf
+* CERN big data infrastructure - https://www.slideshare.net/BigDataSpain/large-infrastructure-monitoring-at-cern-by-matthias-braeger-at-big-data-spain-2015
