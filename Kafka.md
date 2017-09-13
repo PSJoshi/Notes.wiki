@@ -8,3 +8,13 @@
 * Avro kafka client - https://wecode.wepay.com/posts/kafka-avro-client
 * Python-avro-kafka example - https://github.com/thanhson1085/python-kafka-avro
 * The Log: What every software engineer should know about real-time data’s unifying abstraction - https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying
+* Kafka in layman terms - https://dtrung.com/2016/08/14/introduction-to-kafka-in-layman-terms/#comments
+* JSON data in Hadoop using kafka - https://blog.wikimedia.org/2017/01/13/json-hadoop-kafka/
+* Kafka based streaming platform - https://www.confluent.io/blog/stream-data-platform-1/
+* avro schema example - https://avro.apache.org/docs/1.8.2/gettingstartedpython.html#download_install
+* Avro schema for complex json document - https://stackoverflow.com/questions/28163225/how-to-define-avro-schema-for-complex-json-document
+* Avro schemas - https://www.tutorialspoint.com/avro/avro_schemas.htm
+
+Introduction to Avro - https://travisofthenorth.com/blog/2016/8/11/intro-to-avro
+
+Producing avro encoded kafka messages in python - https://dtrung.com/2016/10/10/producing-avro-encoded-kafka-messages-in-python/
