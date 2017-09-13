@@ -18,3 +18,7 @@
 Introduction to Avro - https://travisofthenorth.com/blog/2016/8/11/intro-to-avro
 
 Producing avro encoded kafka messages in python - https://dtrung.com/2016/10/10/producing-avro-encoded-kafka-messages-in-python/
+### Kafka monitoring
+* Quora thread - https://www.quora.com/What-is-the-best-way-one-could-monitor-the-Kafka-topics
+* LinkedIN kafka-monitor - https://engineering.linkedin.com/blog/2016/05/open-sourcing-kafka-monitor
+* Signal Fx kafka-monitor - https://signalfx.com/blog/how-we-monitor-and-run-kafka-at-scale/
