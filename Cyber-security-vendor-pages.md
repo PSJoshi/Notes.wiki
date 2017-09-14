@@ -34,4 +34,12 @@
   * K2 intelligence - https://www.k2intelligence.com/en/services/our-practices/cyber-defense
   * Dragos security - https://dragos.com/
   * Zing box - https://www.zingbox.com/
+  * Gurucul - http://gurucul.com/
+  * Swimlane - https://swimlane.com
+  * Crowdstrike - https://www.crowdstrike.com
+  * Request tracker for incident management - https://bestpractical.com/rtir
+  * Cylance - https://www.cylance.com
+  * Lastline - https://www.lastline.com/
+  * Sqrrl - https://sqrrl.com/
+
 
