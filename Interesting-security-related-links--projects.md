@@ -6,3 +6,4 @@
 * Tripwire article - Creating anti-honeypots - https://www.tripwire.com/state-of-security/security-data-protection/anti-honeypot-repelling-attackers-using-fake-indicators/
 * Detect sandbox by cursor movement speed - https://github.com/G4lB1t/SmoothCriminal
 * Databricks spark reference applications - https://github.com/databricks/reference-apps
+* Whois REST API - https://github.com/RIPE-NCC/whois/wiki/WHOIS-REST-API
