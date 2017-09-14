@@ -14,10 +14,9 @@
 * avro schema example - https://avro.apache.org/docs/1.8.2/gettingstartedpython.html#download_install
 * Avro schema for complex json document - https://stackoverflow.com/questions/28163225/how-to-define-avro-schema-for-complex-json-document
 * Avro schemas - https://www.tutorialspoint.com/avro/avro_schemas.htm
-
-Introduction to Avro - https://travisofthenorth.com/blog/2016/8/11/intro-to-avro
-
-Producing avro encoded kafka messages in python - https://dtrung.com/2016/10/10/producing-avro-encoded-kafka-messages-in-python/
+* Introduction to Avro - https://travisofthenorth.com/blog/2016/8/11/intro-to-avro
+* Producing avro encoded kafka messages in python - https://dtrung.com/2016/10/10/producing-avro-encoded-kafka-messages-in-python/
+* Kafka presentation - https://www.slideshare.net/sucitw/connect-k-of-smackpykafka-kafkapython-or
 ### Kafka monitoring
 * Quora thread - https://www.quora.com/What-is-the-best-way-one-could-monitor-the-Kafka-topics
 * LinkedIN kafka-monitor - https://engineering.linkedin.com/blog/2016/05/open-sourcing-kafka-monitor
