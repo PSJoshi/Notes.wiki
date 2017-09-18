@@ -1,0 +1,2 @@
+*  Bro Analysis Tools (BAT): Processing and analysis of Bro network data with Pandas, scikit-learn, and Spark - https://github.com/Kitware/bat
+* Basic Anomaly IDS capabilities with Python and Bro - https://github.com/hashtagcyber/bropy
