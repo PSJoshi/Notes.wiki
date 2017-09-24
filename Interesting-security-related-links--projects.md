@@ -7,3 +7,78 @@
 * Detect sandbox by cursor movement speed - https://github.com/G4lB1t/SmoothCriminal
 * Databricks spark reference applications - https://github.com/databricks/reference-apps
 * Whois REST API - https://github.com/RIPE-NCC/whois/wiki/WHOIS-REST-API
+List windows hotfixes  - https://support.industry.siemens.com/cs/document/48844294/how-can-you-find-out-which-microsoft-patches-are-installed-on-the-pc?dti=0&lc=en-WW
+* Determine Windows patching level - http://searchmidmarketsecurity.techtarget.com/tip/Determine-your-Microsoft-Windows-patch-level
+* Hardware info about machine - https://github.com/rdobson/python-hwinfo
+* Nmon output parser - https://pypi.python.org/pypi/pyNmonAnalyzer/1.0.3
+* Microsoft Systeminfo Security Bulletin Parser - https://github.com/Meatballs1/kb2mssb
+* Screenshot of webpage- https://github.com/Meatballs1/PyWebShot
+* Noriben - portable,simple malware analysis sandbox -https://github.com/Rurik/Norib
+* Memory forensics using Volatility - http://volatility-labs.blogspot.in/2016/08/automating-detection-of-known-malware.html
+* Digit classifier - https://github.com/karandesai-96/digit-classifier
+* Motion controlled smart mirror - https://github.com/Shinao/SmartMirror
+* Bluetooth enabled door and security camera - https://github.com/Shinao/Home
+* Check vulnerabilities on hosts using python/open source tools - https://github.com/PeterMosmans/security-scripts
+*  Interesting data science article - https://www.analyticsvidhya.com/blog/2016/08/tutorial-data-science-command-line-scikit-learn/
+* CyMon Host enricher - https://github.com/cudeso/host-enrich
+* OPML security feeds - https://github.com/cudeso/OPML-Security-Feeds
+* Data analytics on vulnerability data - https://www.sans.org/reading-room/whitepapers/riskmanagement/applying-data-analytics-vulnerability-data-3 6532
+* Practical guide to anomaly detection - https://bigpanda.io/blog/a-practical-guide-to-anomaly-detection
+* Steelscript framework - https://support.riverbed.com/apis/steelscript/SharkFest2014.slides.html
+* Cohort analysis using python - http://www.gregreda.com/2015/08/23/cohort-analysis-with-python/
+* Redsketch - https://medium.com/@mbromileyDFIR/scripting-saturday-redsketch-1eff44baa09c#.a07bmhlfe
+* Watch for ip/url strings in process - https://github.com/adamkramer/film_reel/blob/master/film_reel.py
+* https://digital-forensics.sans.org/blog/2017/05/11/turning-a-snapshot-into-a-story-simple-method-to-enhance-live-analysis
+* CVE bot - https://isc.sans.edu/forums/diary/My+Little+CVE+Bot/22432/
+* scripts - https://github.com/xme/toolbox
+* Scan the systems with NMAP and find potential vulnerabilities - https://github.com/NorthernSec/CVE-Scan
+* Establish baseline using WMI scripts - https://www.sans.org/reading-room/whitepapers/critical/finding-bad-splunk-37482
+* Flask based system information - https://github.com/ThomasTJdev/flask_system_information/tree/master
+* Detect firewall,anti-virus,anti-spyware on Windows using WMI - http://blog.trendmicro.com/trendlabs-security-intelligence/cerber-changes-course-triple-checks-security-software/
+* Tracking HTTP Post requests using mod_security and ELK - https://isc.sans.edu/forums/diary/Tracking+HTTP+POST+data+with+ELK/20345/
+* Detect website changes - http://codereview.stackexchange.com/questions/119951/email-a-notification-when-detecting-changes-on-a-website
+* proxy list- https://github.com/Chan9390/Proxy-List/blob/master/Proxy-List.py
+
+
+IP address tracker 
+http://www.solarwinds.com/free-tools/ip-address-tracker
+http://xmodulo.com/how-to-detect-ip-address-conflicts-in.html
+
+Detect address change and send tweet to your account
+https://github.com/iiSeymour/tweetdns/blob/master/tweetdns.py
+
+Examiner - take screen shot of webpage -Chris Turner
+Nuclear news feed aggregator
+
+Popular python libraries - https://libraries.io/search?languages=Python
+
+Create a chatbot in python - https://github.com/gunthercox/ChatterBot
+Malware analysis framework - https://github.com/KoreLogicSecurity/mastiff
+
+Disable Macros in MS Word/EXCEL:
+=================================
+https://social.technet.microsoft.com/Forums/office/en-US/03234330-9e23-4922-9cee-9359ff08302d/registry-setting-for-changing-macro-security-to-enable-all-macros?forum=officesetupdeployprevious
+https://ittechlog.wordpress.com/2013/02/21/disabling-the-office-2010-security-misery/
+https://blogs.technet.microsoft.com/diana_tudor/2014/12/02/microsoft-project-how-to-control-macro-settings-using-registry-keys/
+
+Linux malware detection (https://linux-audit.com/dealing-with-linux-malware-insights-by-the-author-of-rkhunter/)
+========================
+
+Detect linux malware by change:
+-------------------------------
+AIDE
+Samhain
+Detect linux malware on the network:
+------------------------------------ 
+Increased HTTP traffic, SMTP traffic as compared to normal
+
+Detect linux malware locally
+-----------------------------
+Chkrootkit
+ClamAV
+Linux Malware Detect(LMD)
+Rootkit hunter
+
+Importance of logs
+-----------------
+https://honeycomb.io/blog/2017/04/lies-my-parents-told-me-about-logs/?__s=7g7vn965qmsueugknmqq
