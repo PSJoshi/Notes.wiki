@@ -38,47 +38,34 @@ List windows hotfixes  - https://support.industry.siemens.com/cs/document/488442
 * Tracking HTTP Post requests using mod_security and ELK - https://isc.sans.edu/forums/diary/Tracking+HTTP+POST+data+with+ELK/20345/
 * Detect website changes - http://codereview.stackexchange.com/questions/119951/email-a-notification-when-detecting-changes-on-a-website
 * proxy list- https://github.com/Chan9390/Proxy-List/blob/master/Proxy-List.py
+* IP address tracker 
+    * http://www.solarwinds.com/free-tools/ip-address-tracker
+    * http://xmodulo.com/how-to-detect-ip-address-conflicts-in.html
 
+* Detect address change and send tweet to your account - https://github.com/iiSeymour/tweetdns/blob/master/tweetdns.py
 
-IP address tracker 
-http://www.solarwinds.com/free-tools/ip-address-tracker
-http://xmodulo.com/how-to-detect-ip-address-conflicts-in.html
+* Popular python libraries - https://libraries.io/search?languages=Python
+* Create a chatbot in python - https://github.com/gunthercox/ChatterBot
+* Malware analysis framework - https://github.com/KoreLogicSecurity/mastiff
 
-Detect address change and send tweet to your account
-https://github.com/iiSeymour/tweetdns/blob/master/tweetdns.py
+#### Disable Macros in MS Word/EXCEL:
+* https://social.technet.microsoft.com/Forums/office/en-US/03234330-9e23-4922-9cee-9359ff08302d/registry-setting-for-changing-macro-security-to-enable-all-macros?forum=officesetupdeployprevious
+* https://ittechlog.wordpress.com/2013/02/21/disabling-the-office-2010-security-misery/
+* https://blogs.technet.microsoft.com/diana_tudor/2014/12/02/microsoft-project-how-to-control-macro-settings-using-registry-keys/
 
-Examiner - take screen shot of webpage -Chris Turner
-Nuclear news feed aggregator
+* Linux malware detection - https://linux-audit.com/dealing-with-linux-malware-insights-by-the-author-of-rkhunter/
 
-Popular python libraries - https://libraries.io/search?languages=Python
-
-Create a chatbot in python - https://github.com/gunthercox/ChatterBot
-Malware analysis framework - https://github.com/KoreLogicSecurity/mastiff
-
-Disable Macros in MS Word/EXCEL:
-=================================
-https://social.technet.microsoft.com/Forums/office/en-US/03234330-9e23-4922-9cee-9359ff08302d/registry-setting-for-changing-macro-security-to-enable-all-macros?forum=officesetupdeployprevious
-https://ittechlog.wordpress.com/2013/02/21/disabling-the-office-2010-security-misery/
-https://blogs.technet.microsoft.com/diana_tudor/2014/12/02/microsoft-project-how-to-control-macro-settings-using-registry-keys/
-
-Linux malware detection (https://linux-audit.com/dealing-with-linux-malware-insights-by-the-author-of-rkhunter/)
-========================
-
-Detect linux malware by change:
--------------------------------
+* Detect linux malware by change:
 AIDE
 Samhain
-Detect linux malware on the network:
------------------------------------- 
+
+* Detect linux malware on the network:
 Increased HTTP traffic, SMTP traffic as compared to normal
 
-Detect linux malware locally
------------------------------
+* Detect linux malware locally
 Chkrootkit
 ClamAV
 Linux Malware Detect(LMD)
 Rootkit hunter
-
-Importance of logs
------------------
-https://honeycomb.io/blog/2017/04/lies-my-parents-told-me-about-logs/?__s=7g7vn965qmsueugknmqq
+ 
+* Importance of logs- https://honeycomb.io/blog/2017/04/lies-my-parents-told-me-about-logs/?__s=7g7vn965qmsueugknmqq
