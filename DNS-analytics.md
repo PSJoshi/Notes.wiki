@@ -1,0 +1,7 @@
+Domain name service (DNS) queries are generated every time a user visits a web page or sends an email. As we all know, DNS allows domain name to be resolved into its corresponding IP address. Security administrators often use this DNS data to understand what is happening in their networks. In a large and high speed network setup like Govt organization,scientific institutes etc, DNS queries result in few million counts per day and this sheer volume of data poses a significant challenge.
+
+Additionally, many large organizations usually run multiple nameservers to provide resiliency, making the task that much harder. While there exists many tools (open source as well commercial) to give you visibility of the
+DNS data, deciphering meaningful signals or insights from a vast number of DNS data is not easy job.
+
+Further, there are not many tools to help analyse DNS data in-depth as we may wish and that too in real time. Of course, some tools are commercially available but at an exorbitant cost.e.g. CISCO OpenDNS. The emergence of big data technologies like Apache Spark/Hadoop in open source will enable us to create/write a tool that can analyse terabytes of
+DNS data in real time. This, in turn, will allow us greater visibility into the DNS traffic patterns and will help us extract meaning insights/intelligence.
