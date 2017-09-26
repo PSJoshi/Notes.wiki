@@ -1,3 +1,6 @@
 *  Bro Analysis Tools (BAT): Processing and analysis of Bro network data with Pandas, scikit-learn, and Spark - https://github.com/Kitware/bat
 * Basic Anomaly IDS capabilities with Python and Bro - https://github.com/hashtagcyber/bropy
 * How to Hunt Command & Control Channels Using Bro IDS and RITA - https://www.blackhillsinfosec.com/how-to-hunt-command-and-control-channels-using-bro-ids-and-rita/
+* Building data pipeline for Bro logs - http://www.binorassocies.com/en/blogs/2017/09/logstash-bro-example.html
+* Analyze threat intelligence with Bro - https://blog.apnic.net/2017/03/13/analyze-threat-intel-bro/
+* Bro-RasberryPi integration - https://github.com/binorassocies/brostash
