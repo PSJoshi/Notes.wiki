@@ -9,3 +9,9 @@
 * Certificate monitoring using Facebook - https://developers.facebook.com/tools/ct/
 * Detecting expired certificates - https://serverlesscode.com/post/ssl-expiration-alerts-with-lambda/
 * Implementing inexpensive honeytrap techniques - https://serverlesscode.com/post/ssl-expiration-alerts-with-lambda/
+
+### Windows API call monitoring
+* http://www.rohitab.com/downloads
+* http://softwarerecs.stackexchange.com/questions/27217/software-to-monitor-windows-api-calls-on-a-windows-7
+* http://stackoverflow.com/questions/10069796/api-monitoring-on-a-specific-process
+* https://www.lastline.com/papers/2015_kharraz_robertson_balzarotti_bilge_kirda_ransomware.pdf
