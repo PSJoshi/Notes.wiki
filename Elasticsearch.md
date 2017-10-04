@@ -13,5 +13,5 @@ $ curl -XDELETE 'http://localhost:9200/bookstore/book'
 DELETE Single document:
 $ curl -XDELETE 'http://localhost:9200/bookstore/book/1'
 
-# get statistics of elastic database - say, threats_db
+Get statistics of elastic database - say, threats_db
 $ curl -XGET 'http://localhost:9200/threats_db/_stats?pretty'
