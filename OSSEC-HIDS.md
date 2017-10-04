@@ -13,3 +13,4 @@
     * https://blog.savoirfairelinux.com/wp-content/uploads/2014/03/SFL-ED01-OSSec-the-quick-and-dirty-way-140326-01.pdf
 * http://ddpbsd.blogspot.in/2010/10/ossec-rules-101.html
 * http://intellavis.com/blog/?p=257
+* OSSEC Installation with GUI - https://raymii.org/s/tutorials/OSSEC_2.8.0_Server_Client_and_Analogi_Dashboard_on_Ubuntu.html
