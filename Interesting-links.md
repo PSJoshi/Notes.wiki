@@ -69,3 +69,7 @@ Linux Malware Detect(LMD)
 Rootkit hunter
  
 * Importance of logs- https://honeycomb.io/blog/2017/04/lies-my-parents-told-me-about-logs/?__s=7g7vn965qmsueugknmqq
+* Automating Data Reduction via Whitelists (NSRL server) - https://sysforensics.org/2014/10/automating-data-reduction-via-whitelists/
+* Do not fumble the lateral movement (RDP sessions) - https://sysforensics.org/2014/01/lateral-movement/
+* Know your windows processes - https://sysforensics.org/2014/01/know-your-windows-processes/
+* Python registry parser - https://sysforensics.org/2015/03/python-registry-parser/
