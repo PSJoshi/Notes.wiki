@@ -73,3 +73,5 @@ Rootkit hunter
 * Do not fumble the lateral movement (RDP sessions) - https://sysforensics.org/2014/01/lateral-movement/
 * Know your windows processes - https://sysforensics.org/2014/01/know-your-windows-processes/
 * Python registry parser - https://sysforensics.org/2015/03/python-registry-parser/
+* Using assessment tools in ICS - https://www.slideshare.net/dgpeters/6-assessment-peterson
+* Browser automation - https://www.quora.com/Can-I-make-a-program-to-automatically-reply-to-WhatsApp-texts-using-Python
