@@ -75,3 +75,5 @@ Rootkit hunter
 * Python registry parser - https://sysforensics.org/2015/03/python-registry-parser/
 * Using assessment tools in ICS - https://www.slideshare.net/dgpeters/6-assessment-peterson
 * Browser automation - https://www.quora.com/Can-I-make-a-program-to-automatically-reply-to-WhatsApp-texts-using-Python
+* Windows registry keys - https://github.com/libyal/winreg-kb/tree/master/documentation
+* Audit host baseline - https://github.com/aboutsecurity/Audit_Host-Baseline
