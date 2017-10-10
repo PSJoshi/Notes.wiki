@@ -77,3 +77,10 @@ Rootkit hunter
 * Browser automation - https://www.quora.com/Can-I-make-a-program-to-automatically-reply-to-WhatsApp-texts-using-Python
 * Windows registry keys - https://github.com/libyal/winreg-kb/tree/master/documentation
 * Audit host baseline - https://github.com/aboutsecurity/Audit_Host-Baseline
+* Looking for unknown cyber anomaly conditions - http://problemsolverblog.czekaj.org/cybersecurity/looking-unknown-anomaly-hacktivism-7/
+
+* Threat intelligence
+    * https://connectedtechnbiz.wordpress.com/tag/collective-intelligence-framework/
+    * http://resources.infosecinstitute.com/open-source-threat-intelligence-tools-techniques/
+* Sysmon
+    * Sysmon viewer - https://www.fwhibbit.es/sysmon-the-big-brother-of-windows-and-the-super-sysmonview
