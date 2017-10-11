@@ -84,3 +84,6 @@ Rootkit hunter
     * http://resources.infosecinstitute.com/open-source-threat-intelligence-tools-techniques/
 * Sysmon
     * Sysmon viewer - https://www.fwhibbit.es/sysmon-the-big-brother-of-windows-and-the-super-sysmonview
+    * Word document with Macro analysis using sysmon - http://syspanda.com/index.php/2017/10/10/threat-hunting-sysmon-word-document-macro/
+    * Collecting Windows firewall logs using sysmon - http://syspanda.com/index.php/2017/10/04/collecting-sending-windows-firewall-event-logs-elk/
+* FluentD vs Logstash - https://www.loomsystems.com/blog/single-post/2017/01/30/a-comparison-of-fluentd-vs-logstash-log-collector
