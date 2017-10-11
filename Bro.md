@@ -4,3 +4,6 @@
 * Building data pipeline for Bro logs - http://www.binorassocies.com/en/blogs/2017/09/logstash-bro-example.html
 * Analyze threat intelligence with Bro - https://blog.apnic.net/2017/03/13/analyze-threat-intel-bro/
 * Bro-RasberryPi integration - https://github.com/binorassocies/brostash
+
+* Bro some useful scripts - https://github.com/anthonykasza/scratch_pad
+* Bro write snort like signatures - https://www.bro.org/sphinx/frameworks/signatures.html
