@@ -78,7 +78,8 @@ Rootkit hunter
 * Windows registry keys - https://github.com/libyal/winreg-kb/tree/master/documentation
 * Audit host baseline - https://github.com/aboutsecurity/Audit_Host-Baseline
 * Looking for unknown cyber anomaly conditions - http://problemsolverblog.czekaj.org/cybersecurity/looking-unknown-anomaly-hacktivism-7/
-
+* Joyplots in python - http://sbebo.github.io/blog/blog/2017/08/01/joypy/
+* Site traffic statistics - https://hypestat.com
 * Threat intelligence
     * https://connectedtechnbiz.wordpress.com/tag/collective-intelligence-framework/
     * http://resources.infosecinstitute.com/open-source-threat-intelligence-tools-techniques/
