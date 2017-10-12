@@ -1,0 +1,1 @@
+An animated guide to Frequency Trails (aka Joyplots) - http://vis.design/2017/08/how-to-joyplot/
