@@ -88,3 +88,7 @@ Rootkit hunter
     * Word document with Macro analysis using sysmon - http://syspanda.com/index.php/2017/10/10/threat-hunting-sysmon-word-document-macro/
     * Collecting Windows firewall logs using sysmon - http://syspanda.com/index.php/2017/10/04/collecting-sending-windows-firewall-event-logs-elk/
 * FluentD vs Logstash - https://www.loomsystems.com/blog/single-post/2017/01/30/a-comparison-of-fluentd-vs-logstash-log-collector
+* Cybersift cyber attack map - https://medium.com/@cybersiftIO/introducing-the-cybersift-attack-map-c9ebc0cc4518
+* Cybershift documentation - https://github.com/CyberSift/CyberSift_Documentation
+* Twitter threat info list - https://twitter.com/foospidy/lists/threat-info
+* Using twitter for Indicators Of Compromise: https://medium.com/@cybersiftIO/using-twitter-as-a-source-of-indicators-of-compromise-bc6877fba629
