@@ -92,3 +92,7 @@ Rootkit hunter
 * Cybershift documentation - https://github.com/CyberSift/CyberSift_Documentation
 * Twitter threat info list - https://twitter.com/foospidy/lists/threat-info
 * Using twitter for Indicators Of Compromise: https://medium.com/@cybersiftIO/using-twitter-as-a-source-of-indicators-of-compromise-bc6877fba629
+* DFIR redefined - http://holisticinfosec.blogspot.in/2017/10/toolsmith-128-dfir-redefined-deeper.html
+* Flask-Bokeh integration - http://biobits.org/bokeh-flask.html
+* Security papers - http://www.thinkmind.org/
+* Intrusion detection using IOC based on best practices and windows log - www.thinkmind.org/index.php?view=article&articleid=icimp_2016_2_20_30032
