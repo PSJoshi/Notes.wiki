@@ -9,7 +9,6 @@
 * DDoS attack detection - https://mafiadoc.com/an-approach-of-ddos-attack-detection-using-classifiers-springer-link_59d494961723ddc3d48b4786.html
 * Anomaly detection using server logs - www.vtt.fi/inf/pdf/tiedotteet/2009/T2480.pdf
 * Log based anomaly detection - http://publications.lib.chalmers.se/records/fulltext/219089/219089.pdf
-
-anomaly detection engine for linux logs - https://github.com/openmainframeproject/ade
+* Anomaly detection engine for linux logs - https://github.com/openmainframeproject/ade
 
 
