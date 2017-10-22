@@ -8,3 +8,4 @@
 * Awesome AI Security - https://github.com/RandomAdversary/Awesome-AI-Security
 * Awesome Adversarial Machine Learning - https://github.com/yenchenlin/awesome-adversarial-machine-learning
 * Anomaly detection in network traffic using R - https://www.researchgate.net/publication/265031509_Using_R_for_Anomaly_Detection_in_Network_Traffic
+* Self learning network anomaly detection system - https://www.researchgate.net/publication/265032229_A_Self-Learning_Network_Anomaly_Detection_System_using_Majority_Voting
