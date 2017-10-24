@@ -5,3 +5,15 @@ DNS data, deciphering meaningful signals or insights from a vast number of DNS d
 
 Further, there are not many tools to help analyse DNS data in-depth as we may wish and that too in real time. Of course, some tools are commercially available but at an exorbitant cost.e.g. CISCO OpenDNS. The emergence of big data technologies like Apache Spark/Hadoop in open source will enable us to create/write a tool that can analyse terabytes of
 DNS data in real time. This, in turn, will allow us greater visibility into the DNS traffic patterns and will help us extract meaning insights/intelligence.
+
+### Links
+* Cyber hunting with DNS - https://www.corvil.com/blog/2016/cyber-hunting-with-dns
+* DNS Traffic analysis - https://svs.informatik.uni-hamburg.de/publications/2016/2016-04-15-Herrmann-DNS-Traffic-Analysis.pdf
+* Using DNS logs as security information source - https://www.petri.com/dns-security-information-source
+* Show me your DNS logs I will learn about you - https://blog.rootshell.be/2011/11/03/show-me-your-dns-logs-ill-learn-about-you/
+* Tenable Using log correlation engine to monitor DNS - http://static.tenable.com/prod_docs/LCE_DNS.pdf
+* Passive DNS monitoring essential for IR team - https://www.redcanary.com/blog/passive-dns-monitoring-your-ir-team-needs-it/
+* Network forensics with windows analytical logging - https://blogs.technet.microsoft.com/teamdhcp/2015/11/23/network-forensics-with-windows-dns-analytical-logging/
+* Identify threats with dns logging - http://networkstr.com/dnscentric/identify_threats_with_dns_logging
+
+
