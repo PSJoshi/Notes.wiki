@@ -10,5 +10,11 @@
 * Anomaly detection using server logs - www.vtt.fi/inf/pdf/tiedotteet/2009/T2480.pdf
 * Log based anomaly detection - http://publications.lib.chalmers.se/records/fulltext/219089/219089.pdf
 * Anomaly detection engine for linux logs - https://github.com/openmainframeproject/ade
+* Machine learning blogs - http://alexhwoods.com/category/machine-learning/
+* Decision tree explained in simple terms - https://medium.com/machine-learning-101/chapter-3-decision-trees-theory-e7398adac567
+* Random forest classifier - https://medium.com/machine-learning-101/chapter-5-random-forest-classifier-56dc7425c3e1
+* Similarity measures:
+    * http://techinpink.com/2017/08/04/implementing-similarity-measures-cosine-similarity-versus-jaccard-similarity/
+    * http://dataaspirant.com/2015/04/11/five-most-popular-similarity-measures-implementation-in-python/
 
 
