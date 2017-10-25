@@ -1,0 +1,1 @@
+* Color advice for cartography - http://colorbrewer2.org
