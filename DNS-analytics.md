@@ -15,5 +15,8 @@ DNS data in real time. This, in turn, will allow us greater visibility into the 
 * Passive DNS monitoring essential for IR team - https://www.redcanary.com/blog/passive-dns-monitoring-your-ir-team-needs-it/
 * Network forensics with windows analytical logging - https://blogs.technet.microsoft.com/teamdhcp/2015/11/23/network-forensics-with-windows-dns-analytical-logging/
 * Identify threats with dns logging - http://networkstr.com/dnscentric/identify_threats_with_dns_logging
-
+* DNS analytics - https://www.botconf.eu/wp-content/uploads/2014/12/2014-3.3-DNS-Analytics-Case-Study.pdf
+* DNS analytics dashboard - https://blog.cloudflare.com/dns-analytics/
+* Monitor DNS traffic  - Darkreading article - https://www.darkreading.com/analytics/threat-intelligence/5-ways-to-monitor-dns-traffic-for-security-threats/a/d-id/1315868?
+* Monitoring analytics - https://dyn.com/monitoring-analytics/
 
