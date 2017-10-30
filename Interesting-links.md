@@ -96,3 +96,6 @@ Rootkit hunter
 * Flask-Bokeh integration - http://biobits.org/bokeh-flask.html
 * Security papers - http://www.thinkmind.org/
 * Intrusion detection using IOC based on best practices and windows log - www.thinkmind.org/index.php?view=article&articleid=icimp_2016_2_20_30032
+* Windows Forensic analysis - make analysis great again - https://github.com/threeplanetssoftware/maga/blob/master/maga.bat
+* Similarity measures - https://github.com/saimadhu-polamuri/DataAspirant_codes/tree/master/Similarity_measures
+* Checking domain availability - http://www.bogotobogo.com/python/python_Web_scraping_with_selenium_for_domain_availability.php
