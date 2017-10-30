@@ -5,4 +5,4 @@
 * Malicious javascript detection using machine learning - http://www.cse.chalmers.se/edu/course/FDAT085/public/pdf/olof.pdf
 * Classify whether a given page is inaccessible - https://github.com/berkmancenter/py_classifurlr
 * Detect phishing or malicious domains - https://www.first.org/resources/papers/conf2016/FIRST-2016-14.pdf
-* Similarity measures - https://github.com/saimadhu-polamuri/DataAspirant_codes/tree/master/Similarity_measures
+* HP white paper - Analytics in security - https://www.hpe.com/h20195/v2/GetPDF.aspx/a00000103enw.pdf
