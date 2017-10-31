@@ -7,3 +7,4 @@
 * Detect phishing or malicious domains - https://www.first.org/resources/papers/conf2016/FIRST-2016-14.pdf
 * HP white paper - Analytics in security - https://www.hpe.com/h20195/v2/GetPDF.aspx/a00000103enw.pdf
 * DNS traffic analysis for network based malware detection - http://www2.imm.dtu.dk/pubdb/views/edoc_download.php/6309/pdf/imm6309.pdf
+* Forecasting cyber security incidents - http://web.eecs.umich.edu/~mingyan/pub/usenix15.pdf
