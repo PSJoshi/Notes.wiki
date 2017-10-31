@@ -16,5 +16,11 @@
 * Similarity measures:
     * http://techinpink.com/2017/08/04/implementing-similarity-measures-cosine-similarity-versus-jaccard-similarity/
     * http://dataaspirant.com/2015/04/11/five-most-popular-similarity-measures-implementation-in-python/
+* Data science handbook - https://notebooks.azure.com/jakevdp/libraries/PythonDataScienceHandbook
+* 10 statistical techniques to master - https://medium.com/towards-data-science/the-10-statistical-techniques-data-scientists-need-to-master-1ef6dbd531f7
+* Machine learning cheat sheets - https://medium.com/towards-data-science/top-6-cheat-sheets-novice-machine-engineers-need-5ea43d1be3de
+* Python clustering exercises - https://github.com/benjaminwilson/python-clustering-exercises
+* Tensorflow 101 - https://mubaris.com/2017-10-21/tensorflow-101
+* Bayesian modelling techniques in python  -https://github.com/markdregan/Bayesian-Modelling-in-Python
 
 
