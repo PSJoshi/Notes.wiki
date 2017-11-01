@@ -16,3 +16,8 @@
 * Machine learning and its cyber security applications - https://www.nccgroup.trust/globalassets/our-research/uk/whitepapers/2017/rise-of-the-machines-preliminaries-wp-new-template-final_web.pdf
 * Collection of deep learning cyber security papers - https://medium.com/@jason_trost/collection-of-deep-learning-cyber-security-research-papers-e1f856f71042
 * 4-trends in security data science - https://www.oreilly.com/ideas/4-trends-in-security-data-science-for-2017
+* Detecting lateral movement attacks through SMB - http://essay.utwente.nl/71415/1/Ullah_MA_EWI.pdf
+* Threat hunting workshop - https://www.slideshare.net/Splunk/threat-hunting-workshop-74957398
+* Practical machine learning in information security - https://conference.hitb.org/hitbsecconf2017ams/materials/D1T3%20-%20Clarence%20Chio%20and%20Anto%20Joseph%20-%20Practical%20Machine%20Learning%20in%20Infosecurity.pdf
+* Automated prevention of ransomeware using machine learning - https://www.rsaconference.com/writable/presentations/file_upload/spo2-t11_automated-prevention-of-ransomware-with-machine-learning-and-gpos.pdf
+* Malware detection using machine learning - https://www.slideshare.net/CysinfoCommunity/malware-detection-using-machine-learning
