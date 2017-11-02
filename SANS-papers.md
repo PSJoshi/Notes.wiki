@@ -1,0 +1,1 @@
+* Hunting log data through MS EXCEL - https://www.sans.org/reading-room/whitepapers/detection/hunting-log-data-excel-37745
