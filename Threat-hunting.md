@@ -1,3 +1,4 @@
 * Hunting for IOCs - https://isc.sans.edu/forums/diary/Hunting+for+IOCs+with+iocparser/20125/
 * APT notes - https://github.com/kbandla/APTnotes
 * Various malicious IP block lists - https://zeltser.com/malicious-ip-blocklists/
+* Awesome threat intelligence - https://github.com/hslatman/awesome-threat-intelligence
