@@ -1,3 +1,4 @@
+* Machine learning and cyber security links - https://www.kdnuggets.com/2017/01/machine-learning-cyber-security.html
 * Machine learning, Entropy, Fraud with Splunk - https://conf.splunk.com/session/2014/conf2014_FredWilmotSebastienTricaud_Security.pdf
 * Clearcut - https://speakerdeck.com/davidjbianco/getting-started-with-machine-learning-for-incident-detection
 * Using machine learning techniques to classify web sites - http://www.ce.pdn.ac.lk/ESCaPe/2015/papers/pp7.pdf
