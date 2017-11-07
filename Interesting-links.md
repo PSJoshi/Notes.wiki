@@ -99,3 +99,9 @@ Rootkit hunter
 * Windows Forensic analysis - make analysis great again - https://github.com/threeplanetssoftware/maga/blob/master/maga.bat
 * Similarity measures - https://github.com/saimadhu-polamuri/DataAspirant_codes/tree/master/Similarity_measures
 * Checking domain availability - http://www.bogotobogo.com/python/python_Web_scraping_with_selenium_for_domain_availability.php
+* Sentiment analysis of twitter feed - https://medium.com/@dmitryrastorguev/sentiment-analysis-of-twitter-timelines-61c73eeacedf
+* Google collaboratory - https://towardsdatascience.com/google-colaboratory-simplifying-data-science-workflow-c70059386323
+* FAME - malware analysis platform - https://github.com/certsocietegenerale/fame
+* Windows event2timeline - https://github.com/certsocietegenerale/event2timeline
+* Incident response methodologies - https://github.com/certsocietegenerale/IRM/tree/master/EN
+* Analyzing windows malware by API calls - https://blog.malwarebytes.com/threat-analysis/2017/10/analyzing-malware-by-api-calls/
