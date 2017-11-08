@@ -105,3 +105,10 @@ Rootkit hunter
 * Windows event2timeline - https://github.com/certsocietegenerale/event2timeline
 * Incident response methodologies - https://github.com/certsocietegenerale/IRM/tree/master/EN
 * Analyzing windows malware by API calls - https://blog.malwarebytes.com/threat-analysis/2017/10/analyzing-malware-by-api-calls/
+* Cheat sheet for Windows intrusion detection - https://techincidents.com/penetration-testing-cheat-sheet/
+* Virus detection with machine learning - http://www.lancaster.ac.uk/pg/richarc2/dissertation.pdf
+* Univ of Munich Research topics in machine learning for cyber security - https://www.sec.in.tum.de/i20/research
+* Machine learning for detection of malware - https://insights.sei.cmu.edu/sei_blog/2011/09/using-machine-learning-to-detect-malware-similarity.html
+* Use of machine learning techniques for malware analysis - http://cyberforensicator.com/2017/10/26/survey-on-the-usage-of-machine-learning-techniques-for-malware-analysis/
+* Antivirus using machine learning - https://github.com/llSourcell/antivirus_demo
+* SANS paper - Creating logging infrastructure - https://www.sans.org/reading-room/whitepapers/logging/creating-logging-infrastructure-38130
