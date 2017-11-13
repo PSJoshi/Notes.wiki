@@ -112,3 +112,4 @@ Rootkit hunter
 * Use of machine learning techniques for malware analysis - http://cyberforensicator.com/2017/10/26/survey-on-the-usage-of-machine-learning-techniques-for-malware-analysis/
 * Antivirus using machine learning - https://github.com/llSourcell/antivirus_demo
 * SANS paper - Creating logging infrastructure - https://www.sans.org/reading-room/whitepapers/logging/creating-logging-infrastructure-38130
+* User activities profiling on Linux system - https://ruxcon.org.au/assets/2017/slides/Session%20Recording%20Ruxcon%202017.pdf
