@@ -113,3 +113,4 @@ Rootkit hunter
 * Antivirus using machine learning - https://github.com/llSourcell/antivirus_demo
 * SANS paper - Creating logging infrastructure - https://www.sans.org/reading-room/whitepapers/logging/creating-logging-infrastructure-38130
 * User activities profiling on Linux system - https://ruxcon.org.au/assets/2017/slides/Session%20Recording%20Ruxcon%202017.pdf
+* Using Facebook osquery for incident response - https://github.com/palantir/osquery-configuration
