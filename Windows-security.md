@@ -15,3 +15,9 @@
 * http://softwarerecs.stackexchange.com/questions/27217/software-to-monitor-windows-api-calls-on-a-windows-7
 * http://stackoverflow.com/questions/10069796/api-monitoring-on-a-specific-process
 * https://www.lastline.com/papers/2015_kharraz_robertson_balzarotti_bilge_kirda_ransomware.pdf
+### Disable Windows telemetry
+* https://github.com/szotsaki/windows-telemetry-removal/blob/master/WindowsTelemetryRemoval.bat
+* https://www.ghacks.net/2017/02/11/blocking-telemetry-in-windows-7-and-8-1/
+* https://superuser.com/questions/972501/how-to-stop-microsoft-from-gathering-telemetry-data-from-windows-7-8-and-8-1
+### Disable ipv6 on Windows 
+* https://techjourney.net/disable-turn-off-ipv6-support-in-windows-10-8-1-8-7-vista/
