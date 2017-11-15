@@ -114,3 +114,6 @@ Rootkit hunter
 * SANS paper - Creating logging infrastructure - https://www.sans.org/reading-room/whitepapers/logging/creating-logging-infrastructure-38130
 * User activities profiling on Linux system - https://ruxcon.org.au/assets/2017/slides/Session%20Recording%20Ruxcon%202017.pdf
 * Using Facebook osquery for incident response - https://github.com/palantir/osquery-configuration
+* E-mail analytics - https://www.promodag.com/office-365-mailbox-traffic-and-size-reports
+* Scipython book - https://scipython.com/book
+* Webhoneypot using python simplehttpserver - https://community.saas.hpe.com/t5/Protect-Your-Assets/Leveraging-SimpleHTTPServer-as-a-Simple-Web-Honeypot/ba-p/279164#.WgvYy3BLfIM
