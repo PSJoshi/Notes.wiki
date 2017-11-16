@@ -22,3 +22,11 @@
 * Practical machine learning in information security - https://conference.hitb.org/hitbsecconf2017ams/materials/D1T3%20-%20Clarence%20Chio%20and%20Anto%20Joseph%20-%20Practical%20Machine%20Learning%20in%20Infosecurity.pdf
 * Automated prevention of ransomeware using machine learning - https://www.rsaconference.com/writable/presentations/file_upload/spo2-t11_automated-prevention-of-ransomware-with-machine-learning-and-gpos.pdf
 * Malware detection using machine learning - https://www.slideshare.net/CysinfoCommunity/malware-detection-using-machine-learning
+* Essential algorithms every ML engineer should know - https://towardsdatascience.com/essential-algorithms-every-ml-engineer-needs-to-know-3167b1e940f
+* Cognitive insights of Logz.io - https://logz.io/blog/announcing-logz-io-cognitive-insights/
+* Detection of ransomeware using machine learning - https://www.slideshare.net/cisoplatform7/automated-prevention-of-ransomware-with-machine-learning-and-gpos
+* Open source ML tools -https://github.com/jzadeh/aktaion2
+* Interesting repository - https://github.com/jzadeh
+* Threat hunting - https://www.slideshare.net/cisoplatform7/sacon-threat-hunting-chandra-prakash
+* Security automation - https://www.slideshare.net/cisoplatform7/sacon-automating-secops-murray-goldschmidt
+* Detecting malware even if it is encrypted - http://files.brucon.org/2017/002_Frantisek_Strask_Detecting_Malware_Event_When_Its_Encrypted.pdf
