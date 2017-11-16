@@ -117,3 +117,9 @@ Rootkit hunter
 * E-mail analytics - https://www.promodag.com/office-365-mailbox-traffic-and-size-reports
 * Scipython book - https://scipython.com/book
 * Webhoneypot using python simplehttpserver - https://community.saas.hpe.com/t5/Protect-Your-Assets/Leveraging-SimpleHTTPServer-as-a-Simple-Web-Honeypot/ba-p/279164#.WgvYy3BLfIM
+* Comparison of streaming applications - https://dzone.com/articles/spark-streaming-vs-kafka-stream-1
+* Building complex pipelines similar to Luigi, airflow - https://github.com/csurfer/pypette
+* Python for data science researcher - https://github.com/stefanv/
+* Learn Pandas - https://towardsdatascience.com/how-to-learn-pandas-108905ab4955
+* Essential algorithms every ML engineer should know - https://towardsdatascience.com/essential-algorithms-every-ml-engineer-needs-to-know-3167b1e940f
+* Cognitive insights of Logz.io - https://logz.io/blog/announcing-logz-io-cognitive-insights/
