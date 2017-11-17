@@ -5,3 +5,12 @@
 * Certificate transparency log update stream - https://certstream.calidog.io/
 * Scanlogd - TCP port scan detection tool - http://www.openwall.com/scanlogd/
 
+#### Certificate transparency reports
+* https://crt.sh/
+* https://censys.io/
+* https://developers.facebook.com/tools/ct/
+* https://google.com/transparencyreport/https/ct/
+#### ASN information
+* https://asn.cymru.com/cgi-bin/whois.cgi
+* http://bgp.he.net/
+
