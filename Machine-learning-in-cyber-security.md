@@ -30,3 +30,9 @@
 * Threat hunting - https://www.slideshare.net/cisoplatform7/sacon-threat-hunting-chandra-prakash
 * Security automation - https://www.slideshare.net/cisoplatform7/sacon-automating-secops-murray-goldschmidt
 * Detecting malware even if it is encrypted - http://files.brucon.org/2017/002_Frantisek_Strask_Detecting_Malware_Event_When_Its_Encrypted.pdf
+* Detect lateral movement with machine learning - https://github.com/JPCERTCC/DetectLM
+* Apache log file security analyzer - https://github.com/jensvoid/lorg
+* Experiments in machine learning - https://github.com/jeffbryner/machinelearning
+* Machine learning based DDoS detection - https://github.com/equalitie/learn2ban
+* Machine learning for your logs - https://github.com/gophergala2016/Pulse
+* Examples of machine learning from Elasticsearch - https://github.com/elastic/examples/tree/master/Machine%20Learning/Security%20Analytics%20Recipes
