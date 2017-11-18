@@ -123,3 +123,4 @@ Rootkit hunter
 * Learn Pandas - https://towardsdatascience.com/how-to-learn-pandas-108905ab4955
 * Essential algorithms every ML engineer should know - https://towardsdatascience.com/essential-algorithms-every-ml-engineer-needs-to-know-3167b1e940f
 * Cognitive insights of Logz.io - https://logz.io/blog/announcing-logz-io-cognitive-insights/
+* Mozilla operations security team - https://github.com/jeffbryner/opsec_wikimo
