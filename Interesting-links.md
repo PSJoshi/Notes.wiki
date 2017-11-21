@@ -124,3 +124,17 @@ Rootkit hunter
 * Essential algorithms every ML engineer should know - https://towardsdatascience.com/essential-algorithms-every-ml-engineer-needs-to-know-3167b1e940f
 * Cognitive insights of Logz.io - https://logz.io/blog/announcing-logz-io-cognitive-insights/
 * Mozilla operations security team - https://github.com/jeffbryner/opsec_wikimo
+* Twitter analytics - http://adilmoujahid.com/posts/2014/07/twitter-analytics/
+* Standford data mining course - http://web.stanford.edu/class/cs345a/
+* Find similar documents - https://github.com/streety/Full-text-visualisation
+* E-mail behaviour analysis - http://beneathdata.com/how-to/email-behavior-analysis/
+* Stock market analysis using python - https://www.quantinsti.com/blog/build-technical-indicators-in-python/
+* Dynamic DNS to identify threats - https://sites.google.com/site/nttrungmtwiki/home/it/data-mining/cyber-security/list-of-public-datasets
+* Detecting malicious certificates using Bro - https://www.slideshare.net/AndrewBeard1/detecting-malicious-ssl-certificates-using-bro
+#### Web log analysis
+* Pandas web log analysis - https://github.com/streety/pandas-web-log-analysis/blob/master/Log%20analysis%20presentation.ipynb
+* Visualizing apache access logs - http://graphistry.github.io/pygraphistry/html/Tutorial%20Part%202%20(Apache%20Logs).html
+* Time series analysis for network security - https://www.slideshare.net/mrphilroth/scipy2014
+* Building security threats models - https://www.endgame.com/blog/technical-blog/building-security-threat-models-time-series-analysis
+* Security data analysis - https://github.com/sooshie/Security-Data-Analysis
+* List of public security datasets - https://sites.google.com/site/nttrungmtwiki/home/it/data-mining/cyber-security/list-of-public-datasets
