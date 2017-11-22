@@ -138,3 +138,4 @@ Rootkit hunter
 * Building security threats models - https://www.endgame.com/blog/technical-blog/building-security-threat-models-time-series-analysis
 * Security data analysis - https://github.com/sooshie/Security-Data-Analysis
 * List of public security datasets - https://sites.google.com/site/nttrungmtwiki/home/it/data-mining/cyber-security/list-of-public-datasets
+* Finding periodic signal in time series data - http://qingkaikong.blogspot.in/2017/01/signal-processing-finding-periodic.html
