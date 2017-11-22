@@ -13,3 +13,4 @@
 * Identifying open source license and risk violations at scale - https://acmccs.github.io/papers/p2169-duanA.pdf
 * Real-Time Visualization of Network Behaviors for Situational Awareness - http://vizsec.org/files/2010/Best.pdf
 * Automated feature engineering for http tunnel detection - https://www.sciencedirect.com/science/article/pii/S0167404816000080?via%3Dihub
+* Periodicity detection in network traffic - https://www.math.leidenuniv.nl/scripties/MasterVanSplunder.pdf
