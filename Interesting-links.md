@@ -139,3 +139,7 @@ Rootkit hunter
 * Security data analysis - https://github.com/sooshie/Security-Data-Analysis
 * List of public security datasets - https://sites.google.com/site/nttrungmtwiki/home/it/data-mining/cyber-security/list-of-public-datasets
 * Finding periodic signal in time series data - http://qingkaikong.blogspot.in/2017/01/signal-processing-finding-periodic.html
+* Undetectable backdoored PE files - https://haiderm.com/fully-undetectable-backdooring-pe-files/
+* SSL security landscape - https://depthsecurity.com/blog/pins-and-staples-enhanced-ssl-security
+* Security controls - https://www.sans.org/security-resources/posters/20-critical-security-controls/55/download
+* Rapid7 CIS security controls - https://blog.rapid7.com/2017/03/02/the-cis-critical-controls-explained-control-1-inventory-of-authorized-and-unauthorized-devices/
