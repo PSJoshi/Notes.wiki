@@ -14,3 +14,9 @@
 * Real-Time Visualization of Network Behaviors for Situational Awareness - http://vizsec.org/files/2010/Best.pdf
 * Automated feature engineering for http tunnel detection - https://www.sciencedirect.com/science/article/pii/S0167404816000080?via%3Dihub
 * Periodicity detection in network traffic - https://www.math.leidenuniv.nl/scripties/MasterVanSplunder.pdf
+* Monitoring darknets for malicious activities - http://home.iitk.ac.in/~nihkilv/cs396a/pres.pdf
+* Detecting slow port scanning with Bro - https://brage.bibsys.no/xmlui/bitstream/handle/11250/144028/RLarsen_2013.pdf?sequence=1
+* Design, analysis and presentation of IDS - http://manualzz.com/doc/9555242/design--analysis-and-presentation-of-intrusion-detection-...
+* Flow based intrusion detection: techniques and challanges - http://www.sciencedirect.com/science/article/pii/S0167404817301165
+* Detection of network scan attacks using flow data - http://referaat.cs.utwente.nl/conference/9/paper/6922/detection-of-network-scan-attacks-using-flow-data.pdf
+* Machine learning analysis of real log data - http://css.csail.mit.edu/6.858/2017/projects/bcarter.pdf
