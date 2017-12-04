@@ -38,3 +38,27 @@ Disk allocation
 ----------------- 
 $ curl -XGET http://localhost:9200/_cat/allocation?format=json
 
+
+* Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
+
+Elasticsearch monitoring
+------------------------
+* https://www.opsview.com/resources/elasticsearch/blog/elasticsearch-monitoring-tools
+* https://medium.com/@dionnis/elasticsearch-monitoring-and-maintenance-tools-research-18c5fb45a747
+* https://sematext.com/blog/x-pack-alternatives/
+* https://stackify.com/monitoring-elasticsearch-getting-right/
+
+* Extract elastic metrics and send it to grafana - https://github.com/trevorndodds/elasticsearch-metrics
+* Openstack monitoring - https://logz.io/blog/openstack-monitoring/
+* Monitor elasticsearch using graphite/grafana - https://logz.io/blog/monitor-elasticsearch-graphite-grafana/
+* Send elastic statistics to graphite - https://github.com/mattweber/es2graphite
+* Heartbeat monitoring using ELK - https://dzone.com/articles/monitor-service-uptime-with-heartbeat-and-the-elk
+
+
+Elasticsearch tunning
+----------------------
+* Choosing a size for elastic nodes - https://qbox.io/support/article/choosing-a-size-for-nodes
+* 10 elastic metrics to watch for - https://www.oreilly.com/ideas/10-elasticsearch-metrics-to-watch
+* Configuring elastic for high performance - https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
+
+
