@@ -39,7 +39,7 @@ Disk allocation
 $ curl -XGET http://localhost:9200/_cat/allocation?format=json
 
 
-* Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
+#### Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
 
 Elasticsearch monitoring
 ------------------------
