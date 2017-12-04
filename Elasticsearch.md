@@ -15,3 +15,26 @@ $ curl -XDELETE 'http://localhost:9200/bookstore/book/1'
 
 Get statistics of elastic database - say, threats_db
 $ curl -XGET 'http://localhost:9200/threats_db/_stats?pretty'
+
+Node stats
+-----------
+$ curl -XGET http://localhost:9200/_nodes/esnode0/stats?pretty
+
+curl -XGET http://localhost:9200/_cat/nodes?v&h=n
+
+Cluster health  
+----------------
+$ curl -XGET http://localhost:9200/_cluster/health?format=json
+
+Indices health
+---------------
+$ curl -XGET http://localhost:9200/_cluster/health?level=indices&format=json
+
+Shards health
+-------------
+$ curl -XGET http://localhost:9200/_cluster/health?level=shards&format=json
+
+Disk allocation
+----------------- 
+$ curl -XGET http://localhost:9200/_cat/allocation?format=json
+
