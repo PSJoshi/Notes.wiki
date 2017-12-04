@@ -13,4 +13,5 @@
 #### ASN information
 * https://asn.cymru.com/cgi-bin/whois.cgi
 * http://bgp.he.net/
-
+#### Google public DNS
+* https://dns.google.com/
