@@ -143,3 +143,5 @@ Rootkit hunter
 * SSL security landscape - https://depthsecurity.com/blog/pins-and-staples-enhanced-ssl-security
 * Security controls - https://www.sans.org/security-resources/posters/20-critical-security-controls/55/download
 * Rapid7 CIS security controls - https://blog.rapid7.com/2017/03/02/the-cis-critical-controls-explained-control-1-inventory-of-authorized-and-unauthorized-devices/
+* Detecting spoofed packets - https://security.stackexchange.com/questions/31999/how-are-spoofed-packets-detected
+* Monitoring of Windows logs with ELK - http://www.ubersec.com/2017/12/03/monitoring-for-windows-event-logs-and-the-untold-story-of-proper-elk-integration/
