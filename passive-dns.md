@@ -1,3 +1,14 @@
+#### Passive DNS services:
+* 360.cn : http://www.passivedns.cn
+* BFK.de : No registration required, but please, please ready their usage policy at http://www.bfk.de/bfk_dnslogger.html
+* CIRCL : https://www.circl.lu/services/passive-dns/
+* DNSDB (Farsight Security) : https://api.dnsdb.info/
+* PassiveTotal : https://www.passivetotal.org
+* RiskIQ : https://github.com/RiskIQ/python_api/blob/master/LICENSE
+* VirusTotal : https://www.virustotal.com
+* RiskIQ community portal :https://community.riskiq.com/
+* DNS recon and research - https://dnsdumpster.com
+
 ### Passive dns collectors
 * Redis-python based using tshark
     http://www.kitploit.com/2016/08/pdns2-passive-dns-v2.html
