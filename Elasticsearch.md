@@ -60,5 +60,7 @@ Elasticsearch tunning
 * Choosing a size for elastic nodes - https://qbox.io/support/article/choosing-a-size-for-nodes
 * 10 elastic metrics to watch for - https://www.oreilly.com/ideas/10-elasticsearch-metrics-to-watch
 * Configuring elastic for high performance - https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
-
+* Elasticsearch configuration and performance tunning - http://ozzimpact.github.io/development/elasticsearch-configuration-tuning
+* Get most of elastic logs - https://logmatic.io/blog/get-the-most-of-your-elasticsearch-logs/
+* Elasticsearch high performance tunning - https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
 
