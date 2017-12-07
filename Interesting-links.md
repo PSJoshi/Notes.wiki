@@ -145,3 +145,8 @@ Rootkit hunter
 * Rapid7 CIS security controls - https://blog.rapid7.com/2017/03/02/the-cis-critical-controls-explained-control-1-inventory-of-authorized-and-unauthorized-devices/
 * Detecting spoofed packets - https://security.stackexchange.com/questions/31999/how-are-spoofed-packets-detected
 * Monitoring of Windows logs with ELK - http://www.ubersec.com/2017/12/03/monitoring-for-windows-event-logs-and-the-untold-story-of-proper-elk-integration/
+* Sign PDF document - 
+    * https://www.kryptokoder.com/download.html
+    * https://github.com/zejn/signedpdf
+* Security log analysis training - https://scholarworks.iu.edu/dspace/bitstream/handle/2022/21529/2017%20GPN%20AHM%20Security%20Log%20Analysis%20training.pdf
+* Setting up malware analysis lab at home - https://www.alienvault.com/blogs/security-essentials/building-a-home-lab-to-become-a-malware-hunter-a-beginners-guide
