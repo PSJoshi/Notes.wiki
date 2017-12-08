@@ -15,3 +15,8 @@
 * http://bgp.he.net/
 #### Google public DNS
 * https://dns.google.com/
+#### DNS records
+* https://dnsrecords.io
+* https://www.ultratools.com
+* https://mxtoolbox.com/
+* http://viewdns.info/
