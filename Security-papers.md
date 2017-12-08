@@ -20,3 +20,4 @@
 * Flow based intrusion detection: techniques and challanges - http://www.sciencedirect.com/science/article/pii/S0167404817301165
 * Detection of network scan attacks using flow data - http://referaat.cs.utwente.nl/conference/9/paper/6922/detection-of-network-scan-attacks-using-flow-data.pdf
 * Machine learning analysis of real log data - http://css.csail.mit.edu/6.858/2017/projects/bcarter.pdf
+* HP Labs papers - https://www.labs.hpe.com/publications
