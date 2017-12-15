@@ -8,3 +8,4 @@
 * Bro some useful scripts - https://github.com/anthonykasza/scratch_pad
 * Bro write snort like signatures - https://www.bro.org/sphinx/frameworks/signatures.html
 * Exfilteration Bro scripts from Evernote security - https://github.com/evernote/bro-scripts
+* Bro useful script from reservoir labs - https://github.com/reservoirlabs/bro-scripts
