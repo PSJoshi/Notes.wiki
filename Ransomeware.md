@@ -1,0 +1,2 @@
+* UNVEIL: A Large-Scale, Automated Approach to Detecting Ransomware - https://www.usenix.org/system/files/conference/usenixsecurity16/sec16_paper_kharraz.pdf
+* Detecting ransomeware is not that complex - https://www.blackhat.com/docs/us-15/materials/us-15-Kirda-Most-Ransomware-Isn%E2%80%99t-As-Complex-As-You-Might-Think-wp.pdf
