@@ -150,3 +150,5 @@ Rootkit hunter
     * https://github.com/zejn/signedpdf
 * Security log analysis training - https://scholarworks.iu.edu/dspace/bitstream/handle/2022/21529/2017%20GPN%20AHM%20Security%20Log%20Analysis%20training.pdf
 * Setting up malware analysis lab at home - https://www.alienvault.com/blogs/security-essentials/building-a-home-lab-to-become-a-malware-hunter-a-beginners-guide
+* Process monitor log analysis - https://github.com/MotiBa/ProcessMonitorAnalyzeMalware
+* Sysmon configuration - https://github.com/MotiBa/Sysmon/blob/master/config_v8.xml
