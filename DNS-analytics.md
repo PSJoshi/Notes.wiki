@@ -20,3 +20,4 @@ DNS data in real time. This, in turn, will allow us greater visibility into the 
 * Monitor DNS traffic  - Darkreading article - https://www.darkreading.com/analytics/threat-intelligence/5-ways-to-monitor-dns-traffic-for-security-threats/a/d-id/1315868?
 * Monitoring analytics - https://dyn.com/monitoring-analytics/
 * DNS analysis - https://cyberdefenses.com/chrime-and-constellation/
+* Keep track of newly registered domains/expired domains - https://isc.sans.edu/forums/diary/Tracking+Newly+Registered+Domains/23127/
