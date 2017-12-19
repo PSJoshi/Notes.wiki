@@ -152,3 +152,5 @@ Rootkit hunter
 * Setting up malware analysis lab at home - https://www.alienvault.com/blogs/security-essentials/building-a-home-lab-to-become-a-malware-hunter-a-beginners-guide
 * Process monitor log analysis - https://github.com/MotiBa/ProcessMonitorAnalyzeMalware
 * Sysmon configuration - https://github.com/MotiBa/Sysmon/blob/master/config_v8.xml
+* Citizen Lab Security Planner - https://securityplanner.org
+* IPython notebook on Keras, Perceptron etc - https://github.com/julienr/ipynb_playground
