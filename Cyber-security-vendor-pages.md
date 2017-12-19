@@ -48,5 +48,6 @@
   * https://www.hexadite.com/
   * https://www.cyberark.com/
 * SIEM vendors - http://www.crn.com/slide-shows/security/300084029/2017-security-100-20-coolest-siem-and-threat-detection-vendors.htm
-* http://www.infosecurityproductsguide.com/world/
-http://www.infosecurityproductsguide.com/industry/
+* Information security products guide
+  * http://www.infosecurityproductsguide.com/world/
+  * http://www.infosecurityproductsguide.com/industry/
