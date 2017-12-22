@@ -9,3 +9,7 @@
 * Bro write snort like signatures - https://www.bro.org/sphinx/frameworks/signatures.html
 * Exfilteration Bro scripts from Evernote security - https://github.com/evernote/bro-scripts
 * Bro useful script from reservoir labs - https://github.com/reservoirlabs/bro-scripts
+
+### Interesting papers
+* Protocol detection capabilities in Bro - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
+* On using machine learning in network intrusion detection - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
