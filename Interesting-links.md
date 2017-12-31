@@ -154,3 +154,5 @@ Rootkit hunter
 * Sysmon configuration - https://github.com/MotiBa/Sysmon/blob/master/config_v8.xml
 * Citizen Lab Security Planner - https://securityplanner.org
 * IPython notebook on Keras, Perceptron etc - https://github.com/julienr/ipynb_playground
+* Axeman is a utility to retrieve certificates from Certificate Transparency Lists (CTLs)  - https://github.com/CaliDog/Axeman
+* Tweets metadata analyzer - https://github.com/x0rz/tweets_analyzer
