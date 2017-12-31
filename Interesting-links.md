@@ -156,3 +156,5 @@ Rootkit hunter
 * IPython notebook on Keras, Perceptron etc - https://github.com/julienr/ipynb_playground
 * Axeman is a utility to retrieve certificates from Certificate Transparency Lists (CTLs)  - https://github.com/CaliDog/Axeman
 * Tweets metadata analyzer - https://github.com/x0rz/tweets_analyzer
+* Text mining resources - https://github.com/stepthom/text_mining_resources
+* Applied Data Science with Python by University of Michigan - https://github.com/Qian-Han/coursera-Applied-Data-Science-with-Python
