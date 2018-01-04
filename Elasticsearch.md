@@ -38,6 +38,17 @@ Disk allocation
 ----------------- 
 $ curl -XGET http://localhost:9200/_cat/allocation?format=json
 
+List all indices
+------------------
+$ curl -XGET "http://localhost:9200/_cat/indices?v"
+
+Count the no of documents in index(vulnerabilities)
+----------------------------------------------------
+$ curl -XGET "http://localhost:9200/vulnerabilites/ssllabs/_count"
+
+Get mapping
+------------
+$ curl -XGET http://localhost:9200/http-2017.12.31/_mapping
 
 #### Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
 
