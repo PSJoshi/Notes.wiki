@@ -26,7 +26,7 @@ Node stats
 $ curl -XGET http://localhost:9200/_nodes/esnode0/stats?pretty
 ```
 ```
-curl -XGET http://localhost:9200/_cat/nodes?v&h=n
+$ curl -XGET http://localhost:9200/_cat/nodes?v&h=n
 ```
 Cluster health  
 ----------------
@@ -80,7 +80,7 @@ $ curl -H 'Content-Type: application/json' -XPUT "http://localhost:9200/vulnerab
 Pass json mappings to elastic index
 ------------------------------------
 ```
-curl -H "Content-Type: application/json" -XPUT --data @elastic-mappings.json http://localhost:9200/vulnerabilities
+$ curl -H "Content-Type: application/json" -XPUT --data @elastic-mappings.json http://localhost:9200/vulnerabilities
 ```
 
 ### Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
