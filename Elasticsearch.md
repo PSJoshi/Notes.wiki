@@ -50,6 +50,23 @@ Get mapping
 ------------
 $ curl -XGET http://localhost:9200/http-2017.12.31/_mapping
 
+Create index using curl
+------------------------
+$ curl -H 'Content-Type: application/json' -XPUT "http://localhost:9200/vulnerabilites" -d \
+'{
+	"settings": {
+		"index": {
+			"refresh_interval": "15s",
+			"number_of_shards": 2,
+			"number_of_replicas": 1
+		}
+	}
+}'
+
+Pass json mappings to elastic index
+------------------------------------
+curl -H "Content-Type: application/json" -XPUT --data @elastic-mappings.json http://localhost:9200/vulnerabilities
+
 
 ### Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
 
