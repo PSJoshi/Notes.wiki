@@ -50,7 +50,8 @@ Get mapping
 ------------
 $ curl -XGET http://localhost:9200/http-2017.12.31/_mapping
 
-#### Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
+
+### Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
 
 Elasticsearch monitoring
 ------------------------
