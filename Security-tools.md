@@ -28,3 +28,14 @@
 * ssllabs-scan - Command line tool for the API for SSL Labs, a universally referenced HTTPS evaluation and grading tool for public-facing websites - https://github.com/ssllabs/ssllabs-scan
 * site-inspector - Scan a domain for various web/HTTP-related properties, including HTTPS support - https://github.com/benbalter/site-inspector
 * mixed-content-scan - Command line tool for walking over a website and scanning for the use of insecure resources - https://github.com/bramus/mixed-content-scan
+
+### Site reputation checks
+* Siteadvisor - http://www.siteadvisor.com/sites/twitter.com
+* Google - http://www.google.com/safebrowsing/diagnostic?site=twitter.com
+* Sucuri - http://sitecheck.sucuri.net/results/twitter.com
+* Norton - http://safeweb.norton.com/report/show?url=twitter.com
+* Browser defender - http://www.browserdefender.com/site/twitter.com
+
+### Whois details
+* APNIC Whois JSON service - http://wq.apnic.net/whois-search/query?searchtext=59.185.237.33
+* ARIN Whois UI - http://whois.arin.net/ui/
