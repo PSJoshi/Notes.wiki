@@ -9,6 +9,9 @@
 * Bro write snort like signatures - https://www.bro.org/sphinx/frameworks/signatures.html
 * Exfilteration Bro scripts from Evernote security - https://github.com/evernote/bro-scripts
 * Bro useful script from reservoir labs - https://github.com/reservoirlabs/bro-scripts
+* Producer-consumer ratio for data ex-filteration:
+    * PCR script - https://github.com/reservoirlabs/bro-producer-consumer-ratio
+    * PCR presentation - http://resources.sei.cmu.edu/asset_files/Presentation/2014_017_001_90063.pdf
 
 ### Interesting papers
 * Protocol detection capabilities in Bro - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
