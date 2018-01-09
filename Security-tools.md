@@ -11,8 +11,8 @@
 * https://developers.facebook.com/tools/ct/
 * https://google.com/transparencyreport/https/ct/
 #### ASN information
-* https://asn.cymru.com/cgi-bin/whois.cgi
-* http://bgp.he.net/
+* Team Cymru  - https://asn.cymru.com/cgi-bin/whois.cgi
+* Hurricane Electric Internet Services - https://bgp.he.net/
 #### Google public DNS
 * https://dns.google.com/
 #### DNS records
@@ -45,3 +45,10 @@
 * Zoomeye - https://www.zoomeye.org/
 * Censys.io - https://censys.io/ 
 
+### Free Vulnerability scanners
+* OpenVAS - http://www.openvas.org/
+* Retina CS community - http://go.beyondtrust.com/cscommunity
+* Microsoft baseline security analyzer - http://www.microsoft.com/en-us/download/details.aspx?id=7558
+* Nexpose - http://www.rapid7.com/products/nexpose/
+* Tripwire Securecheq - http://www.tripwire.com/securecheq/
+* Qualys freescan - https://www.qualys.com/forms/freescan/
