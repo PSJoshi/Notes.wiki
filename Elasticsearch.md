@@ -82,8 +82,14 @@ Pass json mappings to elastic index
 ```
 $ curl -H "Content-Type: application/json" -XPUT --data @elastic-mappings.json http://localhost:9200/vulnerabilities
 ```
+Return all the records
+-----------------------
+```
+$ curl -XGET http://localhost:9200/nodes_stats/_search?pretty=true&q={'matchAll':{''}}
+```
 
-### Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
+* elastic cheatsheet - http://elasticsearch-cheatsheet.jolicode.com/
+* Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
 
 Elasticsearch monitoring
 ------------------------
