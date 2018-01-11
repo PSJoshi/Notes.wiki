@@ -171,13 +171,14 @@ Elasticsearch monitoring
 * https://medium.com/@dionnis/elasticsearch-monitoring-and-maintenance-tools-research-18c5fb45a747
 * https://sematext.com/blog/x-pack-alternatives/
 * https://stackify.com/monitoring-elasticsearch-getting-right/
+* Elasticsearch performance monitoring - https://www.datadoghq.com/blog/monitor-elasticsearch-performance-metrics
 
 * Extract elastic metrics and send it to grafana - https://github.com/trevorndodds/elasticsearch-metrics
 * Openstack monitoring - https://logz.io/blog/openstack-monitoring/
 * Monitor elasticsearch using graphite/grafana - https://logz.io/blog/monitor-elasticsearch-graphite-grafana/
 * Send elastic statistics to graphite - https://github.com/mattweber/es2graphite
 * Heartbeat monitoring using ELK - https://dzone.com/articles/monitor-service-uptime-with-heartbeat-and-the-elk
-
+* Elasticsearch as time series data store - https://www.elastic.co/blog/elasticsearch-as-a-time-series-data-store
 
 Elasticsearch tunning
 ----------------------
