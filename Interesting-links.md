@@ -158,3 +158,7 @@ Rootkit hunter
 * Tweets metadata analyzer - https://github.com/x0rz/tweets_analyzer
 * Text mining resources - https://github.com/stepthom/text_mining_resources
 * Applied Data Science with Python by University of Michigan - https://github.com/Qian-Han/coursera-Applied-Data-Science-with-Python
+* Anomaly detector for RIPE DNS measurements - https://github.com/ripe-dns-anomaly/anomalyDetector
+* Automatic DDos detection and botnet classifier - https://github.com/equalitie/BotHound
+* Apache bad bot blocker - https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker
+* Infosec reference - https://github.com/rmusser01/Infosec_Reference
