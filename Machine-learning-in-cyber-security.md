@@ -37,3 +37,5 @@
 * Machine learning for your logs - https://github.com/gophergala2016/Pulse
 * Examples of machine learning from Elasticsearch - https://github.com/elastic/examples/tree/master/Machine%20Learning/Security%20Analytics%20Recipes
 * Sophos article on machine learning in cyber security - https://www.sophos.com/en-us/medialibrary/PDFs/technical-papers/MachineLearningforCybersecurityDemystifiedbySophos.pdf?la=en
+* Anomaly detector for RIPE DNS measurements - https://github.com/ripe-dns-anomaly/anomalyDetector
+* Automatic DDos detection and botnet classifier - https://github.com/equalitie/BotHound
