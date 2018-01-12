@@ -162,3 +162,5 @@ Rootkit hunter
 * Automatic DDos detection and botnet classifier - https://github.com/equalitie/BotHound
 * Apache bad bot blocker - https://github.com/mitchellkrogza/apache-ultimate-bad-bot-blocker
 * Infosec reference - https://github.com/rmusser01/Infosec_Reference
+* How to index and query using haystack and elastic - https://code.tutsplus.com/articles/how-to-index-and-query-data-with-haystack-and-elasticsearch-in-python--cms-29492
+* Powershell suite - https://github.com/FuzzySecurity/PowerShell-Suite
