@@ -39,3 +39,8 @@
 * Sophos article on machine learning in cyber security - https://www.sophos.com/en-us/medialibrary/PDFs/technical-papers/MachineLearningforCybersecurityDemystifiedbySophos.pdf?la=en
 * Anomaly detector for RIPE DNS measurements - https://github.com/ripe-dns-anomaly/anomalyDetector
 * Automatic DDos detection and botnet classifier - https://github.com/equalitie/BotHound
+* https://www.linkedin.com/pulse/data-science-approach-network-security-using-machine-learning-osman
+* Data hacking from click-security - https://clicksecurity.github.io/data_hacking/
+* Time series anomaly detection in network traffic - https://jask.ai/time-series-anomaly-detection-in-network-traffic-a-use-case-for-deep-neural-networks/
+* Threat hunting examples - https://jask.ai/httpswww-linkedin-compulsepentesting-your-hands-tied-big-data-part-2-daniel-scarberrytrkhp-feed-article-title-publish/
+* Data driven approach for machine learning - https://brage.bibsys.no/xmlui/bitstream/handle/11250/2403053/LCAndersen_2016.pdf?sequence=1
