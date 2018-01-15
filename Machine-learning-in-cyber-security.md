@@ -44,3 +44,4 @@
 * Time series anomaly detection in network traffic - https://jask.ai/time-series-anomaly-detection-in-network-traffic-a-use-case-for-deep-neural-networks/
 * Threat hunting examples - https://jask.ai/httpswww-linkedin-compulsepentesting-your-hands-tied-big-data-part-2-daniel-scarberrytrkhp-feed-article-title-publish/
 * Data driven approach for machine learning - https://brage.bibsys.no/xmlui/bitstream/handle/11250/2403053/LCAndersen_2016.pdf?sequence=1
+* Malicious url detection using machine learning - https://cseweb.ucsd.edu/~savage/papers/TIST11.pdf
