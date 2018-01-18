@@ -37,6 +37,7 @@
 * Browser defender - http://www.browserdefender.com/site/twitter.com
 
 ### Whois details
+* DomainTools - http://whois.domaintools.com
 * APNIC Whois JSON service - http://wq.apnic.net/whois-search/query?searchtext=59.185.237.33
 * ARIN Whois UI - http://whois.arin.net/ui/
 
