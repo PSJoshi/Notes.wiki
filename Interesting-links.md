@@ -166,3 +166,4 @@ Rootkit hunter
 * Powershell suite - https://github.com/FuzzySecurity/PowerShell-Suite
 * Detect Powershell attacks - http://securityaffairs.co/wordpress/65570/hacking/powershell-attacks.html
 * Memory forensics investigation using volatility - http://www.hackingarticles.in/memory-forensics-investigation-using-volatility-part-1/
+* Track file system changes - https://github.com/sandovsky/auditor
