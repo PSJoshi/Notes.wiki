@@ -164,3 +164,5 @@ Rootkit hunter
 * Infosec reference - https://github.com/rmusser01/Infosec_Reference
 * How to index and query using haystack and elastic - https://code.tutsplus.com/articles/how-to-index-and-query-data-with-haystack-and-elasticsearch-in-python--cms-29492
 * Powershell suite - https://github.com/FuzzySecurity/PowerShell-Suite
+* Detect Powershell attacks - http://securityaffairs.co/wordpress/65570/hacking/powershell-attacks.html
+* Memory forensics investigation using volatility - http://www.hackingarticles.in/memory-forensics-investigation-using-volatility-part-1/
