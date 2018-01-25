@@ -167,3 +167,5 @@ Rootkit hunter
 * Detect Powershell attacks - http://securityaffairs.co/wordpress/65570/hacking/powershell-attacks.html
 * Memory forensics investigation using volatility - http://www.hackingarticles.in/memory-forensics-investigation-using-volatility-part-1/
 * Track file system changes - https://github.com/sandovsky/auditor
+* Tracking ssllabs-api report using OSSEC - https://blog.rootshell.be/2015/05/18/tracking-ssl-issues-with-the-ssl-labs-api/
+* Tracking reputation of GOV sites - https://www.digitalgov.gov/2015/06/03/taking-the-pulse-of-the-federal-governments-web-presence/
