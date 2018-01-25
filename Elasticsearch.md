@@ -161,6 +161,9 @@ Cluster restarts can be quite common and as a result, you will prefer to have a 
 * http://www.wilfred.me.uk/blog/2015/01/31/taming-a-wild-elasticsearch-cluster/
 * http://www.slideshare.net/kucrafal/scaling-massive-elastic-search-clusters-rafa-ku-sematext
 * https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
+* https://logz.io/blog/elasticsearch-mapping/
+* https://sarahleejane.github.io/learning/python/2015/10/14/creating-an-elastic-search-index-with-python.html
+* http://bluesock.org/~willkg/blog/dev/elasticsearch_part1_index.html
 
 * elastic cheatsheet - http://elasticsearch-cheatsheet.jolicode.com/
 * Awesome elasticsearch - https://github.com/dzharii/awesome-elasticsearch
