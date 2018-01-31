@@ -20,6 +20,9 @@
 * https://www.ultratools.com
 * https://mxtoolbox.com/
 * http://viewdns.info/
+* https://passivedns.mnemonic.no/search
+* https://www.farsightsecurity.com
+* https://www.passivetotal.org
 
 ### SSL checks
 * crt.sh - An open source public viewer for Certificate Transparency logs. - https://crt.sh/
