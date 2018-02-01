@@ -3,6 +3,9 @@
 * Various malicious IP block lists - https://zeltser.com/malicious-ip-blocklists/
 * Awesome threat intelligence - https://github.com/hslatman/awesome-threat-intelligence
 
-## Crypto currency mining domains:
+### Crypto currency mining domains:
 * https://github.com/Marfjeh/coinhive-block
 * https://github.com/ZeroDot1/CoinBlockerLists
+
+### IP block list
+* IP blacklist from Talos, Cisco - http://www.talosintelligence.com/documents/ip-blacklist
