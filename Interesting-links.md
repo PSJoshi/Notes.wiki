@@ -169,3 +169,6 @@ Rootkit hunter
 * Track file system changes - https://github.com/sandovsky/auditor
 * Tracking ssllabs-api report using OSSEC - https://blog.rootshell.be/2015/05/18/tracking-ssl-issues-with-the-ssl-labs-api/
 * Tracking reputation of GOV sites - https://www.digitalgov.gov/2015/06/03/taking-the-pulse-of-the-federal-governments-web-presence/
+* Tracking attack indicators in logs - https://www.sans.org/reading-room/whitepapers/logging/detecting-attacks-web-applications-log-files-2074
+* CISCO interesting presentations - https://www.talosintelligence.com/resources#presentations
+* GLPI - Free IT  and assest management software - http://glpi-project.org
