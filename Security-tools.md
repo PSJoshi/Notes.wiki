@@ -56,3 +56,6 @@
 * Nexpose - http://www.rapid7.com/products/nexpose/
 * Tripwire Securecheq - http://www.tripwire.com/securecheq/
 * Qualys freescan - https://www.qualys.com/forms/freescan/
+
+* Screen shot machine - http://screenshotmachine.com/
+* Get link information - http://getlinkinfo.com
