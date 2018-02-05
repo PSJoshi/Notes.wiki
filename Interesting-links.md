@@ -172,3 +172,4 @@ Rootkit hunter
 * Tracking attack indicators in logs - https://www.sans.org/reading-room/whitepapers/logging/detecting-attacks-web-applications-log-files-2074
 * CISCO interesting presentations - https://www.talosintelligence.com/resources#presentations
 * GLPI - Free IT  and assest management software - http://glpi-project.org
+* Regular expressions for detection of phishing mails - https://github.com/SwiftOnSecurity/PhishingRegex
