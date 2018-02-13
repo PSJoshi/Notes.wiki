@@ -2,7 +2,9 @@
 * Detecting ransomeware is not that complex - https://www.blackhat.com/docs/us-15/materials/us-15-Kirda-Most-Ransomware-Isn%E2%80%99t-As-Complex-As-You-Might-Think-wp.pdf
 * Anomaly detection vs ransomeware - https://medium.com/@cybersiftIO/anomaly-detection-vs-ransomware-b83510a3a860
 * More anomaly detection vs ransomeware - https://towardsdatascience.com/more-anomaly-detection-vs-ransomware-4ef23f8ae5f
+
 ### Papers
 * Scaife, N., Carter, H., Traynor, P. and Butler, K.R., 2016, June. Cryptolock (and drop it): stopping ransomware attacks on user data. In Distributed Computing Systems (ICDCS), 2016 IEEE 36th International Conference on (pp. 303–312). IEEE.
 * Mbol, F., Robert, J.M. and Sadighian, A., 2016, November. An efficient approach to detect torrentlocker ransomware in computer systems. In International Conference on Cryptology and Network Security (pp. 532–541). Springer International Publishing.
+* Detection and classification of malicious process using system call analysis - http://www.datafusionlab.org/sites/default/files/publications/rcanzanese_thesis.pdf
 
