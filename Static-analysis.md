@@ -1,0 +1,1 @@
+* Static analysis of executable files - https://www.sentinelone.com/blog/detecting-malware-pre-execution-static-analysis-machine-learning/
