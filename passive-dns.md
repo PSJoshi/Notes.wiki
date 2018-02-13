@@ -111,4 +111,4 @@ https://zeltser.com/networkminer-for-analyzing-network-traffic/
 
 http://www.capanalysis.net/ca/
 https://www.netfort.com/cloud-based-pcap-analysis/
-
+* passive dns monitoring - https://www.redcanary.com/blog/passive-dns-monitoring-your-ir-team-needs-it/
