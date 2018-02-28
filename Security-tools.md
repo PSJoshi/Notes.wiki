@@ -57,6 +57,8 @@
 * Tripwire Securecheq - http://www.tripwire.com/securecheq/
 * Qualys freescan - https://www.qualys.com/forms/freescan/
 
+### Router security check
+* Check security at router level - https://routersecurity.org/testrouter.php
 ### Misc
 * Screen shot machine - http://screenshotmachine.com/
 * Get link information - http://getlinkinfo.com
