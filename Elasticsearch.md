@@ -191,3 +191,11 @@ Elasticsearch tunning
 * Elasticsearch configuration and performance tunning - http://ozzimpact.github.io/development/elasticsearch-configuration-tuning
 * Get most of elastic logs - https://logmatic.io/blog/get-the-most-of-your-elasticsearch-logs/
 * Elasticsearch high performance tunning - https://www.loggly.com/blog/nine-tips-configuring-elasticsearch-for-high-performance/
+
+### Usage examples of elasticsearch
+* Verizon’s logging platform (built with the Elastic Stack) collects and processes over 4 TB logs per day - https://www.elastic.co/use-cases/verizon-wireless
+* GitHub uses Elasticsearch to query 130 billion lines of code  - https://www.elastic.co/guide/en/elasticsearch/guide/2.x/getting-started.html
+* Wikipedia uses Elasticsearch to provide full-text search with highlighted search snippets, and search-as-you-type and did-you-mean suggestions.
+* The Guardian uses Elasticsearch to combine visitor logs with social -network data to provide real-time feedback to its editors about the public’s response to new articles.
+* Stack Overflow combines full-text search with geolocation queries and uses more-like-this to find related questions and answers.
+* GitHub uses Elasticsearch to query 130 billion lines of code. 
