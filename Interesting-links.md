@@ -173,3 +173,7 @@ Rootkit hunter
 * CISCO interesting presentations - https://www.talosintelligence.com/resources#presentations
 * GLPI - Free IT  and assest management software - http://glpi-project.org
 * Regular expressions for detection of phishing mails - https://github.com/SwiftOnSecurity/PhishingRegex
+* Why elasticsearch is so popular - http://qr.ae/TU8Sn6
+* Building Windows malware discovery lab - https://www.imfsecurity.com/blog/2017/1/30/building-a-windows-malware-discovery-lab-or-highly-monitored-system
+* Windows 10 - Top events to monitor - http://hackerhurricane.blogspot.in/2016/05/windows-top-10-events-to-monitor-from.html
+* Windows logging cheatsheets - https://www.malwarearchaeology.com/cheat-sheets/
