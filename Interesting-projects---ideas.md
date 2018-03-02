@@ -17,7 +17,7 @@ Our detection method consisted in using and comparing several machine learning a
 #### Interesting papers
 * Malware detection by analyzing network traffic with neural network - http://ecmlpkdd2017.ijs.si/papers/paperID193.pdf
 * Detection of https based malware traffic - https://dspace.cvut.cz/bitstream/handle/10467/68528/F3-BP-2017-Strasak-Frantisek-strasak_thesis_2017.pdf
-
+* Finding bots in network traffic - http://conferences.sigcomm.org/co-next/2012/eproceedings/conext/p349.pdf
 #### Bro IDS projects 
 * Brothon - https://pypi.python.org/pypi/brothon
 * bat - https://pypi.python.org/pypi/bat/0.3.1
