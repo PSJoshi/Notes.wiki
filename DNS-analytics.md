@@ -21,3 +21,25 @@ DNS data in real time. This, in turn, will allow us greater visibility into the 
 * Monitoring analytics - https://dyn.com/monitoring-analytics/
 * DNS analysis - https://cyberdefenses.com/chrime-and-constellation/
 * Keep track of newly registered domains/expired domains - https://isc.sans.edu/forums/diary/Tracking+Newly+Registered+Domains/23127/
+
+### Enrich DNS records using:
+* ASN
+* Country
+* City
+* Whois
+* email addresses of admins
+
+### Minimize effects from malicious clinets sending DNS traffic by:
+* Rate limiting DNS queries for "ANY" records
+* Rate limiting DNS responses with extremely long "TXT" records
+* Rate limiting DNS requests with extremely long "TXT" records
+* Rate limiting duplicate DNS queries that exceed a threshold
+* Blacklisting domain names with large number of "A" records
+* Monitoring of client IPs that is responsible for maximum queries and using most bandwidth
+
+### To protect against DNS cache poisoning:
+* Using new random source ports for each DNS query
+* Using random transaction IDs for each DNS query
+* Shuffling (round-robin or any other scheme) the order of authoritative nameservers used for DNS query
+
+* Ref - https://blogs.cisco.com/security/debunking-the-myths-of-dns-security
