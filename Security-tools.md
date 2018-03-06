@@ -59,6 +59,13 @@
 
 ### Router security check
 * Check security at router level - https://routersecurity.org/testrouter.php
+
+### Online Malware analysis services
+* https://www.reverse.it/
+* https://virusscan.jotti.org
+* https://www.virustotal.com
+* https://malwr.com/
+
 ### Misc
 * Screen shot machine - http://screenshotmachine.com/
 * Get link information - http://getlinkinfo.com
