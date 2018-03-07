@@ -21,3 +21,8 @@
 * https://superuser.com/questions/972501/how-to-stop-microsoft-from-gathering-telemetry-data-from-windows-7-8-and-8-1
 ### Disable ipv6 on Windows 
 * https://techjourney.net/disable-turn-off-ipv6-support-in-windows-10-8-1-8-7-vista/
+### Command line logging
+To enable the Audit Process Creation policy, edit the following group policy:
+Policy location: Computer Configuration > Policies > Windows Settings > Security Settings > Advanced Audit Configuration > Detailed Tracking
+Policy Name: Audit Process Creation 
+* https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing
