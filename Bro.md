@@ -13,6 +13,12 @@
     * PCR script - https://github.com/reservoirlabs/bro-producer-consumer-ratio
     * PCR presentation - http://resources.sei.cmu.edu/asset_files/Presentation/2014_017_001_90063.pdf
 * Bro to hunt persistent threats - https://www.bro.org/brocon2017/slides/persistent_threats.pdf
+* Bro customization scripts - https://gist.github.com/mavam/5028034
+* Bro file analysis - https://www.bro.org/current/slides/file_analysis-Bill_Stackpole.pdf
+* Bro logs cheatsheet - http://gauss.ececs.uc.edu/Courses/c5155/pdf/bro_log_vars.pdf
+* Modern cyber security stack using Bro - http://www.icir.org/robin/slides/ntnu17-bro-stack.pdf
+* Network security monitoring using Bro platform - https://cacr.iu.edu/files/documents/pdf/broverview-nsf-cacr-2016.pdf
+* Bro with OSquery integration - https://github.com/bro/bro-osquery
 
 ### Interesting papers
 * Protocol detection capabilities in Bro - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
