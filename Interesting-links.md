@@ -177,3 +177,7 @@ Rootkit hunter
 * Building Windows malware discovery lab - https://www.imfsecurity.com/blog/2017/1/30/building-a-windows-malware-discovery-lab-or-highly-monitored-system
 * Windows 10 - Top events to monitor - http://hackerhurricane.blogspot.in/2016/05/windows-top-10-events-to-monitor-from.html
 * Windows logging cheatsheets - https://www.malwarearchaeology.com/cheat-sheets/
+* Registry analysis with crowdresponse - https://www.crowdstrike.com/blog/registry-analysis-with-crowdresponse/
+* Twitter sentiment analysis - https://datahack.analyticsvidhya.com/contest/practice-problem-twitter-sentiment-analysis
+* DNS traffic analysis using facebook prophet - http://blog.nzrs.net.nz/nz-dns-traffic-trend-and-anomalies/
+* Docker container monitoring for vulnerabilities,anomalous activities - https://github.com/eliasgranderubio/dagda
