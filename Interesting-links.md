@@ -181,3 +181,5 @@ Rootkit hunter
 * Twitter sentiment analysis - https://datahack.analyticsvidhya.com/contest/practice-problem-twitter-sentiment-analysis
 * DNS traffic analysis using facebook prophet - http://blog.nzrs.net.nz/nz-dns-traffic-trend-and-anomalies/
 * Docker container monitoring for vulnerabilities,anomalous activities - https://github.com/eliasgranderubio/dagda
+* Automated large scale memory forensics - https://medium.com/@henrikjohansen/automating-large-scale-memory-forensics-fdc302dc3383
+* Automated memory analysis - https://www.blackhat.com/docs/us-14/materials/arsenal/us-14-Teller-Automated-Memory-Analysis-Slides.pdf
