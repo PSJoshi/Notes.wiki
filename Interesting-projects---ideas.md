@@ -22,3 +22,12 @@ Our detection method consisted in using and comparing several machine learning a
 * Brothon - https://pypi.python.org/pypi/brothon
 * bat - https://pypi.python.org/pypi/bat/0.3.1
 * Bat Github page - https://github.com/Kitware/bat/blob/master/notebooks/Anomaly_Detection.ipynb
+
+## Site search
+Google Site Search will be shut down in less than 2 weeks and the amazing interface will be no more available. It's time to look for alternatives.
+Elastic Site Search (from the creators of Elasticsearch) is one possible Google Site Search alternative that is easy to implement and provides relevant search right out the box. Of course, you can write your own search engine in python/go/ruby that includes web crawler and index all the web pages.
+#### Desired features:
+* Replace existing Google Site Search 
+* Index your website content and make it searchable
+* Guide web visitors to the content that's most relevant to them
+* Leverage robust search analytics to make informed decisions
