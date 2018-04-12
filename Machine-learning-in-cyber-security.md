@@ -46,3 +46,5 @@
 * Data driven approach for machine learning - https://brage.bibsys.no/xmlui/bitstream/handle/11250/2403053/LCAndersen_2016.pdf?sequence=1
 * Malicious url detection using machine learning - https://cseweb.ucsd.edu/~savage/papers/TIST11.pdf
 * log analysis toolkit for automated anomaly detection  - https://github.com/logpai/loglizer
+* Using machine learning for e-mail analysis - 
+https://towardsdatascience.com/how-i-used-machine-learning-to-classify-emails-and-turn-them-into-insights-part-2-6a8f26477c86
