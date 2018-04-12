@@ -22,5 +22,5 @@
 * Python clustering exercises - https://github.com/benjaminwilson/python-clustering-exercises
 * Tensorflow 101 - https://mubaris.com/2017-10-21/tensorflow-101
 * Bayesian modelling techniques in python  -https://github.com/markdregan/Bayesian-Modelling-in-Python
-
+* Machine learning by example - https://github.com/lazyprogrammer/machine_learning_examples
 
