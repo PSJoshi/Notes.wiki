@@ -21,3 +21,7 @@
 * Detection of network scan attacks using flow data - http://referaat.cs.utwente.nl/conference/9/paper/6922/detection-of-network-scan-attacks-using-flow-data.pdf
 * Machine learning analysis of real log data - http://css.csail.mit.edu/6.858/2017/projects/bcarter.pdf
 * HP Labs papers - https://www.labs.hpe.com/publications
+* Analyzing http requests for web intrusion detection - https://digitalcommons.kennesaw.edu/cgi/viewcontent.cgi?referer=https://www.google.co.in/&httpsredir=1&article=1053&context=ccerp
+* Neural network analysis of http traffic for attack detection - http://gicap.ubu.es/publications/2015/PDF/2015_c05_Neural_Analisis_of.pdf
+* Algorithm for web attack detection - https://hal.inria.fr/hal-01405662/document
+* Real traffic log creation for testing of IDS - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.644.5416&rep=rep1&type=pdf
