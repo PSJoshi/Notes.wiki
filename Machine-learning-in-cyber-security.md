@@ -48,3 +48,10 @@
 * log analysis toolkit for automated anomaly detection  - https://github.com/logpai/loglizer
 * Using machine learning for e-mail analysis - 
 https://towardsdatascience.com/how-i-used-machine-learning-to-classify-emails-and-turn-them-into-insights-part-2-6a8f26477c86
+* User behavioural analytics using OSSEC - https://github.com/RajsimmanRavi/UBA_OSSEC
+* Phishing website detection - https://github.com/npapernot/phishing-detection
+* Introduction to machine learning - https://github.com/sdrangan/introml
+* Artifical intelligence and deep learning tutorials -https://github.com/TarrySingh/Artificial-Intelligence-Deep-Learning-Machine-Learning-Tutorials/blob/master/README.md
+* Python machine learning library MLBox - https://github.com/AxeldeRomblay/MLBox
+* AI,Big data, machine learning resources - https://github.com/InnoArchiTech/datascience-ai-machinelearning-resources
+* Machine learning for computer security - https://github.com/ANSSI-FR/SecuML
