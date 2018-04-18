@@ -55,3 +55,5 @@ https://towardsdatascience.com/how-i-used-machine-learning-to-classify-emails-an
 * Python machine learning library MLBox - https://github.com/AxeldeRomblay/MLBox
 * AI,Big data, machine learning resources - https://github.com/InnoArchiTech/datascience-ai-machinelearning-resources
 * Machine learning for computer security - https://github.com/ANSSI-FR/SecuML
+* Learning malicious requests using proxy logs - https://arxiv.org/pdf/1702.02530.pdf
+* Automated collection of malicious web traffic - https://arxiv.org/pdf/1802.06012.pdf
