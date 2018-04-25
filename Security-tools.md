@@ -38,6 +38,11 @@
 * Sucuri - http://sitecheck.sucuri.net/results/twitter.com
 * Norton - http://safeweb.norton.com/report/show?url=twitter.com
 * Browser defender - http://www.browserdefender.com/site/twitter.com
+* Trendmicro - https://global.sitesafety.trendmicro.com/
+* BrightCloud - https://www.brightcloud.com/tools/url-ip-lookup.php
+* Urlvoid - http://www.urlvoid.com/
+* CISCO reputation center - https://www.talosintelligence.com/reputation_center
+* Zscalar check - https://zulu.zscaler.com/
 
 ### Whois details
 * DomainTools - http://whois.domaintools.com
