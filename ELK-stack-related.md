@@ -3,3 +3,7 @@
 * Monitor NSM logs for ELK integration - https://github.com/blacktop/brobeat
 * Real time operational insights using ELK - http://www.hcltech.com/blogs/real-time-operational-insights-using-elk-stack
 * Logging using ELK - http://blog.scottlogic.com/2016/05/26/big-data-logging-elk-stack.html
+
+* HELK platform - https://github.com/Cyb3rWard0g/HELK
+* HELK blog entry - https://cyberwardog.blogspot.in/2018/04/welcome-to-helk-enabling-advanced_9.html
+* Add SQL support to Kibana - Kibi - https://github.com/sirensolutions/kibi
