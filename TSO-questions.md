@@ -7,3 +7,4 @@
 * http://users.ece.utexas.edu/~valvano/EE345LFinal/
 * Computer Network related - http://web.cse.msstate.edu/~ramkumar/cse4153f11.html
 * Checksum related- http://highered.mheducation.com/novella/MixQuizProcessingServlet
+* SQL two way join -https://stackoverflow.com/questions/9756610/sql-two-way-join
