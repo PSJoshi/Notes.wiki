@@ -2,6 +2,7 @@
 * APT notes - https://github.com/kbandla/APTnotes
 * Various malicious IP block lists - https://zeltser.com/malicious-ip-blocklists/
 * Awesome threat intelligence - https://github.com/hslatman/awesome-threat-intelligence
+* Analytics Tracker list - http://www.shallalist.de/
 
 ### Crypto currency mining domains:
 * https://github.com/Marfjeh/coinhive-block
