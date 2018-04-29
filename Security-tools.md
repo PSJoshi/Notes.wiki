@@ -74,3 +74,33 @@
 ### Misc
 * Screen shot machine - http://screenshotmachine.com/
 * Get link information - http://getlinkinfo.com
+
+### Subdomain enumeration
+* Wolframalpha - http://www.wolframalpha.com
+* Pentest-tools - https://pentest-tools.com/
+* Netcraft - https://searchdns.netcraft.com/
+* Pkey - https://www.pkey.in
+* Cloudpiercer - https://cloudpiercer.org/
+* Virustotal - https://virustotal.com/
+* Comodo CRT.SH - https://crt.sh/
+* Censys - https://censys.io/
+* DNSdumpster - https://dnsdumpster.com/
+* Other github projects:
+  * https://github.com/TheRook/subbrute
+  * https://github.com/rbsec/dnscan
+  * https://github.com/aboul3la/Sublist3r
+  * https://github.com/guelfoweb/knock
+  * https://tools.kali.org/information-gathering/dnsrecon
+  * https://bitbucket.org/LaNMaSteR53/recon-ng
+### HTTPS testing
+* SSL Shopper - https://www.sslshopper.com/ssl-checker.html
+* Decoder.link - https://decoder.link/sslchecker
+* SSL server security - https://www.htbridge.com/ssl/
+* Comodo SSL analyzer - https://sslanalyzer.comodoca.com/
+* Digicert SSL checker - https://www.digicert.com/help/
+* Certlogic - https://certlogik.com/ssl-checker/
+* Qualys SSL checker - https://www.ssllabs.com/ssltest/
+* SSL checker - https://www.sslchecker.com/sslchecker
+* Symantec SSL checker - https://cryptoreport.websecurity.symantec.com/checker/
+* Wormly monitoring service - https://www.wormly.com/test_ssl
+* google transparency reporter - https://transparencyreport.google.com/https/certificates
