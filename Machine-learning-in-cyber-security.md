@@ -57,3 +57,4 @@ https://towardsdatascience.com/how-i-used-machine-learning-to-classify-emails-an
 * Machine learning for computer security - https://github.com/ANSSI-FR/SecuML
 * Learning malicious requests using proxy logs - https://arxiv.org/pdf/1702.02530.pdf
 * Automated collection of malicious web traffic - https://arxiv.org/pdf/1802.06012.pdf
+* Machine learning projects in cyber security - https://github.com/andrewaeva/machine-learning-in-cybersecurity
