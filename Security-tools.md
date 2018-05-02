@@ -10,6 +10,10 @@
 * https://censys.io/
 * https://developers.facebook.com/tools/ct/
 * https://google.com/transparencyreport/https/ct/
+#### Certificate monitors
+* SSLMate - https://sslmate.com/certspotter/
+* Facebook certificate transparency monitoring - https://developers.facebook.com/tools/ct/
+
 #### ASN information
 * Team Cymru  - https://asn.cymru.com/cgi-bin/whois.cgi
 * Hurricane Electric Internet Services - https://bgp.he.net/
