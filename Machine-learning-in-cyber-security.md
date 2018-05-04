@@ -58,3 +58,4 @@ https://towardsdatascience.com/how-i-used-machine-learning-to-classify-emails-an
 * Learning malicious requests using proxy logs - https://arxiv.org/pdf/1702.02530.pdf
 * Automated collection of malicious web traffic - https://arxiv.org/pdf/1802.06012.pdf
 * Machine learning projects in cyber security - https://github.com/andrewaeva/machine-learning-in-cybersecurity
+* Mumbai NSE stock exchange hackathon - https://github.com/NaruBeast/computer-security-monitoring-using-ml
