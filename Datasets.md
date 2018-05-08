@@ -3,3 +3,16 @@
 * HTTP dataset CSIC 2010 - http://www.isi.csic.es/dataset/
 * Email,system calls, PUA, SPAM datasets - http://www.csmining.org/index.php/malicious-software-datasets-.html
 Note - (add index.php before any link; otherwise you will get 404 response)
+* Ransomeware dataset - http://rissgroup.org/wp-content/uploads/2017/10/RansomwareDataset.zip
+* Drebin android malware samples - https://www.sec.cs.tu-bs.de/~danarp/drebin/
+* Amd andorid malware samples - http://amd.arguslab.org
+* Kharon malware dataset - http://kharon.gforge.inria.fr/dataset/
+* Malheur dataset - https://www.sec.cs.tu-bs.de/data/malheur/
+* CTU-13 - botnet traffic dataset - https://mcfp.weebly.com/the-ctu-13-dataset-a-labeled-dataset-with-botnet-normal-and-background-traffic.html
+* Mirosoft malware classification challenge dataset solution - https://github.com/ManSoSec/Microsoft-Malware-Challenge
+* Microsoft malware classification challenge paper - https://arxiv.org/pdf/1802.10135.pdf
+* Malicious executable files dataset - https://archive.ics.uci.edu/ml/datasets/Detect+Malacious+Executable(AntiVirus)
+* Ransomeware JSON dataset - https://github.com/codingo/Ransomware-Json-Dataset
+### Interesting applications
+* Dissect android applications for ransomeware signs - https://github.com/necst/heldroid
+* SEMS - a tool used for VM detection - https://github.com/AlicanAkyol/sems
