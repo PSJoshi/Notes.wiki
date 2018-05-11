@@ -4,4 +4,6 @@
 * Sending Windows logs - http://syspanda.com/index.php/2017/02/07/setting-up-elasticsearch-5-x-sending-windows-logs-using-winlogbeat-5-x/
 * Parsing sysmon events for IR indicators - https://www.crowdstrike.com/blog/sysmon-2/
 * User behaviour analytics - https://logrhythm.com/blog/understanding-insider-threats-with-ueba/
+* Monitoring suspicious activities using Sysmon - https://blogs.technet.microsoft.com/motiba/2017/12/07/sysinternals-sysmon-suspicious-activity-guide/
+* Command line logging - https://blog.defencelogic.io/security-information-event-management-design-why-you-need-enhanced-logging-on-windows-using-sysmon/
 
