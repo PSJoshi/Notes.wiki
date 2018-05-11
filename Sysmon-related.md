@@ -6,4 +6,5 @@
 * User behaviour analytics - https://logrhythm.com/blog/understanding-insider-threats-with-ueba/
 * Monitoring suspicious activities using Sysmon - https://blogs.technet.microsoft.com/motiba/2017/12/07/sysinternals-sysmon-suspicious-activity-guide/
 * Command line logging - https://blog.defencelogic.io/security-information-event-management-design-why-you-need-enhanced-logging-on-windows-using-sysmon/
+* Spotting the advisory with Windows events logs - https://www.iad.gov/iad/library/reports/spotting-the-adversary-with-windows-event-log-monitoring.cfm
 
