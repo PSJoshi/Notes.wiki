@@ -8,6 +8,6 @@
 * https://github.com/Marfjeh/coinhive-block
 * https://github.com/ZeroDot1/CoinBlockerLists
 
-### IP block list
+### IP/Domain block list
 * IP blacklist from Talos, Cisco - http://www.talosintelligence.com/documents/ip-blacklist
 * Cyber crime domains - http://cybercrime-tracker.net/all.php
