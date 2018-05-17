@@ -59,3 +59,4 @@ https://towardsdatascience.com/how-i-used-machine-learning-to-classify-emails-an
 * Automated collection of malicious web traffic - https://arxiv.org/pdf/1802.06012.pdf
 * Machine learning projects in cyber security - https://github.com/andrewaeva/machine-learning-in-cybersecurity
 * Mumbai NSE stock exchange hackathon - https://github.com/NaruBeast/computer-security-monitoring-using-ml
+* Web application firewall using machine learning - https://greywizard.com/blog/article/18-how-to-create-a-web-application-firewall-using-machine-learning-part-i
