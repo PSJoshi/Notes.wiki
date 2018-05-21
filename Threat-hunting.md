@@ -11,3 +11,4 @@
 ### IP/Domain block list
 * IP blacklist from Talos, Cisco - http://www.talosintelligence.com/documents/ip-blacklist
 * Cyber crime domains - http://cybercrime-tracker.net/all.php
+* Bad IP list - http://cinsscore.com/list/ci-badguys.txt
