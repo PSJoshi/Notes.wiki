@@ -1,0 +1,1 @@
+Insight agent - Endpoint monitoring and response - https://insightidr.help.rapid7.com/docs/the-insight-agent
