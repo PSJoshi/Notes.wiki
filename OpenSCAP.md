@@ -134,3 +134,17 @@ Once "ovaldi" program has finished its execution, there will be three new files 
 * ovaldi.log - log file for any debugging/analysis. 
 
 Open the HTML report file in browser to see the vulnerability report of the system.
+### ovaldi-scap batch file
+```
+@echo off
+REM This program runs a SCAP-based vulnerability scan of the system at periodic intervals and send the report to a centralized server
+
+SET program_name="d:\OVAL\ovaldi-5.10.1.7-x64\ovaldi.exe"
+SET xml_dir="d:\OVAL\ovaldi-5.10.1.7-x64\xml"
+SET vuln_xml_file="d:\OVAL\microsoft_windows_10_vulnerability.xml"
+SET results_xml="20180410-win10-results.xml"
+SET results_html="20180410-win10-results.html"
+SET system_characerstics="20180410-system-characertstics.xml"
+
+%program_name% -m -a %xml_dir% -o %vuln_xml_file% -r %results_xml% -x %results_html% -d %system_characterstics%
+```
