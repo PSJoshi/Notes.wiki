@@ -77,7 +77,7 @@ Option -d specifies in which file will be saved system characteristics, i.e. ins
 
 
 Typical output for the above command will be:
-```
+`
 D:\OVAL>d:\OVAL\ovaldi-5.10.1.7-x64\ovaldi.exe -m -a "d:\OVAL\ovaldi-5.10.1.7-x64\xml" -o d:\OVAL\microsoft_windows_10_vulnerability.xml -r 20170831-win10-results.xml -x 20170831-win10-results.html -d 20170831-system-charcterstics.xml
 
 ----------------------------------------------------
@@ -125,7 +125,7 @@ Start Time: Thu Aug 31 15:45:04 2017
  ** saving OVAL results to 20170831-win10-results.xml.
  ** running OVAL Results xsl: d:\OVAL\ovaldi-5.10.1.7-x64\xml\results_to_html.xsl.
 
-```
+`
 
 Once "ovaldi" program has finished its execution, there will be three new files in the directory.
 * System characterstics file - 20170831-system-charcterstics.xml
