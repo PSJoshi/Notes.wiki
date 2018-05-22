@@ -324,3 +324,25 @@ By providing cpe dictionary, it gives more meaningful results:
 ```
 root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile xccdf_ubuntu_profile_default --cpe ubuntu-cpe.xml ubuntu-xccdf.xml
 ```
+
+### Other interesting links:
+* SCAP explained - http://technodocbox.com/Web_Design_and_HTML/75806234-Unclassified-scap-stig-workshop-page-1-of-42-unclassified.html
+* OpenSCAP compilation - https://jira.opnfv.org/browse/SECSCAN-7
+* SCAP security guide compilation - https://github.com/OpenSCAP/scap-security-guide/blob/master/BUILD.md
+* CIS repository - https://oval.cisecurity.org/repository/download
+* SCAP content for ubuntu - https://github.com/GovReady/ubuntu-scap
+* https://wiki.debian.org/UsingSCAP
+* https://wiki.opnfv.org/display/security/OpenSCAP+on+Ubuntu+14.04
+* https://sgros-students.blogspot.in/2015/03/scap.html
+* https://ubuntuforums.org/showthread.php?t=2391910
+* https://github.com/OpenSCAP/scap-security-guide/#installation
+* https://linux-audit.com/openscap-on-centos-7-installing-from-source/
+* https://answers.launchpad.net/ubuntu/+source/openscap/+question/242354
+* https://blog.delouw.ch/2017/03/14/audit-your-systems-for-security-compliance-with-openscap/
+* https://gist.github.com/erickeller/e1b1229d6f69d08ba760fad4a7222dc4
+* http://networksandservers.blogspot.in/2017/03/linux-hardening-with-openscap.html
+
+Nice presentation on SCAP - http://martin.preisler.me/wp-content/uploads/2016/12/USENIX-LISA-2016-Security-Compliance-for-Containers-and-VMs-with-OpenSCAP.pdf
+
+* https://www.open-scap.org/tools/openscap-base/
+* https://www.open-scap.org/tools/scap-workbench/
