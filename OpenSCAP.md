@@ -148,3 +148,179 @@ SET system_characerstics="20180410-system-characertstics.xml"
 
 %program_name% -m -a %xml_dir% -o %vuln_xml_file% -r %results_xml% -x %results_html% -d %system_characterstics%
 ```
+## Installation of openscap packages on Ubuntu14.04 for SCAP requirements
+
+* Download openscap package from github repository and unzip it:
+https://github.com/OpenSCAP/openscap
+
+* Download scap-security-guide package from github repository and unzip it.
+https://github.com/OpenSCAP/scap-security-guide
+
+* Download latest oval definitions from ubuntu site(depending on your version):
+http://people.canonical.com/~ubuntu-security/oval 
+
+Now, it's time to compile openscap and scap-security-guide packages from source. Please follow the instructions as given below:
+
+### Compiling SCAP security guide from source for Ubuntu - 14.04
+```
+root@joshi:~# unzip scap-security-guide-master.zip
+root@joshi:~/scap-security-guide-master/build# apt install cmake
+root@joshi:~/openscap-maint-1.2# apt install autoconf automake libtool
+root@joshi:~/scap-security-guide-master/# apt install python-yaml python-jinja2
+root@joshi:~/scap-security-guide-master/build# apt install expat libxml2-utils xsltproc
+```
+Now, enter 'build' directory under scap-security-guide directory and compile the package:
+```
+root@joshi:~/scap-security-guide-master/build# cmake ../
+root@joshi:~/scap-security-guide-master/build# cat /etc/lsb-release
+root@joshi:~/scap-security-guide-master/build# make -j4 ubuntu1404 
+root@joshi:~/scap-security-guide-master/build# make -j4 
+root@joshi:~/scap-security-guide-master/build# make install
+```
+
+### Compiling OpenSCAP from source for Ubuntu - 14.04
+```
+root@joshi:~/openscap-maint-1.2# apt install -y autoconf automake libtool make libdbus-1-dev libdbus-glib-1-dev libgcrypt-dev libselinux1-dev libxslt1-dev libgconf2-dev libacl1-dev libblkid-dev libcap-dev libxml2-dev libldap2-dev libpcre3-dev python-dev swig libxml-parser-perl libxml-xpath-perl libperl5.18 python-dev libbz2-dev librpm-dev swig
+
+root@joshi:~# apt install libcurl4-openssl-dev
+root@joshi:~# apt install python-yaml python-jinja2
+
+root@joshi:~/openscap-maint-1.2# ./autogen.sh
+root@joshi:~/openscap-maint-1.2# ./configure
+```
+
+Note: If you wish to disable python, you can do so.
+```
+root@joshi:~/openscap-maint-1.2# ./configure --disable-python
+```
+```
+root@joshi:~/openscap-maint-1.2# make
+root@joshi:~/openscap-maint-1.2# make check
+root@joshi:~/openscap-maint-1.2# make install
+```
+Note: Ubunut trustry has a package called libopenscap8. You can install it.
+```
+root@joshi:~/openscap-maint-1.2# apt search scap8
+Sorting... Done
+Full Text Search... Done
+libopenscap8/trusty 1.0.2-1 amd64
+  Set of libraries enabling integration of the SCAP line of standards
+
+libopenscap8-dbg/trusty 1.0.2-1 amd64
+  Set of libraries enabling integration of the SCAP line of standards
+root@joshi:~/ apt install libopenscap8
+```
+Now, you can run openscap(oscap) commands:
+```
+root@joshi:~/openscap-maint-1.2# oscap oval eval --help
+```  
+If you wish, you can now run vulnerabilities scan using oval feed in security guide:
+```
+root@joshi:~# oscap oval eval --results r.xml --report r.html /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-oval.xml
+```
+
+# Download latest oval feed from Ubuntu site:
+# Run oval vulnerabilities scan:
+```
+root@joshi:~# oscap oval eval --results r.xml --report r.html com.ubuntu.trusty.cve.oval.xml
+```
+You can tell openscap scanner to ignore schema differences and evaluate oval vulnerabilities.
+```
+root@joshi:~# oscap oval eval --results r.xml --report r.html --skip-valid com.ubuntu.trusty.cve.oval.xml
+```
+# All definition files related to SCAP are located under the directory:
+```
+root@joshi:~# ls -l /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-*
+-rw-r--r-- 1 root staff    578 May 22 12:41 /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-cpe-dictionary.xml
+-rw-r--r-- 1 root staff  39847 May 22 12:41 /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-cpe-oval.xml
+-rw-r--r-- 1 root staff 762241 May 22 12:41 /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-ds.xml
+-rw-r--r-- 1 root staff  41976 May 22 12:41 /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-ocil.xml
+-rw-r--r-- 1 root staff 417649 May 22 12:41 /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-oval.xml
+-rw-r--r-- 1 root staff 229295 May 22 12:41 /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-xccdf.xml
+```
+
+Note:
+If you encounter any swig related errors during configure or make, ignore them!
+
+
+##xccdf scan:
+```
+root@joshi:~# oscap xccdf eval --profile standard --report xccdf.html /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-
+ssg-ubuntu1404-cpe-dictionary.xml  ssg-ubuntu1404-ds.xml              ssg-ubuntu1404-oval.xml
+ssg-ubuntu1404-cpe-oval.xml        ssg-ubuntu1404-ocil.xml            ssg-ubuntu1404-xccdf.xml
+root@joshi:~# oscap xccdf eval --profile standard --report xccdf.html /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-xccdf.xml
+```
+By providing cpe dictionary, it returns more meaningful results:
+```
+root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile standard --cpe /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-cpe-dictionary.xml /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-xccdf.xml
+```
+
+## Getting profile information
+```
+root@joshi:~# oscap info "/usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-xccdf.xml"
+Document type: XCCDF Checklist
+Checklist version: 1.1
+Imported: 2018-05-22T15:17:23
+Status: draft
+Generated: 2018-05-22
+Resolved: true
+Profiles:
+        Title: Profile for ANSSI DAT-NT28 Minimal Level
+                Id: anssi_np_nt28_minimal
+        Title: Standard System Security Profile for Ubuntu 14
+                Id: standard
+        Title: Profile for ANSSI DAT-NT28 Average (Intermediate) Level
+                Id: anssi_np_nt28_average
+        Title: Profile for ANSSI DAT-NT28 Restrictive Level
+                Id: anssi_np_nt28_restrictive
+        Title: Profile for ANSSI DAT-NT28 High (Enforced) Level
+                Id: anssi_np_nt28_high
+```
+### GovReady Git repository - https://github.com/GovReady/ubuntu-scap
+If  you wish, you can also download xccdf file from GovReady github repository. It contains a various templates/scripts/programs that are helpful in making your system compliant as per govt requirements.
+
+After unzipping, the zip file of the repository will look like this:
+```
+root@joshi:~/ubuntu-scap-master# ls -l
+total 1104
+-rw-r--r-- 1 root root   1390 Jun 10  2014 check_refine_value.py
+-rw-r--r-- 1 root root   1239 Jun 10  2014 check_test_requirements.py
+-rw-r--r-- 1 root root   1582 Jun 10  2014 import-ssg.py
+-rw-r--r-- 1 root root    638 Jun 10  2014 Makefile
+-rw-r--r-- 1 root root   2986 Jun 10  2014 README.md
+-rwxr-xr-x 1 root root   6619 Jun 10  2014 remediation.sh
+-rwxr-xr-x 1 root root    203 Jun 10  2014 run_tests.sh
+-rw-r--r-- 1 root root 757267 Jun 10  2014 ssg-rhel6-oval.xml
+-rw-r--r-- 1 root root   1705 Jun 10  2014 ubuntu-cpe-oval.xml
+-rw-r--r-- 1 root root    586 Jun 10  2014 ubuntu-cpe.xml
+-rw-r--r-- 1 root root 324240 Jun 10  2014 ubuntu-xccdf.xml
+-rw-r--r-- 1 root root    436 Jun 10  2014 Vagrantfile
+```
+To get the compliance status, run like this:
+```
+root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile standard ubuntu-xccdf.xml
+No profile matching suffix "standard" was found. Get available profiles using:
+```
+```
+$ oscap info "ubuntu-xccdf.xml"
+root@joshi:~/ubuntu-scap-master# oscap info ubuntu-xccdf.xml
+Document type: XCCDF Checklist
+Checklist version: 1.2
+Imported: 2014-06-10T18:35:34
+Status: draft
+Generated: 2014-06-06
+Resolved: false
+Profiles:
+        Title: Ubuntu 12.04/14.04 Server
+                Id: xccdf_ubuntu_profile_default
+Referenced check files:
+        ssg-rhel6-oval.xml
+                system: http://oval.mitre.org/XMLSchema/oval-definitions-5
+```
+```
+root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile xccdf_ubuntu_profile_default ubuntu-xccdf.xml
+```
+By providing cpe dictionary, it gives more meaningful results:
+```
+root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile xccdf_ubuntu_profile_default --cpe ubuntu-cpe.xml ubuntu-xccdf.xml
+```
