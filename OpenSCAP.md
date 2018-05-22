@@ -219,8 +219,8 @@ If you wish, you can now run vulnerabilities scan using oval feed in security gu
 root@joshi:~# oscap oval eval --results r.xml --report r.html /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-oval.xml
 ```
 
-# Download latest oval feed from Ubuntu site:
-# Run oval vulnerabilities scan:
+### Download latest oval feed from Ubuntu site:http://people.canonical.com/~ubuntu-security/oval 
+### Run oval vulnerabilities scan:
 ```
 root@joshi:~# oscap oval eval --results r.xml --report r.html com.ubuntu.trusty.cve.oval.xml
 ```
@@ -228,7 +228,7 @@ You can tell openscap scanner to ignore schema differences and evaluate oval vul
 ```
 root@joshi:~# oscap oval eval --results r.xml --report r.html --skip-valid com.ubuntu.trusty.cve.oval.xml
 ```
-# All definition files related to SCAP are located under the directory:
+#### All definition files related to SCAP are located under the directory:
 ```
 root@joshi:~# ls -l /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-*
 -rw-r--r-- 1 root staff    578 May 22 12:41 /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-cpe-dictionary.xml
@@ -243,7 +243,7 @@ Note:
 If you encounter any swig related errors during configure or make, ignore them!
 
 
-##xccdf scan:
+## xccdf scan:
 ```
 root@joshi:~# oscap xccdf eval --profile standard --report xccdf.html /usr/local/share/xml/scap/ssg/content/ssg-ubuntu1404-
 ssg-ubuntu1404-cpe-dictionary.xml  ssg-ubuntu1404-ds.xml              ssg-ubuntu1404-oval.xml
@@ -276,7 +276,7 @@ Profiles:
         Title: Profile for ANSSI DAT-NT28 High (Enforced) Level
                 Id: anssi_np_nt28_high
 ```
-### GovReady Git repository - https://github.com/GovReady/ubuntu-scap
+## GovReady Git repository - https://github.com/GovReady/ubuntu-scap
 If  you wish, you can also download xccdf file from GovReady github repository. It contains a various templates/scripts/programs that are helpful in making your system compliant as per govt requirements.
 
 After unzipping, the zip file of the repository will look like this:
