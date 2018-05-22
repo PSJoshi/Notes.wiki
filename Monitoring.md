@@ -8,3 +8,5 @@ Typical monitoring metrics are:
 * Interface Table (This check monitors the network ports, their status and the traffic on the ports)
 * Uptime (This check indicates the elapsed time since the last reboot)
 * Ready-to-use alarms for health monitoring - https://github.com/firehol/netdata/tree/master/conf.d/health.d
+* Wazuh rulesets - https://github.com/wazuh/wazuh-ruleset
+* Wazuh rules - https://github.com/wazuh/wazuh/tree/master/etc/rules
