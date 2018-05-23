@@ -6,3 +6,4 @@
 * US-CERT useful resources - https://www.us-cert.gov/related-resources
 * SEI digital library - https://resources.sei.cmu.edu/library/
 * ENISA content - https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material/technical-operational
+* Circl publications - https://www.circl.lu/pub/
