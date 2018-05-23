@@ -342,7 +342,38 @@ root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile xccdf_ubuntu_profile
 * https://gist.github.com/erickeller/e1b1229d6f69d08ba760fad4a7222dc4
 * http://networksandservers.blogspot.in/2017/03/linux-hardening-with-openscap.html
 
-Nice presentation on SCAP - http://martin.preisler.me/wp-content/uploads/2016/12/USENIX-LISA-2016-Security-Compliance-for-Containers-and-VMs-with-OpenSCAP.pdf
-
+### SCAP tools
 * https://www.open-scap.org/tools/openscap-base/
 * https://www.open-scap.org/tools/scap-workbench/
+
+### OVAL repository links:
+* Redhat Oval feed - https://www.redhat.com/security/data/oval/ 
+* NIST SCAP content - http://scap.nist.gov/content/
+* Debian Oval feed - https://www.debian.org/security/oval/
+* Ubuntu Oval feed -  https://people.canonical.com/~ubuntu-security/oval/
+* DISA scap feed - http://iase.disa.mil/stigs/scap/index.html
+
+* CIS security - https://oval.cisecurity.org/repository
+* OVAL registry links - https://oval.cisecurity.org/repository/registry
+* OVAL repository on github - https://github.com/CISecurity/OVALRepo
+
+### Presentations:
+* Compliance and auditing with puppet - https://www.slideshare.net/petems/compliance-and-auditing-with-puppet
+* Introduction to OpenSCAP - http://loadays.org/archives/2013/static/slides/Introduction-to-OpenSCAP-Loadays.pdf
+* SCAP presentation - https://www.energy.gov/sites/prod/files/cioprod/documents/Technical_Introduction_to_SCAP_-_Charles_Schmidt.pdf
+* Nice presentation on SCAP - http://martin.preisler.me/wp-content/uploads/2016/12/USENIX-LISA-2016-Security-Compliance-for-Containers-and-VMs-with-OpenSCAP.pdf
+
+* Audit your system for compliance - https://blog.delouw.ch/tag/rhel/
+* Using OpenSCAP - good article - https://www.usenix.org/system/files/login/articles/login_summer16_05_preisler.pdf
+* Compliance audits of linux environments - https://is.muni.cz/th/yvn6h/simon_lukasik.pdf
+* OVALDI and SCAP-1.2 integration issues - https://sourceforge.net/p/ovaldi/discussion/776940/thread/5b899f45/
+* Implement SANS Top 20 controls - https://www.alienvault.com/blogs/security-essentials/free-and-commercial-tools-to-implement-the-sans-top-20-security-controls-part-3-secure-configurations
+
+### Interesting IEEE paper:
+* SCAP based configuration analytics - https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6111674
+
+CentOS compliance:(yum install openscap-scanner scap-security-guide)
+```
+# oscap xccdf eval --profile xccdf_org.ssgproject.content_profile_pci-dss ssg-centos-7-ds.xml
+# oscap xccdf eval --profile xccdf_org.ssgproject.content_profile_common ssg-centos-7-ds.xml 
+```
