@@ -372,8 +372,19 @@ root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile xccdf_ubuntu_profile
 ### Interesting IEEE paper:
 * SCAP based configuration analytics - https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6111674
 
-CentOS compliance:(yum install openscap-scanner scap-security-guide)
+### CentOS compliance:(yum install openscap-scanner scap-security-guide)
 ```
 # oscap xccdf eval --profile xccdf_org.ssgproject.content_profile_pci-dss ssg-centos-7-ds.xml
 # oscap xccdf eval --profile xccdf_org.ssgproject.content_profile_common ssg-centos-7-ds.xml 
+```
+### Installation of SCAP on CentOS/RHEL/SL
+```
+# yum install openscap openscap-utils
+# yum install scap-security-guide
+
+#get information about profiles, schema etc
+# oscap info /usr/share/xml/scap/ssg/content/ssg-sl7-xccdf.xml
+
+# run compliance scan
+#oscap xccdf eval --profile standard --results r.xml --report r.html --cpe /usr/share/xml/scap/ssg/content/ssg-rhel7-cpe-dictionary.xml /usr/share/xml/scap/ssg/content/ssg-sl7-xccdf.xml
 ```
