@@ -13,3 +13,5 @@ It monitors metrics for a defined period for what is normal 7, 14, 21 days etc f
 * http://www.johnwittenauer.net/machine-learning-exercises-in-python-part-3/
 * https://www.kaggle.com/liubenyuan/introducing-kaggle-scripts/time-series-and-anomaly-detection/code
 * Pandas applied to economics data - https://github.com/rsvp/fecon235#dt_2015-08-01_094628
+* Removing outliners - https://www.kdnuggets.com/2017/02/removing-outliers-standard-deviation-python.html
+* Introduction to anomaly detection - https://www.datascience.com/learn-data-science/fundamentals/introduction-to-anomaly-detection-python-data-science
