@@ -1,0 +1,1 @@
+* Setting up honeypot using opencanary - https://laskowski-tech.com/2017/12/19/setting-up-a-honeypot-using-opencanary/
