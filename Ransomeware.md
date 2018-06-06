@@ -7,4 +7,7 @@
 * Scaife, N., Carter, H., Traynor, P. and Butler, K.R., 2016, June. Cryptolock (and drop it): stopping ransomware attacks on user data. In Distributed Computing Systems (ICDCS), 2016 IEEE 36th International Conference on (pp. 303–312). IEEE.
 * Mbol, F., Robert, J.M. and Sadighian, A., 2016, November. An efficient approach to detect torrentlocker ransomware in computer systems. In International Conference on Cryptology and Network Security (pp. 532–541). Springer International Publishing.
 * Detection and classification of malicious process using system call analysis - http://www.datafusionlab.org/sites/default/files/publications/rcanzanese_thesis.pdf
+* Automated behavioural analysis of ransomware - https://arxiv.org/pdf/1709.08753v1.pdf
+* Ransomeware behavioural analysis on Windows platform - https://www.sciencedirect.com/science/article/pii/S2214212617306506
+* Behavioural based approach for ransomeware detection - https://labs.mwrinfosecurity.com/assets/resourceFiles/mwri-behavioural-ransomware-detection-2017-04-5.pdf
 
