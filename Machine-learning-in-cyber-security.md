@@ -65,3 +65,5 @@ https://towardsdatascience.com/how-i-used-machine-learning-to-classify-emails-an
 https://bigsnarf.wordpress.com/2013/04/05/feature-extraction-network-packets-machine-learnin/
 * Network packet forensics using deep learning - https://opensourceforu.com/2016/09/deep-learning-network-packet-forensics-using-tensorflow/
 * Clustering application attacks using machine learning - https://www.imperva.com/blog/2018/06/clustering-app-attacks-with-machine-learning-part-2-calculating-distance/
+* Combining virtual machine introspection with network based IDS - http://publications.lib.chalmers.se/records/fulltext/245361/245361.pdf
+* Wind turbine fault detection using machine learning and neural networks - https://www.design-reuse.com/articles/43288/wind-turbine-fault-detection-machine-learning-neural-networks.html
