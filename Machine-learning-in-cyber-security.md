@@ -60,3 +60,8 @@ https://towardsdatascience.com/how-i-used-machine-learning-to-classify-emails-an
 * Machine learning projects in cyber security - https://github.com/andrewaeva/machine-learning-in-cybersecurity
 * Mumbai NSE stock exchange hackathon - https://github.com/NaruBeast/computer-security-monitoring-using-ml
 * Web application firewall using machine learning - https://greywizard.com/blog/article/18-how-to-create-a-web-application-firewall-using-machine-learning-part-i
+* Predictive analysis of IP/MPLS network using machine learning - https://tdk.bme.hu/VIK/DownloadPaper/IPMPLS-halozatok-prediktiv-analizise2
+* Feature extraction of network packets for machine learning - 
+https://bigsnarf.wordpress.com/2013/04/05/feature-extraction-network-packets-machine-learnin/
+* Network packet forensics using deep learning - https://opensourceforu.com/2016/09/deep-learning-network-packet-forensics-using-tensorflow/
+* Clustering application attacks using machine learning - https://www.imperva.com/blog/2018/06/clustering-app-attacks-with-machine-learning-part-2-calculating-distance/
