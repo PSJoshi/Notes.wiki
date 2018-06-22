@@ -7,3 +7,6 @@
 * IoT toolkit - https://systemoverlord.com/2018/04/16/the-iot-hackers-toolkit.html
 * Forensic artifcats in Windows registry - http://digitalfire.ucd.ie/wp-content/uploads/2012/10/WindowsRegistryForensics.zip
 * Digital forensics as a big data challange - https://articles.forensicfocus.com/2017/08/07/digital-forensics-as-a-big-data-challenge/
+* Stuxnet sample - https://tuts4you.com/e107_plugins/download/download.php?view.3011
+* Memory dumps of Windows, Linux and MacOS - https://holdmybeersecurity.com/2016/06/12/linux-and-windows-memory-dump/
+* One-Click Windows Memory Acquisition with DumpIt - https://zeltser.com/memory-acquisition-with-dumpit-for-dfir-2/
