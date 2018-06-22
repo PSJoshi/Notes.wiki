@@ -6,3 +6,4 @@
 * Awesome incident response - https://github.com/meirwah/awesome-incident-response#osx-evidence-collection
 * IoT toolkit - https://systemoverlord.com/2018/04/16/the-iot-hackers-toolkit.html
 * Forensic artifcats in Windows registry - http://digitalfire.ucd.ie/wp-content/uploads/2012/10/WindowsRegistryForensics.zip
+* Digital forensics as a big data challange - https://articles.forensicfocus.com/2017/08/07/digital-forensics-as-a-big-data-challenge/
