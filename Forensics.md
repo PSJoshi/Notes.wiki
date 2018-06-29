@@ -10,3 +10,6 @@
 * Stuxnet sample - https://tuts4you.com/e107_plugins/download/download.php?view.3011
 * Memory dumps of Windows, Linux and MacOS - https://holdmybeersecurity.com/2016/06/12/linux-and-windows-memory-dump/
 * One-Click Windows Memory Acquisition with DumpIt - https://zeltser.com/memory-acquisition-with-dumpit-for-dfir-2/
+* Tracking registry changes
+  * http://pythonicforensics.com/trusting-registry-timestamps/
+  * http://pythonicforensics.com/python-as-a-forensic-tool/
