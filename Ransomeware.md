@@ -10,4 +10,5 @@
 * Automated behavioural analysis of ransomware - https://arxiv.org/pdf/1709.08753v1.pdf
 * Ransomeware behavioural analysis on Windows platform - https://www.sciencedirect.com/science/article/pii/S2214212617306506
 * Behavioural based approach for ransomeware detection - https://labs.mwrinfosecurity.com/assets/resourceFiles/mwri-behavioural-ransomware-detection-2017-04-5.pdf
-
+* Leveraging machine learning techniques for ransomeware network traffic detection - https://link.springer.com/chapter/10.1007/978-3-319-73951-9_5
+* Ransomewall, layered defense against crypto-ransomeware using machine learning - http://www.cse.iitd.ernet.in/~vinay/papers/preprint_ransomwall.pdf
