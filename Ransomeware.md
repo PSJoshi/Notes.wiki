@@ -12,3 +12,14 @@
 * Behavioural based approach for ransomeware detection - https://labs.mwrinfosecurity.com/assets/resourceFiles/mwri-behavioural-ransomware-detection-2017-04-5.pdf
 * Leveraging machine learning techniques for ransomeware network traffic detection - https://link.springer.com/chapter/10.1007/978-3-319-73951-9_5
 * Ransomewall, layered defense against crypto-ransomeware using machine learning - http://www.cse.iitd.ernet.in/~vinay/papers/preprint_ransomwall.pdf
+* Behavioural based approach for ransomeware detection - https://labs.mwrinfosecurity.com/assets/resourceFiles/mwri-behavioural-ransomware-detection-2017-04-5.pdf
+* Tracking ransomeware - https://published-prd.lanyonevents.com/published/rsaus17/sessionsFiles/4953/LAB1-W04_LAB1-W04_Tracking-Ransomware-Using-Behavior-to-Find-New-Threats.pdf
+* Large scale automated approach for detecting ransomeware - https://www.usenix.org/sites/default/files/conference/protected-files/security16_slides_kharaz.pdf
+* Automated dynamic analysis of ransomeware - https://arxiv.org/pdf/1609.03020.pdf
+* Ransomeware analysis using process monitor - https://uta-ir.tdl.org/uta-ir/bitstream/handle/10106/27184/KARDILE-THESIS-2017.pdf?sequence=1&isAllowed=y
+* Reasoning crypto ransomware infection vectors with Bayesian networks - https://ieeexplore.ieee.org/document/8004894/
+
+### Useful github repositories for concepts:
+* GonnaCry - Python based ransomeware - https://github.com/tarcisio-marinho/GonnaCry/tree/master/Python
+* Ransomeware honeypot - https://github.com/utkusen/eda2
+* Ransomeware like file crypter - https://github.com/goliate/hidden-tear
