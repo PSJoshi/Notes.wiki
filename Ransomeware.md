@@ -18,7 +18,11 @@
 * Automated dynamic analysis of ransomeware - https://arxiv.org/pdf/1609.03020.pdf
 * Ransomeware analysis using process monitor - https://uta-ir.tdl.org/uta-ir/bitstream/handle/10106/27184/KARDILE-THESIS-2017.pdf?sequence=1&isAllowed=y
 * Reasoning crypto ransomware infection vectors with Bayesian networks - https://ieeexplore.ieee.org/document/8004894/
-
+* Survey of Ransomeware attacks using machine learning techniques - https://www.ripublication.com/ijaer17/ijaerv12n18_105.pdf
+* ShieldFS for detection of ransomeware - https://www.blackhat.com/docs/us-17/wednesday/us-17-Continella-ShieldFS-The-Last-Word-In-Ransomware-Resilient-Filesystems.pdf
+* Sophos - Stop the exploit, stop the attack - https://secure2.sophos.com/it-it/medialibrary/PDFs/other/end-of-ransomware/MarkLomanSophosInterceptX.ashx?la=it-IT
+* Machine learning based detection of ransomeware using SDN - https://olivermichel.github.io/doc/ml-ransomware-sdnnfvsec18.pdf
+* Ransomeware command-and-control detection using machine learning - https://www.acalvio.com/ransomware-command-and-control-detection-using-machine-learning/
 ### Useful github repositories for concepts:
 * GonnaCry - Python based ransomeware - https://github.com/tarcisio-marinho/GonnaCry/tree/master/Python
 * Ransomeware honeypot - https://github.com/utkusen/eda2
