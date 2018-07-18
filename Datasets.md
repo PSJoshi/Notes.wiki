@@ -13,6 +13,8 @@ Note - (add index.php before any link; otherwise you will get 404 response)
 * Microsoft malware classification challenge paper - https://arxiv.org/pdf/1802.10135.pdf
 * Malicious executable files dataset - https://archive.ics.uci.edu/ml/datasets/Detect+Malacious+Executable(AntiVirus)
 * Ransomeware JSON dataset - https://github.com/codingo/Ransomware-Json-Dataset
+* CIDDS netflow dataset - https://www.hs-coburg.de/forschung-kooperation/forschungsprojekte-oeffentlich/ingenieurwissenschaften/cidds-coburg-intrusion-detection-data-sets.html
+
 ### Interesting applications
 * Dissect android applications for ransomeware signs - https://github.com/necst/heldroid
 * SEMS - a tool used for VM detection - https://github.com/AlicanAkyol/sems
