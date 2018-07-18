@@ -68,3 +68,7 @@ https://bigsnarf.wordpress.com/2013/04/05/feature-extraction-network-packets-mac
 * Combining virtual machine introspection with network based IDS - http://publications.lib.chalmers.se/records/fulltext/245361/245361.pdf
 * Wind turbine fault detection using machine learning and neural networks - https://www.design-reuse.com/articles/43288/wind-turbine-fault-detection-machine-learning-neural-networks.html
 * Malware classification using deep learning - https://articles.forensicfocus.com/2018/06/20/deep-learning-at-the-shallow-end-malware-classification-for-non-domain-experts/
+* Statistical analysis of CIDDS-001 dataset for NIDS using distance based machine learning - https://ac.els-cdn.com/S1877050917328594/1-s2.0-S1877050917328594-main.pdf
+* ML algorithms for detection of network attacks - http://fau.digital.flvc.org/islandora/object/fau%3A38036/datastream/OBJ/view/Machine_learning_algorithms_for_the_analysis_and_detection_of_network_attacks.pdf
+* Comparison of Deep Packet Inspection (DPI) Tools for Traffic Classification - https://www.ac.upc.edu/app/research-reports/html/RR/2013/37.pdf
+* Time series anomaly detection in network traffic - https://jask.com/time-series-anomaly-detection-in-network-traffic-a-use-case-for-deep-neural-networks/
