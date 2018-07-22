@@ -1,0 +1,1 @@
+* Containerizing SOC - https://www.slideshare.net/JimmyMesta/containerizing-your-security-operations-center-67311960
