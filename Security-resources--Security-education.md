@@ -7,3 +7,5 @@
 * SEI digital library - https://resources.sei.cmu.edu/library/
 * ENISA content - https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material/technical-operational
 * Circl publications - https://www.circl.lu/pub/
+* ENISA cyber training material - https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material/technical-operational
+* SANS Reading room - https://www.sans.org/reading-room
