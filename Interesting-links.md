@@ -183,3 +183,8 @@ Rootkit hunter
 * Docker container monitoring for vulnerabilities,anomalous activities - https://github.com/eliasgranderubio/dagda
 * Automated large scale memory forensics - https://medium.com/@henrikjohansen/automating-large-scale-memory-forensics-fdc302dc3383
 * Automated memory analysis - https://www.blackhat.com/docs/us-14/materials/arsenal/us-14-Teller-Automated-Memory-Analysis-Slides.pdf
+
+
+* BRO with RITA - https://isc.sans.edu/diary.html
+* PCI-DSS compliance with ELK - https://logz.io/blog/how-to-build-a-pci-dss-dashboard-with-elk-and-wazuh/
+* Automatic APT scanning using LOKI - http://www.redblue.team/2017/04/automating-apt-scanning-with-loki.html
