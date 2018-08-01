@@ -19,6 +19,7 @@
 * Modern cyber security stack using Bro - http://www.icir.org/robin/slides/ntnu17-bro-stack.pdf
 * Network security monitoring using Bro platform - https://cacr.iu.edu/files/documents/pdf/broverview-nsf-cacr-2016.pdf
 * Bro with OSquery integration - https://github.com/bro/bro-osquery
+* Bro DNS injections, SQL injections - https://securitylab.disi.unitn.it/lib/exe/fetch.php?media=teaching:netsec:2016:reports:t12:relation_netsec_lab.pdf
 
 ### Interesting papers
 * Protocol detection capabilities in Bro - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
