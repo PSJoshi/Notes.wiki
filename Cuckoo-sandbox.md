@@ -4,3 +4,13 @@
 * Malware analysis using cuckoo and Malheur - https://blog.malwarebytes.com/threat-analysis/2015/08/automatic-analysis-using-malheur-and-cuckoo/
 * Malware analysis virtual machine - https://oalabs.openanalysis.net/2018/07/16/oalabs_malware_analysis_virtual_machine/
 * DFI blacklisting using cuckoo - http://dfi-docs.readthedocs.io/en/latest/index.html
+* https://rastamouse.me/2017/05/playing-with-cuckoo/
+* https://ensurtec.com/cuckoo-sandbox-setup-tutorial/
+* https://www.trustedsec.com/2018/05/malware-cuckoo-2/
+* https://blog.nviso.be/2018/04/12/painless-cuckoo-sandbox-installation/
+* https://7ms.us/7ms-311-how-to-build-a-cuckoo-sandbox/
+* Automating malware analysis using cuckoo - http://ly0n.me/2018/04/25/automating-malware-analysis-cuckoo-api-postfix/
+* Cuckoo sandbox notes - https://eugenekolo.com/blog/cuckoo-sandbox-notes/
+* Multiscanner from MITRE - https://media.readthedocs.org/pdf/multiscannerdocs
+* Containerizing your Security operations center - https://www.slideshare.net/JimmyMesta/containerizing-your-security-operations-center-67311960
+* Machine learning for cuckoo sandbox - https://www2.honeynet.org/2016/08/26/introduction-to-cuckooml-machine-learning-for-cuckoo-sandbox/
