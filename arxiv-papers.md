@@ -7,3 +7,4 @@
 * Leveraging ML for detection of ransomeware - https://arxiv.org/pdf/1807.10440.pdf
 * Performance evaluation of job schedulers on Hadoop YARN - https://arxiv.org/abs/1808.08289
 * Big data landscape - https://arxiv.org/pdf/1808.08474.pdf
+* Automated analysis of free installer programs on Internet  - https://www.sciencedirect.com/science/article/pii/S0167404818302797
