@@ -14,3 +14,5 @@
 * Multiscanner from MITRE - https://media.readthedocs.org/pdf/multiscannerdocs
 * Containerizing your Security operations center - https://www.slideshare.net/JimmyMesta/containerizing-your-security-operations-center-67311960
 * Machine learning for cuckoo sandbox - https://www2.honeynet.org/2016/08/26/introduction-to-cuckooml-machine-learning-for-cuckoo-sandbox/
+* Deployment of malware sandbox - https://www.sans.org/reading-room/whitepapers/incident/deployment-flexible-malware-sandbox-environment-open-source-software-36207
+* Setting up Cuckoo sandbox - https://tom-churchill.blogspot.com/2017/08/setting-up-cuckoo-sandbox-step-by-step.html
