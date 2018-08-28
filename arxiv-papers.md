@@ -5,3 +5,5 @@
 * Interactive Supercomputing on 40,000 Cores for Machine Learning and Data Analysis - https://arxiv.org/abs/1807.07814
 * Mobile ultrasonic firewall - https://arxiv.org/pdf/1807.07617.pdf
 * Leveraging ML for detection of ransomeware - https://arxiv.org/pdf/1807.10440.pdf
+* Performance evaluation of job schedulers on Hadoop YARN - https://arxiv.org/abs/1808.08289
+* Big data landscape - https://arxiv.org/pdf/1808.08474.pdf
