@@ -15,7 +15,5 @@ Note - (add index.php before any link; otherwise you will get 404 response)
 * Ransomeware JSON dataset - https://github.com/codingo/Ransomware-Json-Dataset
 * CIDDS netflow dataset - https://www.hs-coburg.de/forschung-kooperation/forschungsprojekte-oeffentlich/ingenieurwissenschaften/cidds-coburg-intrusion-detection-data-sets.html
 * Insider threat dataset - https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=508099
-
-### Interesting applications
-* Dissect android applications for ransomeware signs - https://github.com/necst/heldroid
-* SEMS - a tool used for VM detection - https://github.com/AlicanAkyol/sems
+* UNSW-NB15 data set(pcap,Bro,Argus ) - https://www.unsw.adfa.edu.au/unsw-canberra-cyber/cybersecurity/ADFA-NB15-Datasets/
+* IoT datasets - https://www.datasciencecentral.com/profiles/blogs/how-to-use-iot-datasets-in-ai-applications-full-stack
