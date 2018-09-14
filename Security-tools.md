@@ -108,3 +108,5 @@
 * Symantec SSL checker - https://cryptoreport.websecurity.symantec.com/checker/
 * Wormly monitoring service - https://www.wormly.com/test_ssl
 * google transparency reporter - https://transparencyreport.google.com/https/certificates
+### Forensic analysis of image
+* Image forensics - http://fotoforensics.com/
