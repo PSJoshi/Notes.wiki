@@ -4,7 +4,12 @@
 * Eliminating experimental bias in malware classification - https://arxiv.org/abs/1807.07838
 * Interactive Supercomputing on 40,000 Cores for Machine Learning and Data Analysis - https://arxiv.org/abs/1807.07814
 * Mobile ultrasonic firewall - https://arxiv.org/pdf/1807.07617.pdf
-* Leveraging ML for detection of ransomeware - https://arxiv.org/pdf/1807.10440.pdf
+* Leveraging ML for detection of ransomware - https://arxiv.org/pdf/1807.10440.pdf
 * Performance evaluation of job schedulers on Hadoop YARN - https://arxiv.org/abs/1808.08289
 * Big data landscape - https://arxiv.org/pdf/1808.08474.pdf
 * Automated analysis of free installer programs on Internet  - https://www.sciencedirect.com/science/article/pii/S0167404818302797
+* Creating and managing fake documents programmatically - https://arxiv.org/pdf/1809.04648.pdf
+* Effectiveness of attack detection in ICS environment - https://arxiv.org/pdf/1809.04786.pdf
+* Deep learning methods in information security - https://arxiv.org/pdf/1809.04332.pdf
+* Deep learning for time series classification - https://arxiv.org/abs/1809.04356
+* Open Source Hardware-Software Platform for Rapid Research in LPWANs - https://arxiv.org/abs/1809.04143
