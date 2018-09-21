@@ -13,3 +13,6 @@
 * Deep learning methods in information security - https://arxiv.org/pdf/1809.04332.pdf
 * Deep learning for time series classification - https://arxiv.org/abs/1809.04356
 * Open Source Hardware-Software Platform for Rapid Research in LPWANs - https://arxiv.org/abs/1809.04143
+* Designing a blockchain-based IoT infrastructure with Ethereum, Swarm and LoRa - https://arxiv.org/abs/1809.07655
+* Spark based anomaly detection of port and network scan - https://arxiv.org/pdf/1806.11047.pdf
+* Profiling of Industrial IoT time series - https://arxiv.org/pdf/1809.07500.pdf
