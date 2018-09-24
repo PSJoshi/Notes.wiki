@@ -16,3 +16,6 @@
 * Designing a blockchain-based IoT infrastructure with Ethereum, Swarm and LoRa - https://arxiv.org/abs/1809.07655
 * Spark based anomaly detection of port and network scan - https://arxiv.org/pdf/1806.11047.pdf
 * Profiling of Industrial IoT time series - https://arxiv.org/pdf/1809.07500.pdf
+* IPv6 dead or alive - https://arxiv.org/pdf/1809.07836.pdf
+* Controller Hijacking Attacks on the Power-Grid with Enhanced Deep Learning - https://arxiv.org/pdf/1806.06496.pdf
+* Design of a New Stream Cipher: PALS - https://arxiv.org/pdf/1807.01115.pdf
