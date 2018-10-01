@@ -25,3 +25,6 @@
 * Neural network analysis of http traffic for attack detection - http://gicap.ubu.es/publications/2015/PDF/2015_c05_Neural_Analisis_of.pdf
 * Algorithm for web attack detection - https://hal.inria.fr/hal-01405662/document
 * Real traffic log creation for testing of IDS - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.644.5416&rep=rep1&type=pdf
+* Big data analytics for system event logs - https://vtechworks.lib.vt.edu/bitstream/handle/10919/77388/designing-phelkstat-big.pdf
+* Interactive labelling stratergy for intrusion detection - https://hal.archives-ouvertes.fr/hal-01636299/document
+* A Comparative Study of Machine Learning Algorithms and Their Ensembles for Botnet Detection - http://file.scirp.org/Html/10-1730818_85035.htm
