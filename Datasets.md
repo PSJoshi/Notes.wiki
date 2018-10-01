@@ -17,3 +17,4 @@ Note - (add index.php before any link; otherwise you will get 404 response)
 * Insider threat dataset - https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=508099
 * UNSW-NB15 data set(pcap,Bro,Argus ) - https://www.unsw.adfa.edu.au/unsw-canberra-cyber/cybersecurity/ADFA-NB15-Datasets/
 * IoT datasets - https://www.datasciencecentral.com/profiles/blogs/how-to-use-iot-datasets-in-ai-applications-full-stack
+* Canadian Institute for Cybersecurity datasets - http://www.unb.ca/cic/datasets/index.html
