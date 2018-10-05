@@ -20,7 +20,7 @@
 * Network security monitoring using Bro platform - https://cacr.iu.edu/files/documents/pdf/broverview-nsf-cacr-2016.pdf
 * Bro with OSquery integration - https://github.com/bro/bro-osquery
 * Bro DNS injections, SQL injections - https://securitylab.disi.unitn.it/lib/exe/fetch.php?media=teaching:netsec:2016:reports:t12:relation_netsec_lab.pdf
-
+* Bro doctor - Useful for debugging of Bro cluster issues - https://github.com/ncsa/bro-doctor
 ### Interesting papers
 * Protocol detection capabilities in Bro - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
 * On using machine learning in network intrusion detection - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
