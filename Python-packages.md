@@ -1,0 +1,1 @@
+* ArviZ is a Python package for exploratory analysis of Bayesian models - https://github.com/arviz-devs/arviz
