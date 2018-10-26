@@ -19,3 +19,4 @@
 * IPv6 dead or alive - https://arxiv.org/pdf/1809.07836.pdf
 * Controller Hijacking Attacks on the Power-Grid with Enhanced Deep Learning - https://arxiv.org/pdf/1806.06496.pdf
 * Design of a New Stream Cipher: PALS - https://arxiv.org/pdf/1807.01115.pdf
+* Detection of malicious websites - https://arxiv.org/pdf/1802.06012.pdf
