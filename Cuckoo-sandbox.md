@@ -16,3 +16,9 @@
 * Machine learning for cuckoo sandbox - https://www2.honeynet.org/2016/08/26/introduction-to-cuckooml-machine-learning-for-cuckoo-sandbox/
 * Deployment of malware sandbox - https://www.sans.org/reading-room/whitepapers/incident/deployment-flexible-malware-sandbox-environment-open-source-software-36207
 * Setting up Cuckoo sandbox - https://tom-churchill.blogspot.com/2017/08/setting-up-cuckoo-sandbox-step-by-step.html
+* Virtualbox hardening - https://byte-atlas.blogspot.com/2017/02/hardening-vbox-win7x64.html
+* Cuckoo detailed installation blog  - https://infosecspeakeasy.org/t/howto-build-a-cuckoo-sandbox/27
+* Cuckoo reddit thread - https://www.reddit.com/r/Malware/comments/5u0iyb/how_do_i_setup_cuckoo/
+* VM-clock scaling cuckoo - http://jbremer.org/vmcloak3/
+* MITRE Multi-scanner distributed file analysis framework - https://github.com/mitre/multiscanner
+* Setting up malware sandbox environment - https://www.sans.org/reading-room/whitepapers/incident/deployment-flexible-malware-sandbox-environment-open-source-software-36207
