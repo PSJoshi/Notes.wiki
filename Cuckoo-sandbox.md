@@ -22,3 +22,13 @@
 * VM-clock scaling cuckoo - http://jbremer.org/vmcloak3/
 * MITRE Multi-scanner distributed file analysis framework - https://github.com/mitre/multiscanner
 * Setting up malware sandbox environment - https://www.sans.org/reading-room/whitepapers/incident/deployment-flexible-malware-sandbox-environment-open-source-software-36207
+* Comparison of linux malware sandboxes limon,remux,cuckoo - https://aut.researchgateway.ac.nz/bitstream/handle/10292/11842/OlowoyeyeO.pdf
+* Cuckoo community rules - https://github.com/cuckoosandbox/community/archive/master.tar.gz
+* Cuckoo installation - https://infrasecsolutions.com/cuckoo-for-malware-analysis/
+* Cuckoo auto install script - https://github.com/NVISO-BE/SEC599/blob/master/cuckoo-install.sh
+* ENISA malware analysis environment note - https://www.enisa.europa.eu/topics/trainings-for-cybersecurity-specialists/online-training-material/documents/building-artifact-handling-and-analysis-environment-toolset
+
+* https://7ms.us/7ms-311-how-to-build-a-cuckoo-sandbox/
+* http://sudokom.web.id/build-malware-analysis-sandbox-using-cuckoo/
+* https://resources.infosecinstitute.com/portable-malware-lab-for-beginners/#gref
+* http://developers-club.com/posts/234467/
