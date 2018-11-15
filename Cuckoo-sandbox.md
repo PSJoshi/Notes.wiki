@@ -32,3 +32,22 @@
 * http://sudokom.web.id/build-malware-analysis-sandbox-using-cuckoo/
 * https://resources.infosecinstitute.com/portable-malware-lab-for-beginners/#gref
 * http://developers-club.com/posts/234467/
+
+## Papers
+* VMI based dynamic malware analysis in cloud - https://hal.archives-ouvertes.fr/hal-01316519/document
+* Cuckoo based Malware threat intelligence - https://www.scpe.org/index.php/scpe/article/download/1300/509
+* Modelling malware driven hoenypots - https://www.nics.uma.es/pub/papers/1656.pdf
+* Network containment issues in malware analysis - http://www.syssec-project.eu/m/page-media/3/graziano-acsac12.pdf
+* Malware collection and analysis using hardware virtualization - https://opencommons.uconn.edu/cgi/viewcontent.cgi
+
+## Articles
+* Automating suspicious email link analysis - https://www.linkedin.com/pulse/automating-suspicious-email-analysis-karthikganesan-i
+* Sandbox comparison - https://marcoramilli.blogspot.com/2015/10/sandboxes-personal-evaluations.html
+
+## Git repositories
+* Cuckoo modified - https://github.com/brad-accuvant/cuckoo-modified
+
+## Presentations
+* Implementing automated incident response - https://www.rsaconference.com/writable/presentations/file_upload/anf-t10_implementing-an-automated-incident-response-architecture.pdf
+* Comparison of Cuckoo, process monitor and noriben sandbox - http://www.tp1rc.edu.tw/tpnet2017/training/10612.pdf
+* How do I Sandbox: presentation - https://recon.cx/2013/slides/recon2013-Jurriaan%20Bremer-Haow%20do%20I%20sandbox.pdf
