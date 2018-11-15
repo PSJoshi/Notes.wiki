@@ -18,3 +18,4 @@ Note - (add index.php before any link; otherwise you will get 404 response)
 * UNSW-NB15 data set(pcap,Bro,Argus ) - https://www.unsw.adfa.edu.au/unsw-canberra-cyber/cybersecurity/ADFA-NB15-Datasets/
 * IoT datasets - https://www.datasciencecentral.com/profiles/blogs/how-to-use-iot-datasets-in-ai-applications-full-stack
 * Canadian Institute for Cybersecurity datasets - http://www.unb.ca/cic/datasets/index.html
+* Security dataset - https://github.com/danielmiessler/SecLists
