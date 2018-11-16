@@ -5,3 +5,4 @@
 * Security features of ubuntu explained - https://wiki.ubuntu.com/Security/Features
 * Internet edge device security(NCSC, UK) - https://www.ncsc.gov.uk/guidance/internet-edge-device-security
 * Securing network infrastructure devices - https://www.us-cert.gov/ncas/tips/ST18-001
+* Ubuntu OS hardening checks - https://github.com/Jsitech/JShielder
