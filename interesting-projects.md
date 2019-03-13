@@ -5,4 +5,5 @@
 * Mobile Apps for Emergency Rescue, Evacuation and Relief Center Management - https://www.sciencepubco.com/index.php/ijet/article/view/23376
 * Bring your Own Device (BYOD) Environment Security based on Blockchain Technology - https://www.sciencepubco.com/index.php/ijet/article/view/23345/11653
 * World wide observatory for tracking malicious behaviour and attack threats - http://www.wombat-project.eu/
-
+* Tracking mobile devices close to your location - https://blog.rootshell.be/2019/02/19/detecting-mobile-phones-close-to-your-location/
+* IMSI catcher - https://github.com/Oros42/IMSI-catcher
