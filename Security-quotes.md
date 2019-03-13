@@ -1,0 +1,1 @@
+* If you believe that safety systems are important, it's your duty to reveal as much information as possible in security audit as well as security breach. The detailed information allows rigiourless assessment and these can be better protected to protect our lives. 
