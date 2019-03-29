@@ -157,6 +157,21 @@ index.number_of_replicas: 1
 * Rolling upgrades
 Cluster restarts can be quite common and as a result, you will prefer to have a rolling restart to minimize downtime. The correct way to restart a node is to disable rebalancing, restart one node, enable rebalancing, then repeat on the other nodes. More details - https://www.elastic.co/guide/en/elasticsearch/guide/current/_rolling_restarts.html
 
+### Elasticsearch index status is yellow
+This happens when it's single node cluster (usually on development machine) and replica is set to 1 or more.
+
+If elastic has replicas that it is not able to allocate to a Node, the status will be shown as Yellow.
+
+To change the status: update the following parameter for elastic index
+```
+number_of_replicas : 0
+```
+and the status will be changed to green.
+
+Ref - https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-update-settings.html
+
+
+
 ### Good links:
 * http://www.wilfred.me.uk/blog/2015/01/31/taming-a-wild-elasticsearch-cluster/
 * http://www.slideshare.net/kucrafal/scaling-massive-elastic-search-clusters-rafa-ku-sematext
