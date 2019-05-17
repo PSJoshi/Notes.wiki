@@ -368,6 +368,7 @@ root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile xccdf_ubuntu_profile
 * Compliance audits of linux environments - https://is.muni.cz/th/yvn6h/simon_lukasik.pdf
 * OVALDI and SCAP-1.2 integration issues - https://sourceforge.net/p/ovaldi/discussion/776940/thread/5b899f45/
 * Implement SANS Top 20 controls - https://www.alienvault.com/blogs/security-essentials/free-and-commercial-tools-to-implement-the-sans-top-20-security-controls-part-3-secure-configurations
+* Overview of open vulnerability assessment language - https://blog.lucideus.com/2018/01/open-vulnerability-assessment-language_15.html
 
 ### Interesting IEEE paper:
 * SCAP based configuration analytics - https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6111674
