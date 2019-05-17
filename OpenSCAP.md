@@ -389,3 +389,50 @@ root@joshi:~/ubuntu-scap-master# oscap xccdf eval --profile xccdf_ubuntu_profile
 # run compliance scan
 #oscap xccdf eval --profile standard --results r.xml --report r.html --cpe /usr/share/xml/scap/ssg/content/ssg-rhel7-cpe-dictionary.xml /usr/share/xml/scap/ssg/content/ssg-sl7-xccdf.xml
 ```
+## Installation of OpenSCAP for Windows
+Openscap is a great project for tracking system compliance and vulnerabilities. The team is working hard and they have also released a Windows version. I just took a Windows version for a spin and encountered some errors. Here are some of my installation notes:
+
+Donwload and Install OpenSCAP ".msi" file from github repository:
+https://github.com/OpenSCAP/openscap/releases/download/1.3.0/OpenSCAP-1.3.0-win32.msi
+
+After installation, you may have to rename VCRUNTIME140.dll to 1VCRUNTIME140.dll as it is a 64-bit binary and is unfit for 32-bit OS.
+
+Let's say, you have installed it under c:\Program Files\OpenSCAP-1.3 directory.
+Now, if you try to run "oscap.exe --help", you may encounter errors like:
+
+"MSVCP140.dll is either not designed to run on this computer or it contains error...."
+"VCRUNTIME140.dll is either not designed to run on Windows or it contains error..."
+
+To get rid of these errors, do this:
+
+* Install Visual C++ Redistributable for Visual Studio 2015 using the following link - 
+  * https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe
+  * https://download.visualstudio.microsoft.com/download/pr/e9e1e87c-5bba-49fa-8bad-e00f0527f9bc/8e641901c2257dda7f0d3fd26541e07a/vc_redist.x86.exe
+
+Basically, you are installing Visual C++ Redistributable versions - 2012 and 2015.
+
+Restart the computer and reinstall the program if the error persists.
+
+
+* Also, please try running depends.exe - http://www.dependencywalker.com/ - on the oscap.exe executable. Make sure it doesn't report any DLLs missing besides api-win-* and ext-ms-*. Also, make sure that all the DLLs are matching with OS architecture(x86/ x86_64).
+
+* This github thread is interesting and gives many useful pointers:
+https://github.com/OpenSCAP/openscap/issues/1175
+
+After doing this, the above errors might go away.
+
+* Now, download USGCB guidelines that describe base security policies for windows installation from the following link:
+https://csrc.nist.gov/Projects/United-States-Government-Configuration-Baseline/USGCB-Content/Microsoft-Content/Windows-7
+
+we will be using this policy to test our system.
+
+Hopefully, after installation of Visual C++ redistributables on the system, dll related errors might have go away. Now, it's time to run "Openscap" tool and  running it will allow you get a nice report of system compliance and vulnerabilities.
+
+### Check compliance
+```
+c:\OpenSCAP-1.30> oscap.exe xccdf eval --profile xccdf_gov.nist_profile_united_states_government_configuration_baseline_version_2.0.5.1 c:\Downloads\scap_gov.nist_USGCB-Windows-7.xml
+```
+### Find profile
+```
+c:\OpenSCAP-1.30> oscap.exe info c:\Downloads\scap_gov.nist_USGCB-Windows-7.xml
+```
