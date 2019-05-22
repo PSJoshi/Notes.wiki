@@ -28,3 +28,5 @@
 * Big data analytics for system event logs - https://vtechworks.lib.vt.edu/bitstream/handle/10919/77388/designing-phelkstat-big.pdf
 * Interactive labelling stratergy for intrusion detection - https://hal.archives-ouvertes.fr/hal-01636299/document
 * A Comparative Study of Machine Learning Algorithms and Their Ensembles for Botnet Detection - http://file.scirp.org/Html/10-1730818_85035.htm
+* Log mining using natural language processing - https://hal.laas.fr/hal-01576291/document
+* Assessment and design of memory forensic techniques - https://www.usenix.org/system/files/sec19fall_pagani_prepub.pdf
