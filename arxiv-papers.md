@@ -20,3 +20,4 @@
 * Controller Hijacking Attacks on the Power-Grid with Enhanced Deep Learning - https://arxiv.org/pdf/1806.06496.pdf
 * Design of a New Stream Cipher: PALS - https://arxiv.org/pdf/1807.01115.pdf
 * Detection of malicious websites - https://arxiv.org/pdf/1802.06012.pdf
+*  Security monitoring of cyber space - https://arxiv.org/pdf/1608.01468.pdf
