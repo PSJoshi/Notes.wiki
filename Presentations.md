@@ -3,3 +3,4 @@
 * Good techniques for threat hunting - https://www.blackhat.com/docs/us-17/thursday/us-17-Bianco-Go-To-Hunt-Then-Sleep.pdf
 * User and Entity behaviour analysis - https://www.issala.org/wp-content/uploads/UEBA-ShankarSubramaniam-Sep-2017.pdf
 * Hunting botnets - https://suricon.net/wp-content/uploads/2017/12/SuriCon17-Tellez_Hunting_Botnets.pdf
+* Theat hunting technique at scale - https://www.first.org/resources/papers/conf2018/Mahjoub-Dhia_FIRST_20180712.pdf
