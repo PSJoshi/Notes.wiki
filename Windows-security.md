@@ -26,3 +26,14 @@ To enable the Audit Process Creation policy, edit the following group policy:
 Policy location: Computer Configuration > Policies > Windows Settings > Security Settings > Advanced Audit Configuration > Detailed Tracking
 Policy Name: Audit Process Creation 
 * https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/manage/component-updates/command-line-process-auditing
+
+### Monitoring of Windows logs
+* Windows event logging and forwarding - https://www.cyber.gov.au/sites/default/files/2019-10/PROTECT%20-%20Windows%20Event%20Logging%20and%20Forwarding%20%28April%202019%29_0.pdf
+
+* Windows event log analysis - https://www.forwarddefense.com/pdfs/Event_Log_Analyst_Reference.pdf
+
+* Spotting the advesary using windows event logs - https://msdnshared.blob.core.windows.net/media/2017/10/Spotting_the_Adversary_with_Windows_Event_Log_Monitoring.pdf
+
+* https://apps.nsa.gov/iaarchive/library/reports/spotting-the-adversary-with-windows-event-log-monitoring.cfm
+* Event log management - https://www.ipswitch.com/Ipswitch/media/Ipswitch/Documents/Resources/Whitepapers%20and%20eBooks/ELM_Security_WP.pdf?ext=.pdf
+
