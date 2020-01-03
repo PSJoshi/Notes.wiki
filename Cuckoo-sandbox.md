@@ -47,12 +47,12 @@
 ## Git repositories
 * Cuckoo modified - https://github.com/brad-accuvant/cuckoo-modified
 * Phoenix - https://github.com/SparkITSolutions/phoenix
+* Cuckoo report parser - https://github.com/Hullgj/report-parser
+* Cuckoo based malware classification using ML - https://github.com/katerynaCh/Malware-Classification-with-ML
+* Malware class labelling tool - https://github.com/malicialab/avclass
 
 ## Presentations
 * Implementing automated incident response - https://www.rsaconference.com/writable/presentations/file_upload/anf-t10_implementing-an-automated-incident-response-architecture.pdf
 * Comparison of Cuckoo, process monitor and noriben sandbox - http://www.tp1rc.edu.tw/tpnet2017/training/10612.pdf
 * How do I Sandbox: presentation - https://recon.cx/2013/slides/recon2013-Jurriaan%20Bremer-Haow%20do%20I%20sandbox.pdf
 ## Cuckoo related interesting github repositories
-* cuckoo report parser - https://github.com/Hullgj/report-parser
-* cuckoo based malware classification using ML - https://github.com/katerynaCh/Malware-Classification-with-ML
-* Malware class labelling tool - https://github.com/malicialab/avclass
