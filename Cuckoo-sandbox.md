@@ -55,4 +55,4 @@
 * Implementing automated incident response - https://www.rsaconference.com/writable/presentations/file_upload/anf-t10_implementing-an-automated-incident-response-architecture.pdf
 * Comparison of Cuckoo, process monitor and noriben sandbox - http://www.tp1rc.edu.tw/tpnet2017/training/10612.pdf
 * How do I Sandbox: presentation - https://recon.cx/2013/slides/recon2013-Jurriaan%20Bremer-Haow%20do%20I%20sandbox.pdf
-## Cuckoo related interesting github repositories
+
