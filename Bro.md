@@ -25,3 +25,9 @@
 ### Interesting papers
 * Protocol detection capabilities in Bro - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
 * On using machine learning in network intrusion detection - https://digirola.files.wordpress.com/2012/11/imt4022-digitalforensicsii_rogerlarsen_2012-06_final.pdf
+### Encrypted traffic analysis using Bro/Zeek
+* JA3 asking for a friend (2019) - https://www.youtube.com/watch?v=HrP6Ep3xgQM&t=684s
+* Network forensics in an encrypted world (2017 but covers a lot of indicators you can hunt on) - https://www.youtube.com/watch?v=APHlvFaUEKE&t=1930s
+* Encrypted things: Network detection and response in an encrypted world - https://www.youtube.com/watch?v=HPvIGP2mgbI&t=2667s
+* Security Onion Conference 2019: Finding traffic anomalies using SSL
+certificates - https://www.youtube.com/watch?v=-WD9BWlENwc&t=762s
