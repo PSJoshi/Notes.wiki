@@ -25,3 +25,5 @@
 * Phishing Website Detection by Visual Whitelists - https://arxiv.org/abs/1909.00300
 * HTMLPhish: Enabling Accurate Phishing Web Page Detection by Applying Deep Learning Techniques on HTML Analysis - https://arxiv.org/abs/1909.01135
 * GrAALF:Supporting Graphical Analysis of Audit Logs for Forensics - https://arxiv.org/abs/1909.00902
+* Automated command generation towards automatic recovery in ICT systems by
+  Seq2Seq learning - https://arxiv.org/abs/2003.10784
