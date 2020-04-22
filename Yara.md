@@ -1,0 +1,2 @@
+* Yara based intelligence response - https://digital-forensics.sans.org/community/papers/gcfa/intelligence-driven-incident-response-yara_10315
+* Distributed yara scanner - https://github.com/KasperskyLab/klara
