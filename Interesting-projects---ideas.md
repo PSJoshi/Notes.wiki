@@ -31,3 +31,11 @@ Elastic Site Search (from the creators of Elasticsearch) is one possible Google 
 * Index your website content and make it searchable
 * Guide web visitors to the content that's most relevant to them
 * Leverage robust search analytics to make informed decisions
+
+## Benign and Malicious bots detection in Web traffic
+Now a days, a major portion of web traffic is attributed to automated robots/  bots. Although some of them are performing useful tasks related to crawling and indexing of webpages(e.g. Google/Bing bots) and are categorized as good bots, others may be malicious and should be banned as it may affect performance and privacy of information on the website. The irrecoverable risks associated with malicious bots that intentionally try to evade intrusion protections system and other security mechanisms can not be ignored. There is a urgent need to identify these bots and characterize their behavior. A machine learning based approach that automatically detects and classifies the benign and malicious bots in web traffic is desired to alleviate the issues faced by security administrators.
+
+#### Useful links:
+* http://knoesis.wright.edu/sites/default/files/A%20soft%20computing%20approach%20for%20benign%20and%20malicious%20web%20robot.pdf
+* http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.658.3263&rep=rep1&type=pdf
+* Web traffic generator - https://github.com/ecapuano/web-traffic-generator
