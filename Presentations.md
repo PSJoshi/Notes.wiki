@@ -5,3 +5,4 @@
 * Hunting botnets - https://suricon.net/wp-content/uploads/2017/12/SuriCon17-Tellez_Hunting_Botnets.pdf
 * Theat hunting technique at scale - https://www.first.org/resources/papers/conf2018/Mahjoub-Dhia_FIRST_20180712.pdf
 * Malicious use of powershell - https://conf.splunk.com/files/2016/slides/powershell-power-hell-hunting-for-malicious-use-of-powershell-with-splunk.pdf
+* Applying data mining to detect malicious actors - https://www.sans.org/cyber-security-summit/archives/file/summit-archive-1493839736.pdf
