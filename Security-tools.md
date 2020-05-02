@@ -110,3 +110,8 @@
 * google transparency reporter - https://transparencyreport.google.com/https/certificates
 ### Forensic analysis of image
 * Image forensics - http://fotoforensics.com/
+### Test e-mail infrastructure
+* Test email deliverability - https://blog.mailtrap.io/test-email-deliverability/
+* SMTP diagnostics - https://mxtoolbox.com/diagnostic.aspx
+* Wormly SMTP tests - https://www.wormly.com/test-smtp-server
+* swaks utility - https://www.jetmore.org/john/code/swaks/
