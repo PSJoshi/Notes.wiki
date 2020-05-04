@@ -10,3 +10,16 @@
 * North Korea's cyber operation and war stratergies - https://ccdcoe.org/uploads/2019/06/Art_08_The-All-Purpose-Sword.pdf
 * APT Cyber Criminal collections - https://github.com/eric-erki/APT_CyberCriminal_Campagin_Collections
 * Evolution of north korean cyber threats - http://en.asaninst.org/wp-content/themes/twentythirteen/action/dl.php?id=46453
+* Lazarus group malicious activity report - https://blog.lexfo.fr/ressources/Lexfo-WhitePaper-The_Lazarus_Constellation.pdf
+
+### Analysis
+* Bypassing network restriction using RDP tunneling - https://www.fireeye.fr/blog/threat-research/2019/01/bypassing-network-restrictions-through-rdp-tunneling.html
+* Detecting inbound RDP activity - https://www.netfort.com/blog/detecting-inbound-rdp-activity-from-external-clients/
+* Event logs for RDP brute force attacks - https://duo.com/decipher/microsoft-mines-events-logs-for-rdp-brute-force-attacks
+
+### Mitigation strategies
+* Securing RDP, some best practices - https://security.berkeley.edu/education-awareness/best-practices-how-tos/system-application-security/securing-remote-desktop-rdp
+* How to secure remote desktop 
+  * https://www.mvps.net/docs/how-to-secure-remote-desktop-rdp/
+  * https://www.liquidweb.com/kb/improving-security-for-your-remote-desktop-connection/
+
