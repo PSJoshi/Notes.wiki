@@ -115,3 +115,4 @@
 * SMTP diagnostics - https://mxtoolbox.com/diagnostic.aspx
 * Wormly SMTP tests - https://www.wormly.com/test-smtp-server
 * swaks utility - https://www.jetmore.org/john/code/swaks/
+* scan domain for trustworthy email best practices - https://github.com/cisagov/trustymail
