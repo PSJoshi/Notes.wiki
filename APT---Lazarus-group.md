@@ -16,10 +16,39 @@
 * Bypassing network restriction using RDP tunneling - https://www.fireeye.fr/blog/threat-research/2019/01/bypassing-network-restrictions-through-rdp-tunneling.html
 * Detecting inbound RDP activity - https://www.netfort.com/blog/detecting-inbound-rdp-activity-from-external-clients/
 * Event logs for RDP brute force attacks - https://duo.com/decipher/microsoft-mines-events-logs-for-rdp-brute-force-attacks
+* Malicious svchost process identification - https://www.raymond.cc/blog/identify-loaded-svchostexe-in-windows-task-list/
+* Detecting rogue svchost process - https://logrhythm.com/blog/detecting-rogue-svchost-processes/
 
 ### Mitigation strategies
 * Securing RDP, some best practices - https://security.berkeley.edu/education-awareness/best-practices-how-tos/system-application-security/securing-remote-desktop-rdp
 * How to secure remote desktop 
   * https://www.mvps.net/docs/how-to-secure-remote-desktop-rdp/
   * https://www.liquidweb.com/kb/improving-security-for-your-remote-desktop-connection/
+
+### Analysis notes
+#### Host artifacts
+* Amcache
+* Shimcache
+* SRUDB 
+* Jumplist
+* userassist
+* sysmon/windows-evt logs
+* Prefetch
+* Volume shadow copy
+* registry analysis using regripper 
+* Recycle bin
+* Analysis of Temporary internet files (DLL, EXE,powershell script files)- C:\Users\<user name>\AppData\Local\Microsoft\Windows\Temporary Internet Files
+#### Network artifacts
+* dns logs
+* firewall logs
+* router logs 
+* UTM logs 
+
+#### Symantec AV log
+* anti-virus logs - C:\ProgramData\Symantec\Symantec Endpoint Protection\%SEP Version%\Data\Quarantine\
+* SEP logs - C:\ProgramData\Symantec\Symantec Endpoint Protection\%SEP Version%\Data\AV\Logs\
+
+Note: 
+* ".VBN" file can be decompress with -- http://hexacorn.com/d/DeXRAY.pl
+* Interpreting endpoint AV logs - https://knowledge.broadcom.com/external/article/151245/interpreting-endpoint-protection-av-log.html
 
