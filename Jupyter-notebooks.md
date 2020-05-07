@@ -1,0 +1,2 @@
+* Malware traffic analysis notebook - https://anaconda.org/anaconda-enterprise/malware-traffic-analysis/notebook
+* Analyzing packet captures with python - https://vnetman.github.io/pcap/python/pyshark/scapy/libpcap/2018/10/25/analyzing-packet-captures-with-python-part-1.html
