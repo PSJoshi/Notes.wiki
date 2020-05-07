@@ -56,3 +56,12 @@ It is recommended to pro-actively manage DNS on network and thwart attempts such
 * Shuffling (round-robin or any other scheme) the order of authoritative nameservers used for DNS query
 
 * Ref - https://blogs.cisco.com/security/debunking-the-myths-of-dns-security
+
+### Detection of DNS tunneling 
+DNS is most commonly allowed service in any network and is used to transport domain name information. Mostly, DNS communication is un-encrypted. 
+DNS tunneling involves communication between internal host and a malicious external host. It is often used for exfiltration of smaller data like password, private  keys. It is also used as a channel for Command and Control (C&C) activities of botnet communication. It is seen that DNS record types like TXT,A are commonly used for C2 communication.
+
+#### Tunneling detection mechanisms
+* Traffic to external DNS servers should be continuously monitored and any deviation should be investigated.
+* Rate of outbound DNS requests should be monitored. If there is surge in outbound DNS queries, it needs investigation. Further, you can also make comparison based on volume of DNS queries.
+* DNS request length is also a good indicator for detection of DNS tunneling.
