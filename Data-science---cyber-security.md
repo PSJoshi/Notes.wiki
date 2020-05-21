@@ -6,3 +6,4 @@
 * comprehensive survey on machine learning for networking - https://jisajournal.springeropen.com/articles/10.1186/s13174-018-0087-2
 * statistical-significance explained - https://towardsdatascience.com/statistical-significance-hypothesis-testing-the-normal-curve-and-p-values-93274fa32687
 * Fast observability using Canonical log lines - https://stripe.com/en-in/blog/canonical-log-lines
+* Bro log file analysis using panda - https://medium.com/@Flying_glasses/bro-log-file-analysis-using-python-and-pandas-2375cfdaec3f
