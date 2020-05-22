@@ -8,3 +8,5 @@
 * Ycombinator thread - 
   * https://news.ycombinator.com/item?id=13635818
   * https://news.ycombinator.com/item?id=13033080
+* USB Sanitization Kiosk - https://medium.com/@ion28/bit-scrubber-usb-sanitization-kiosk-2d79fe5e29fc
+* CIRClean USB sanitizer - https://firmwaresecurity.com/2018/06/18/circlean-usb-sanitizer/
