@@ -10,3 +10,4 @@
 * SCADA System Testbed for Cybersecurity Research Using Machine Learning Approach - https://arxiv.org/abs/1904.00753
 * Using ansible  for forensic live collection - https://github.com/brian-olson/ansible-live-response
 * open-source framework for deploying, managing, and running  distributed forensic workloads - https://github.com/google/turbinia
+* E-voting system based on blockchain - https://github.com/yfgeek/BlockVotes
