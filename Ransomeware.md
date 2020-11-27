@@ -2,6 +2,8 @@
 * Detecting ransomeware is not that complex - https://www.blackhat.com/docs/us-15/materials/us-15-Kirda-Most-Ransomware-Isn%E2%80%99t-As-Complex-As-You-Might-Think-wp.pdf
 * Anomaly detection vs ransomeware - https://medium.com/@cybersiftIO/anomaly-detection-vs-ransomware-b83510a3a860
 * More anomaly detection vs ransomeware - https://towardsdatascience.com/more-anomaly-detection-vs-ransomware-4ef23f8ae5f
+* Architecture of ransomeware (2-part series) - https://securityshenaningans.medium.com/architecture-of-a-ransomware-1-2-1b9fee757fcb
+* Wannacry analysis using ELK - https://www.elastic.co/blog/malware-analysis-wannacry-elastic-stack
 
 ### Papers
 * Scaife, N., Carter, H., Traynor, P. and Butler, K.R., 2016, June. Cryptolock (and drop it): stopping ransomware attacks on user data. In Distributed Computing Systems (ICDCS), 2016 IEEE 36th International Conference on (pp. 303–312). IEEE.
@@ -23,6 +25,7 @@
 * Sophos - Stop the exploit, stop the attack - https://secure2.sophos.com/it-it/medialibrary/PDFs/other/end-of-ransomware/MarkLomanSophosInterceptX.ashx?la=it-IT
 * Machine learning based detection of ransomeware using SDN - https://olivermichel.github.io/doc/ml-ransomware-sdnnfvsec18.pdf
 * Ransomeware command-and-control detection using machine learning - https://www.acalvio.com/ransomware-command-and-control-detection-using-machine-learning/
+
 ### Useful github repositories for concepts:
 * GonnaCry - Python based ransomeware - https://github.com/tarcisio-marinho/GonnaCry/tree/master/Python
 * Ransomeware honeypot - https://github.com/utkusen/eda2
