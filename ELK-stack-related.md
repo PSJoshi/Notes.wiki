@@ -7,3 +7,6 @@
 * HELK platform - https://github.com/Cyb3rWard0g/HELK
 * HELK blog entry - https://cyberwardog.blogspot.in/2018/04/welcome-to-helk-enabling-advanced_9.html
 * Add SQL support to Kibana - Kibi - https://github.com/sirensolutions/kibi
+* ELK detection lab - https://github.com/thomaspatzke/elk-detection-lab
+* Cost of ownership of ELK stack - https://www.chaossearch.io/hubfs/ElkStackTCOWhitepaper.pdf
+* Performance of ELK stack and commercial system in log analysis - https://ieeexplore.ieee.org/document/8311756/similar#similar
