@@ -16,5 +16,6 @@
 * https://data-flair.training/blogs/deep-surveillance-with-deep-learning-intelligent-video-surveillance-project/
 * Why ML for video surveillance - https://www.briefcam.com/resources/blog/how-can-machine-learning-be-used-for-cctv-video-surveillance/
 * Choosing GPU for deep learning - https://lambdalabs.com/blog/choosing-a-gpu-for-deep-learning/
+* Computer vision from image to video analysis using deep learning - https://heartbeat.fritz.ai/computer-vision-from-image-to-video-analysis-d1339cf23961
 
 
