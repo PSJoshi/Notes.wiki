@@ -6,7 +6,7 @@
 * Image processing on video stream - https://github.com/dip-course/video-processing
 * Image and video processing in python - https://www.pythonforengineers.com/image-and-video-processing-in-python/
 * Live unsecured camera feeds - https://www.insecam.org
-### Video content analysis
+### GPU selection for Video content analysis
 * Selection of GPU for deep learning - https://timdettmers.com/2020/09/07/which-gpu-for-deep-learning/
 * Why GPU in deep learning - https://towardsdatascience.com/what-is-a-gpu-and-do-you-need-one-in-deep-learning-718b9597aa0d
 * Hardware for machine learning - challenges and opportunities - https://arxiv.org/pdf/1612.07625.pdf
