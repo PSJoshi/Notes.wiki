@@ -12,3 +12,4 @@
   * https://www.cisecurity.org/wp-content/uploads/2017/03/CIS-Controls-Mobile-Security-Companion-20151015.pdf
 
 * CopperheadOS , security hardened android - https://copperhead.co/android/
+* Android application security testing - https://book.hacktricks.xyz/mobile-apps-pentesting/android-app-pentesting
