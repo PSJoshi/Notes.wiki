@@ -1,1 +1,2 @@
 * Data security on mobile devices issues and challenges - https://securephones.io/main.pdf
+* Mobile application security - https://owasp.org/www-pdf-archive/ASDC12-Mobile_Application_Security_Who_how_and_why.pdf
