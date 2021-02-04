@@ -55,3 +55,12 @@ This blog  entry summarizes the concept very well - https://www.coveros.com/moni
 In fact, Defense Advanced Research Projects Agency (DARPA) has invited proposals from various organizations on development of Active Authentication program. Its main goal was to develop “novel ways of validating an identity of [a] person that focus on the unique aspects of the individual through the use of software-based bio-metrics.” 
 
 "Modelling behavior through system call sequences" is an active research topic and I plan to pursue it.
+### Privacy and Security risks in Android VPN apps
+Millions of users use Mobile VPN solutions for various reasons like circumventing censorship or accessing geo-blocked content or accessing organization network in a secure way. Users are more concenred about security and privacy especially operating from public environment. However, most of the users are unaware about security/privacy settings and they do not have any knowledge about the mobile traffic flows. It is required that a detailed comprehensive analysis of Android Applications that are commonly used for VPN setup are evaluated on the basis of their permission, static/dynamic behaviour.
+* Good paper - https://www.ftc.gov/system/files/documents/public_comments/2018/08/ftc-2018-0052-d-0036-155000.pdf
+
+### Empirical analysis of Android Security Apps
+Third-party security apps have become intergral part of Android eco system. Many users are installing these application to secure their devices from malwares. However, these apps often demand access to resources such as storage, text messages, browser history etc and it may contain personal sensitive information. It is required to evaluate and study the behaviour of these applications from different aspects such as metadata, permissions, static and/or dynamic analysis etc.
+* Good paper - https://arxiv.org/pdf/2007.03905.pdf
+
+ 
