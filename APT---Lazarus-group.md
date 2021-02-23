@@ -24,7 +24,7 @@
 * How to secure remote desktop 
   * https://www.mvps.net/docs/how-to-secure-remote-desktop-rdp/
   * https://www.liquidweb.com/kb/improving-security-for-your-remote-desktop-connection/
-
+  * https://www.mcafee.com/blogs/other-blogs/mcafee-labs/rdp-security-explained/
 ### Analysis notes
 #### Host artifacts
 * Amcache
