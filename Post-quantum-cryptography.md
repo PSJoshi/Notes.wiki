@@ -1,0 +1,7 @@
+* White paper on Quantum safe cryptography - https://www.etsi.org/images/files/ETSIWhitePapers/QuantumSafeWhitepaper.pdf
+* Post quantum cryptography, technical overview - https://www.slideshare.net/ramesh_r_nagappan/post-quantum-cryptography-technical-overview
+* Post quantum PKI test server - http://test-pqpki.com/
+* Post quantum TLS in AWS - https://aws.amazon.com/blogs/security/post-quantum-tls-now-supported-in-aws-kms/
+* Post quantum cryptography in TLS - https://blog.cloudflare.com/towards-post-quantum-cryptography-in-tls/
+* Post quantum TLS experiment - https://blog.cloudflare.com/the-tls-post-quantum-experiment/
+* Entrust post quantum solutions - https://www.entrust.com/resources/certificate-solutions/learn/post-quantum-cryptography
