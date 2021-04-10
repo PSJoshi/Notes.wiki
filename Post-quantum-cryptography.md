@@ -5,3 +5,6 @@
 * Post quantum cryptography in TLS - https://blog.cloudflare.com/towards-post-quantum-cryptography-in-tls/
 * Post quantum TLS experiment - https://blog.cloudflare.com/the-tls-post-quantum-experiment/
 * Entrust post quantum solutions - https://www.entrust.com/resources/certificate-solutions/learn/post-quantum-cryptography
+* Post-quantum cryptography tool - https://github.com/exaexa/codecrypt
+* exaexa's codecrypt post-quantum encryption tool python interface - https://github.com/mike805/codecrypt-python/
+* Post quantum cryptography - http://pqcrypto.org/
