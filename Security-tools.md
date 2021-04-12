@@ -120,3 +120,7 @@
 * Wormly SMTP tests - https://www.wormly.com/test-smtp-server
 * swaks utility - https://www.jetmore.org/john/code/swaks/
 * scan domain for trustworthy email best practices - https://github.com/cisagov/trustymail
+### List of security tools
+* List of open source security tools - https://techblog.bozho.net/list-of-open-source-security-tools/
+* Cybersecurity inventory - https://inventory.raw.pm/tools.html
+* open-source listing of cybersecurity technology mapped to the NIST Cybersecurity Framework - https://github.com/mikeprivette/NIST-to-Tech
