@@ -8,5 +8,6 @@
 * eStream testing framework - https://www.ecrypt.eu.org/stream/perf/
 * Encrypt stream cipher project - https://www.ecrypt.eu.org/stream/
 * European Network of Excellence in Cryptology reports - https://cordis.europa.eu/project/id/216676/reporting
+* crypto challenges - https://cryptopals.com/
 
 * non-SMTP cryptographic email system - https://www.confidantmail.org/docs/introduction.html
