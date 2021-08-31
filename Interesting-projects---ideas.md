@@ -63,4 +63,19 @@ Millions of users use Mobile VPN solutions for various reasons like circumventin
 Third-party security apps have become intergral part of Android eco system. Many users are installing these application to secure their devices from malwares. However, these apps often demand access to resources such as storage, text messages, browser history etc and it may contain personal sensitive information. It is required to evaluate and study the behaviour of these applications from different aspects such as metadata, permissions, static and/or dynamic analysis etc.
 * Good paper - https://arxiv.org/pdf/2007.03905.pdf
 
- 
+ ### Automated forensic disk collection in cloud
+Many cloud solutions provide scaling capabilities on demand. Many organizations take advantage of it while launching their services for the first time as interest among users is very high initially and later on, it subsides and only serious users remain and use the service.
+From security point of view, you should have ability to quickly gather forensically sound disk and memory evidence if there is a security incident.
+It is required that incident response (IR) team must be able to collect and analyze evidence quickly while maintaining accuracy for the time period surrounding the event. In cloud environment, it becomes challenging and time consuming for IR team to collect all the relevant evidence as there are large number of machine instances and accounts. If evidances are collected manually on one-by-one basis, precious time is lost which would have been spent analyzing and responding to an event. The delays in data collection allows the attacker to continue to work through systems to fulfil his malicious motives.
+
+IR teams are looking for indicators of compromise (IoCs) data to identify potential suspicious activity within networks that warrants further investigation. Typically, these include file hashes, domains, IP addresses, or user agent strings. IoCs are used by many endpoint services/applications to help you discover potentially malicious activity in the network.
+
+IR team must gather a point-in-time copy of relevant forensic data to determine the root cause, and evaluate the likelihood of malicious event(s). This process involves gathering snapshots of all attached volumes, a live dump of the system’s memory, instance metadata, and any logs that relate to the instance. These sources help IR team to identify and work towards a root cause.
+
+It is important to take a point-in-time snapshot of an instance as close in time to the incident as possible. If there is a delay in capturing the snapshot, it can alter or make evidence unusable as the data is changed or deleted. To speed up the snapshot process, you need a way to automate the collection and delivery of potentially hundreds of disk images while ensuring that each snapshot is collected in the same way and without compromising the integrity of the evidence. 
+
+Need to think over the approaches to apply automation in forensic disk data collection for various options.
+
+#### Interesting link:
+* Memory dump processing (Volatility) automation - https://github.com/vavarachen/volatility_automation
+
