@@ -8,3 +8,5 @@
 * Post-quantum cryptography tool - https://github.com/exaexa/codecrypt
 * exaexa's codecrypt post-quantum encryption tool python interface - https://github.com/mike805/codecrypt-python/
 * Post quantum cryptography - http://pqcrypto.org/
+* ENISA report on post quantum cryptography - https://www.enisa.europa.eu/publications/post-quantum-cryptography-current-state-and-quantum-mitigation/view/++widget++form.widgets.fullReport/@@download/ENISA+Report+-+Post-Quantum+Cryptography+Current+state+and+quantum+mitigation-V2.pdf
+* Post quantum cryptography product/solutions - https://resources.fortanix.com/post-quantum-cryptography-solution-brief
