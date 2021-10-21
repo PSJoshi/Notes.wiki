@@ -11,3 +11,13 @@
 * crypto challenges - https://cryptopals.com/
 
 * non-SMTP cryptographic email system - https://www.confidantmail.org/docs/introduction.html
+
+### Cryptographic algorithm evaluation
+* Cryptographic algorithm metrics - https://csrc.nist.gov/csrc/media/publications/conference-paper/1997/10/10/proceedings-of-the-20th-nissc-1997/documents/128.pdf
+* Survey of cryptographic algorithms - https://thesai.org/Downloads/Volume8No11/Paper_41-A_Survey_on_the_Cryptographic_Encryption_Algorithms.pdf
+* Cryptographic strength evaluation of key scheduling algorithms - https://downloads.hindawi.com/journals/scn/2020/3189601.pdf
+* Performance analysis of data encryption algorithms - https://www.cse.wustl.edu/~jain/cse567-06/ftp/encryption_perf/
+* Encryption techniques performance evaluation - https://crypto.stackexchange.com/questions/1258/encryption-technique-performance-evaluation
+* Performance metrics for crypto algorithms - https://crypto.stackexchange.com/questions/67667/performance-metrices-of-cryptographic-algorithms
+* OWASP testing cryptography guide - https://github.com/OWASP/owasp-mstg/blob/master/Document/0x05e-Testing-Cryptography.md
+* ASD Crypto evaluation program - https://www.cyber.gov.au/acsc/view-all-content/programs/asd-cryptographic-evaluation-program
