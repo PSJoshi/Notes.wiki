@@ -11,3 +11,6 @@
 * Using ansible  for forensic live collection - https://github.com/brian-olson/ansible-live-response
 * open-source framework for deploying, managing, and running  distributed forensic workloads - https://github.com/google/turbinia
 * E-voting system based on blockchain - https://github.com/yfgeek/BlockVotes
+* GPU based deep packet inspection - https://thesai.org/Publications/ViewPaper?Volume=8&Issue=11&Code=IJACSA&SerialNo=28
+* ML-based web pages classification - https://thesai.org/Publications/ViewPaper?Volume=8&Issue=11&Code=IJACSA&SerialNo=27
+
