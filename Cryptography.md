@@ -21,3 +21,9 @@
 * Performance metrics for crypto algorithms - https://crypto.stackexchange.com/questions/67667/performance-metrices-of-cryptographic-algorithms
 * OWASP testing cryptography guide - https://github.com/OWASP/owasp-mstg/blob/master/Document/0x05e-Testing-Cryptography.md
 * ASD Crypto evaluation program - https://www.cyber.gov.au/acsc/view-all-content/programs/asd-cryptographic-evaluation-program
+
+### Using Machine learning/deep learning for cryptography
+* Practical cryptography book -https://github.com/nakov/Practical-Cryptography-for-Developers-Book/
+* Cryptanalysis using ML - https://github.com/rdar-lab/MLCryptoAnalyzer
+* Cryptanalysis and security assessment of the modern symmetric key algorithms using neural networks - https://github.com/NVukobrat/Cryptanalysis-and-security-assessment-of-the-modern-symmetric-key-algorithms-using-neural-networks
+* CNN based cryptography - https://github.com/riacheruvu/neural-cryptography
