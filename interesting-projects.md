@@ -13,4 +13,9 @@
 * E-voting system based on blockchain - https://github.com/yfgeek/BlockVotes
 * GPU based deep packet inspection - https://thesai.org/Publications/ViewPaper?Volume=8&Issue=11&Code=IJACSA&SerialNo=28
 * ML-based web pages classification - https://thesai.org/Publications/ViewPaper?Volume=8&Issue=11&Code=IJACSA&SerialNo=27
-
+* Machine learning based DNS firewall -https://www.mdpi.com/1999-5903/13/12/309/htm
+  * Code:
+    * Dataset creator - https://github.com/claudioti/dataset-creator
+    * ML model - https://github.com/claudioti/machine-learning
+* Secure Scalable Storage Solution for Distributed Ledger Systems - https://www.mdpi.com/1999-5903/13/12/310
+     
