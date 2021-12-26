@@ -13,3 +13,6 @@
 * Tracking registry changes
   * http://pythonicforensics.com/trusting-registry-timestamps/
   * http://pythonicforensics.com/python-as-a-forensic-tool/
+* Automated DFIR triage using Google timesketch - https://blueteamops.medium.com/super-charging-bulk-dfir-triage-with-node-red-google-log2timeline-google-timesketch-2d78e1ee335c
+* Live response collection tool - https://github.com/orlikoski/CyLR
+* Process Windows memory images using volatility -https://github.com/blueteam0ps/SuperMem
