@@ -9,5 +9,6 @@
 * DeepDroid: Dynamically Enforcing Enterprise Policy on Android Devices - https://csis.gmu.edu/ksun/publications/DeepDroid-ndss2015.pdf
 * REGULATING SMART DEVICES IN RESTRICTED SPACES - https://www.csa.iisc.ac.in/~vg/students/dkim_phdthesis.pdf
 * Security Enhancements for Android - https://github.com/SELinuxProject/selinux-notebook/blob/main/src/seandroid.md
-* SEApp: Bringing Mandatory Access Control to
-Android Apps - https://www.usenix.org/system/files/sec21fall-rossi.pdf
+* SEApp: Bringing Mandatory Access Control to Android Apps - https://www.usenix.org/system/files/sec21fall-rossi.pdf
+* Modular and flexible access control on smart devices - https://tuprints.ulb.tu-darmstadt.de/5663/1/main.pdf
+
