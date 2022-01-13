@@ -27,3 +27,14 @@
 * Cryptanalysis using ML - https://github.com/rdar-lab/MLCryptoAnalyzer
 * Cryptanalysis and security assessment of the modern symmetric key algorithms using neural networks - https://github.com/NVukobrat/Cryptanalysis-and-security-assessment-of-the-modern-symmetric-key-algorithms-using-neural-networks
 * CNN based cryptography - https://github.com/riacheruvu/neural-cryptography
+
+### Random number generation evaluation
+* NIST SP 800-22 random no generator test suite download - https://csrc.nist.gov/projects/random-bit-generation/documentation-and-software
+* NIST SP800-22 PRNG test suite using python - https://github.com/dj-on-github/sp800_22_tests
+* Random number generator principles and practices book examples - https://github.com/dj-on-github/RNGBook_Code
+* Python implementation of NIST's A Statistical Test Suite - https://github.com/stevenang/randomness_testsuite
+* Improved version of the NIST Statistical Test Suite (STS) - https://github.com/arcetri/sts
+* Python package for the nist-provided SP 800-90B entropy assesment method - https://github.com/hnj2/sp800_90b
+* Entropy assessment - https://github.com/usnistgov/SP800-90B_EntropyAssessment
+* https://lightshipsec.com/nist-800-90b-concepts/
+* NIST statistical test suite - https://github.com/terrillmoore/NIST-Statistical-Test-Suite
