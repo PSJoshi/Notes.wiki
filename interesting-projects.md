@@ -18,4 +18,4 @@
     * Dataset creator - https://github.com/claudioti/dataset-creator
     * ML model - https://github.com/claudioti/machine-learning
 * Secure Scalable Storage Solution for Distributed Ledger Systems - https://www.mdpi.com/1999-5903/13/12/310
-     
+* Living of land classifier adobe - https://github.com/adobe/libLOL     
