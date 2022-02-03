@@ -6,6 +6,8 @@
 * https://www.aintreehospital.nhs.uk/media/10990/mobile-device-management-policy.pdf
 * https://www.in.gov/iot/files/Mobile_Device_Policy_with_BYOD.pdf
 * https://www.sophos.com/en-us/medialibrary/Gated%20Assets/white%20papers/Sophos-sample-mobile-device-security-policy.pdf
+* https://www.cvsni.org/media/1300/cvs-laptop-and-mobile-devices-security-policy.pdf
+* https://www.cityofredlands.org/sites/main/files/file-attachments/1.6.2_-_mobile_device_policy_for_city_owned_devices.pdf?1553184724
 
 ### Mobile security guidelines
 * NIST mobile security guidelines - https://nvlpubs.nist.gov/nistpubs/specialpublications/nist.sp.800-124r1.pdf
