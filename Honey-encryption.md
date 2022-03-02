@@ -14,6 +14,8 @@ The initial motivation behind the project was the security of password vaults. S
 If one of these password providers is breached, an attacker can crack the master password associated with any vault and extract all of their passwords. But if those vaults were protected with Honey Encryption, each incorrect attempt to decrypt a vault would yield a fake one instead.
 
 #### References
+* Honey encryption presentation - security against brute force attacks - http://ec14.compute.dtu.dk/talks/19.pdf
+* Honey Encryption Algorithms - https://www.rapid7.com/blog/post/2017/05/03/honey-encryption-algorithms-security-combating-brute-force-attack/
 * Honey encryption paper - https://www.researchgate.net/publication/316877965_Security_in_Cloud_Computing_using_Honey_Encryption
 * https://www.venafi.com/blog/honey-encryption-and-machine-identities
 * Honey encryption explained - https://medium.com/smucs/honey-encryption-e56737af081c
@@ -28,3 +30,5 @@ If one of these password providers is breached, an attacker can crack the master
 * https://github.com/daniel-constantine/honey-encryption.git ~a honey encryption algorithm written in Java with a multitude of tests for different situations
 * victornguyen75. https://github.com/kejordan23/Honey_encryption.git.
 * https://github.com/kejordan23/Honey_encryption.git
+* Honey encryption - https://github.com/msaianand96/cryptography/tree/master/Honey%20Encryption
+* Honey encryption - https://github.com/torjusbr/bip39-honey-encryption
