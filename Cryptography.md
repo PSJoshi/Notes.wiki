@@ -38,3 +38,8 @@
 * Entropy assessment - https://github.com/usnistgov/SP800-90B_EntropyAssessment
 * https://lightshipsec.com/nist-800-90b-concepts/
 * NIST statistical test suite - https://github.com/terrillmoore/NIST-Statistical-Test-Suite
+
+### Interesting
+* Guidelines for cryptography - https://www.cyber.gov.au/acsc/view-all-content/advice/guidelines-cryptography
+* Exploring weak ciphers - https://electricenergyonline.com/energy/magazine/779/article/Security-Sessions-Exploring-Weak-Ciphers.html
+* Practical cryptography for developers - https://github.com/nakov/practical-cryptography-for-developers-book
