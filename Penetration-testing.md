@@ -11,7 +11,7 @@
 * Email spoof checks - https://github.com/BishopFox/spoofcheck
 * OSCP repository - https://github.com/rewardone/OSCPRepo
 * Info security ebooks - https://github.com/AUmrysh/InfosecEBooks
-
+* UDP datagram spoofing - https://github.com/sleinen/samplicator
 
 ### Bypass PHP disable functions
 * https://0xdf.gitlab.io/2019/08/02/bypassing-php-disable_functions-with-chankro.html
