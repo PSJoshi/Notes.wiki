@@ -39,6 +39,10 @@
 * https://lightshipsec.com/nist-800-90b-concepts/
 * NIST statistical test suite - https://github.com/terrillmoore/NIST-Statistical-Test-Suite
 
+### Blogs
+* https://blog.cryptographyengineering.com/useful-cryptography-resources/
+* https://cryptosense.com/blog
+
 ### Interesting
 * Guidelines for cryptography - https://www.cyber.gov.au/acsc/view-all-content/advice/guidelines-cryptography
 * Exploring weak ciphers - https://electricenergyonline.com/energy/magazine/779/article/Security-Sessions-Exploring-Weak-Ciphers.html
