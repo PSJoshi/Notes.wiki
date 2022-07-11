@@ -47,3 +47,8 @@
 * Guidelines for cryptography - https://www.cyber.gov.au/acsc/view-all-content/advice/guidelines-cryptography
 * Exploring weak ciphers - https://electricenergyonline.com/energy/magazine/779/article/Security-Sessions-Exploring-Weak-Ciphers.html
 * Practical cryptography for developers - https://github.com/nakov/practical-cryptography-for-developers-book
+
+### Lightweight ciphers (LWC)
+* Design and implementation of lightweight and secure cryptographic algorithms for embedded devices - https://tel.archives-ouvertes.fr/tel-03101356/document
+* Review of IoT Security challenges and LWC implementations - https://www.researchgate.net/publication/359650542_An_Extensive_review_on_IoT_security_challenges_and_LWC_implementation_on_tiny_hardware_for_node_level_security_evaluation
+
