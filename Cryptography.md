@@ -52,3 +52,11 @@
 * Design and implementation of lightweight and secure cryptographic algorithms for embedded devices - https://tel.archives-ouvertes.fr/tel-03101356/document
 * Review of IoT Security challenges and LWC implementations - https://www.researchgate.net/publication/359650542_An_Extensive_review_on_IoT_security_challenges_and_LWC_implementation_on_tiny_hardware_for_node_level_security_evaluation
 
+#### Courses
+* https://github.com/samuel-lucas6/CSEC-507-Applied-Cryptology
+* https://github.com/Amey-Thakur/CRYPTOGRAPHY-AND-SYSTEM-SECURITY-AND-SYSTEM-SECURITY-LAB
+* https://github.com/AxlLind/coursera-cryptography-I
+* Design of an Undergraduate Cryptography Course with Python and SageMath - https://repository.lib.ncsu.edu/bitstream/handle/1840.20/39737/etd.pdf?sequence=1&isAllowed=y
+
+#### Guidelines
+* Algorithm selection guidelines https://github.com/samuel-lucas6/Cryptography-Guidelines
