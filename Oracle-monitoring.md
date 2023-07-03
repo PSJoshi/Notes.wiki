@@ -82,7 +82,7 @@ order by count(*) desc
 );
 ```
 
-###SQL Text top consuming CPU in Oracle
+### SQL Text top consuming CPU in Oracle
 ```
 col cpu_usage_sec form 99990 heading "CPU in Seconds"
 select * from (
