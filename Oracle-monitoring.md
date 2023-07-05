@@ -3,6 +3,13 @@
 * https://github.com/zhaopinglu/ostat
 * https://github.com/Appdynamics/oracle-monitoring-extension
 
+### Blogs
+* https://quanwenzhao.wordpress.com/2021/10/11/oracle-performance-metrics-joelkallmanday/
+
+### Oracle performance,tunning etc
+* https://github.com/guestart/Oracle-SQL-Scripts
+* https://github.com/guestart/Visualizing-Oracle-Performance-Data-By-Graph
+
 ### 10 slowest SQL queries
 
 ```
