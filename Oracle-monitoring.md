@@ -1,4 +1,6 @@
 ### Interesting Oracle monitoring projects
+* https://github.com/alx-sdv/watch/blob/master/watch
+* https://github.com/oracle/oracle-db-appdev-monitoring
 * https://github.com/vascoalramos/oracle-monitor
 * https://github.com/zhaopinglu/ostat
 * https://github.com/Appdynamics/oracle-monitoring-extension
@@ -6,7 +8,8 @@
 
 ### Blogs
 * https://quanwenzhao.wordpress.com/2021/10/11/oracle-performance-metrics-joelkallmanday/
-
+### Oracle CIS audit
+* https://github.com/bensonmacharia/CIS-Benchmark-Scripts/blob/master/Databases/Oracle/12c
 ### Oracle performance,tunning etc
 * https://github.com/guestart/Oracle-SQL-Scripts
 * https://github.com/guestart/Visualizing-Oracle-Performance-Data-By-Graph
