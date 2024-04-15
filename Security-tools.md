@@ -124,3 +124,12 @@
 * List of open source security tools - https://techblog.bozho.net/list-of-open-source-security-tools/
 * Cybersecurity inventory - https://inventory.raw.pm/tools.html
 * open-source listing of cybersecurity technology mapped to the NIST Cybersecurity Framework - https://github.com/mikeprivette/NIST-to-Tech
+
+### Domain Categorization
+* Check Domain Categorization - https://github.com/l0gan/domainCat
+* Chameleon: A tool for evading Proxy categorisation - https://github.com/mdsecactivebreach/Chameleon
+
+* Command and Control(C2) Matrix - https://howto.thec2matrix.com/ 
+
+### Youtube videos
+* Using Adversary Emulation to Improve Physical Security (Purple Teaming / Red Teaming) - https://www.youtube.com/watch?v=11ghqUvDbJo
